@@ -172728,9 +172728,9 @@
     "owner": "kevin",
     "player": "Chris Rodriguez Jr.",
     "position": "RB",
-    "slot": "BE",
+    "slot": "RB",
     "points": 0,
-    "started": false
+    "started": true
   },
   {
     "year": 2026,
@@ -172739,9 +172739,9 @@
     "owner": "kevin",
     "player": "Jonathan Taylor",
     "position": "RB",
-    "slot": "RB",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -172817,7 +172817,7 @@
     "player": "Wil Lutz",
     "position": "K",
     "slot": "K",
-    "points": 4.0,
+    "points": 3.0,
     "started": true
   },
   {
@@ -172839,7 +172839,7 @@
     "player": "Roman Wilson",
     "position": "WR",
     "slot": "BE",
-    "points": 0.0,
+    "points": 4.7,
     "started": false
   },
   {
@@ -173367,7 +173367,7 @@
     "player": "Bo Nix",
     "position": "QB",
     "slot": "BE",
-    "points": -1.28,
+    "points": 1.46,
     "started": false
   },
   {
@@ -173410,9 +173410,9 @@
     "owner": "Jose",
     "player": "Nico Collins",
     "position": "WR",
-    "slot": "WR",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -173421,9 +173421,9 @@
     "owner": "Jose",
     "player": "Chris Olave",
     "position": "WR",
-    "slot": "WR",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -173432,7 +173432,7 @@
     "owner": "Jose",
     "player": "Bhayshul Tuten",
     "position": "RB",
-    "slot": "BE",
+    "slot": "IR",
     "points": 0,
     "started": false
   },
@@ -173455,7 +173455,7 @@
     "player": "Jaylen Warren",
     "position": "RB",
     "slot": "RB",
-    "points": 3.6,
+    "points": 5.6,
     "started": true
   },
   {
@@ -173466,19 +173466,8 @@
     "player": "Rico Dowdle",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 2.9,
+    "points": 6.4,
     "started": true
-  },
-  {
-    "year": 2026,
-    "week": 12,
-    "team": "Kingdom Builders \ud83e\udd81",
-    "owner": "Jose",
-    "player": "Romeo Doubs",
-    "position": "WR",
-    "slot": "IR",
-    "points": 0,
-    "started": false
   },
   {
     "year": 2026,
@@ -173499,7 +173488,7 @@
     "player": "Broncos D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 10.0,
+    "points": 8.0,
     "started": true
   },
   {
@@ -173553,9 +173542,9 @@
     "owner": "Jose",
     "player": "Brian Thomas Jr.",
     "position": "WR",
-    "slot": "BE",
+    "slot": "WR",
     "points": 0,
-    "started": false
+    "started": true
   },
   {
     "year": 2026,
@@ -173578,6 +173567,17 @@
     "slot": "BE",
     "points": 0,
     "started": false
+  },
+  {
+    "year": 2026,
+    "week": 12,
+    "team": "Kingdom Builders \ud83e\udd81",
+    "owner": "Jose",
+    "player": "Josh Cameron",
+    "position": "WR",
+    "slot": "WR",
+    "points": 0,
+    "started": true
   },
   {
     "year": 2026,
@@ -173796,7 +173796,7 @@
     "player": "Jaylen Waddle",
     "position": "WR",
     "slot": "WR",
-    "points": 4.7,
+    "points": 10.3,
     "started": true
   },
   {
@@ -174422,9 +174422,9 @@
     "owner": "Frankie",
     "player": "Denzel Boston",
     "position": "WR",
-    "slot": "RB/WR/TE",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -174455,9 +174455,9 @@
     "owner": "Frankie",
     "player": "Harold Fannin Jr.",
     "position": "TE",
-    "slot": "BE",
+    "slot": "RB/WR/TE",
     "points": 0,
-    "started": false
+    "started": true
   },
   {
     "year": 2026,
@@ -174566,7 +174566,7 @@
     "player": "Chris Boswell",
     "position": "K",
     "slot": "K",
-    "points": 7.0,
+    "points": 10.0,
     "started": true
   },
   {
@@ -174599,7 +174599,7 @@
     "player": "Jonah Coleman",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 6.9,
+    "points": 15.2,
     "started": true
   },
   {
@@ -174874,7 +174874,7 @@
     "player": "Pat Bryant",
     "position": "WR",
     "slot": "BE",
-    "points": 3.0,
+    "points": 8.2,
     "started": false
   },
   {
@@ -174972,9 +174972,9 @@
     "owner": "kevin",
     "player": "Chris Rodriguez Jr.",
     "position": "RB",
-    "slot": "BE",
+    "slot": "RB",
     "points": 0,
-    "started": false
+    "started": true
   },
   {
     "year": 2026,
@@ -174983,9 +174983,9 @@
     "owner": "kevin",
     "player": "Jonathan Taylor",
     "position": "RB",
-    "slot": "RB",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -175061,7 +175061,7 @@
     "player": "Wil Lutz",
     "position": "K",
     "slot": "K",
-    "points": 4.0,
+    "points": 3.0,
     "started": true
   },
   {
@@ -175083,7 +175083,7 @@
     "player": "Roman Wilson",
     "position": "WR",
     "slot": "BE",
-    "points": 0.0,
+    "points": 4.7,
     "started": false
   },
   {
@@ -175611,7 +175611,7 @@
     "player": "Bo Nix",
     "position": "QB",
     "slot": "BE",
-    "points": -1.28,
+    "points": 1.46,
     "started": false
   },
   {
@@ -175654,9 +175654,9 @@
     "owner": "Jose",
     "player": "Nico Collins",
     "position": "WR",
-    "slot": "WR",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -175665,9 +175665,9 @@
     "owner": "Jose",
     "player": "Chris Olave",
     "position": "WR",
-    "slot": "WR",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -175676,7 +175676,7 @@
     "owner": "Jose",
     "player": "Bhayshul Tuten",
     "position": "RB",
-    "slot": "BE",
+    "slot": "IR",
     "points": 0,
     "started": false
   },
@@ -175699,7 +175699,7 @@
     "player": "Jaylen Warren",
     "position": "RB",
     "slot": "RB",
-    "points": 3.6,
+    "points": 5.6,
     "started": true
   },
   {
@@ -175710,19 +175710,8 @@
     "player": "Rico Dowdle",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 2.9,
+    "points": 6.4,
     "started": true
-  },
-  {
-    "year": 2026,
-    "week": 13,
-    "team": "Kingdom Builders \ud83e\udd81",
-    "owner": "Jose",
-    "player": "Romeo Doubs",
-    "position": "WR",
-    "slot": "IR",
-    "points": 0,
-    "started": false
   },
   {
     "year": 2026,
@@ -175743,7 +175732,7 @@
     "player": "Broncos D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 10.0,
+    "points": 8.0,
     "started": true
   },
   {
@@ -175797,9 +175786,9 @@
     "owner": "Jose",
     "player": "Brian Thomas Jr.",
     "position": "WR",
-    "slot": "BE",
+    "slot": "WR",
     "points": 0,
-    "started": false
+    "started": true
   },
   {
     "year": 2026,
@@ -175822,6 +175811,17 @@
     "slot": "BE",
     "points": 0,
     "started": false
+  },
+  {
+    "year": 2026,
+    "week": 13,
+    "team": "Kingdom Builders \ud83e\udd81",
+    "owner": "Jose",
+    "player": "Josh Cameron",
+    "position": "WR",
+    "slot": "WR",
+    "points": 0,
+    "started": true
   },
   {
     "year": 2026,
@@ -176040,7 +176040,7 @@
     "player": "Jaylen Waddle",
     "position": "WR",
     "slot": "WR",
-    "points": 4.7,
+    "points": 10.3,
     "started": true
   },
   {
@@ -176666,9 +176666,9 @@
     "owner": "Frankie",
     "player": "Denzel Boston",
     "position": "WR",
-    "slot": "RB/WR/TE",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -176699,9 +176699,9 @@
     "owner": "Frankie",
     "player": "Harold Fannin Jr.",
     "position": "TE",
-    "slot": "BE",
+    "slot": "RB/WR/TE",
     "points": 0,
-    "started": false
+    "started": true
   },
   {
     "year": 2026,
@@ -176810,7 +176810,7 @@
     "player": "Chris Boswell",
     "position": "K",
     "slot": "K",
-    "points": 7.0,
+    "points": 10.0,
     "started": true
   },
   {
@@ -176843,7 +176843,7 @@
     "player": "Jonah Coleman",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 6.9,
+    "points": 15.2,
     "started": true
   },
   {
@@ -177118,7 +177118,7 @@
     "player": "Pat Bryant",
     "position": "WR",
     "slot": "BE",
-    "points": 3.0,
+    "points": 8.2,
     "started": false
   },
   {
@@ -177216,9 +177216,9 @@
     "owner": "kevin",
     "player": "Chris Rodriguez Jr.",
     "position": "RB",
-    "slot": "BE",
+    "slot": "RB",
     "points": 0,
-    "started": false
+    "started": true
   },
   {
     "year": 2026,
@@ -177227,9 +177227,9 @@
     "owner": "kevin",
     "player": "Jonathan Taylor",
     "position": "RB",
-    "slot": "RB",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -177305,7 +177305,7 @@
     "player": "Wil Lutz",
     "position": "K",
     "slot": "K",
-    "points": 4.0,
+    "points": 3.0,
     "started": true
   },
   {
@@ -177327,7 +177327,7 @@
     "player": "Roman Wilson",
     "position": "WR",
     "slot": "BE",
-    "points": 0.0,
+    "points": 4.7,
     "started": false
   },
   {
@@ -177855,7 +177855,7 @@
     "player": "Bo Nix",
     "position": "QB",
     "slot": "BE",
-    "points": -1.28,
+    "points": 1.46,
     "started": false
   },
   {
@@ -177898,9 +177898,9 @@
     "owner": "Jose",
     "player": "Nico Collins",
     "position": "WR",
-    "slot": "WR",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -177909,9 +177909,9 @@
     "owner": "Jose",
     "player": "Chris Olave",
     "position": "WR",
-    "slot": "WR",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -177920,7 +177920,7 @@
     "owner": "Jose",
     "player": "Bhayshul Tuten",
     "position": "RB",
-    "slot": "BE",
+    "slot": "IR",
     "points": 0,
     "started": false
   },
@@ -177943,7 +177943,7 @@
     "player": "Jaylen Warren",
     "position": "RB",
     "slot": "RB",
-    "points": 3.6,
+    "points": 5.6,
     "started": true
   },
   {
@@ -177954,19 +177954,8 @@
     "player": "Rico Dowdle",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 2.9,
+    "points": 6.4,
     "started": true
-  },
-  {
-    "year": 2026,
-    "week": 14,
-    "team": "Kingdom Builders \ud83e\udd81",
-    "owner": "Jose",
-    "player": "Romeo Doubs",
-    "position": "WR",
-    "slot": "IR",
-    "points": 0,
-    "started": false
   },
   {
     "year": 2026,
@@ -177987,7 +177976,7 @@
     "player": "Broncos D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 10.0,
+    "points": 8.0,
     "started": true
   },
   {
@@ -178041,9 +178030,9 @@
     "owner": "Jose",
     "player": "Brian Thomas Jr.",
     "position": "WR",
-    "slot": "BE",
+    "slot": "WR",
     "points": 0,
-    "started": false
+    "started": true
   },
   {
     "year": 2026,
@@ -178066,6 +178055,17 @@
     "slot": "BE",
     "points": 0,
     "started": false
+  },
+  {
+    "year": 2026,
+    "week": 14,
+    "team": "Kingdom Builders \ud83e\udd81",
+    "owner": "Jose",
+    "player": "Josh Cameron",
+    "position": "WR",
+    "slot": "WR",
+    "points": 0,
+    "started": true
   },
   {
     "year": 2026,
@@ -178284,7 +178284,7 @@
     "player": "Jaylen Waddle",
     "position": "WR",
     "slot": "WR",
-    "points": 4.7,
+    "points": 10.3,
     "started": true
   },
   {
@@ -178910,9 +178910,9 @@
     "owner": "Frankie",
     "player": "Denzel Boston",
     "position": "WR",
-    "slot": "RB/WR/TE",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -178943,9 +178943,9 @@
     "owner": "Frankie",
     "player": "Harold Fannin Jr.",
     "position": "TE",
-    "slot": "BE",
+    "slot": "RB/WR/TE",
     "points": 0,
-    "started": false
+    "started": true
   },
   {
     "year": 2026,
@@ -179054,7 +179054,7 @@
     "player": "Chris Boswell",
     "position": "K",
     "slot": "K",
-    "points": 7.0,
+    "points": 10.0,
     "started": true
   },
   {
@@ -179087,7 +179087,7 @@
     "player": "Jonah Coleman",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 6.9,
+    "points": 15.2,
     "started": true
   },
   {
@@ -179362,7 +179362,7 @@
     "player": "Pat Bryant",
     "position": "WR",
     "slot": "BE",
-    "points": 3.0,
+    "points": 8.2,
     "started": false
   },
   {
@@ -179460,9 +179460,9 @@
     "owner": "kevin",
     "player": "Chris Rodriguez Jr.",
     "position": "RB",
-    "slot": "BE",
+    "slot": "RB",
     "points": 0,
-    "started": false
+    "started": true
   },
   {
     "year": 2026,
@@ -179471,9 +179471,9 @@
     "owner": "kevin",
     "player": "Jonathan Taylor",
     "position": "RB",
-    "slot": "RB",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -179549,7 +179549,7 @@
     "player": "Wil Lutz",
     "position": "K",
     "slot": "K",
-    "points": 4.0,
+    "points": 3.0,
     "started": true
   },
   {
@@ -179571,7 +179571,7 @@
     "player": "Roman Wilson",
     "position": "WR",
     "slot": "BE",
-    "points": 0.0,
+    "points": 4.7,
     "started": false
   },
   {
@@ -180099,7 +180099,7 @@
     "player": "Bo Nix",
     "position": "QB",
     "slot": "BE",
-    "points": -1.28,
+    "points": 1.46,
     "started": false
   },
   {
@@ -180142,9 +180142,9 @@
     "owner": "Jose",
     "player": "Nico Collins",
     "position": "WR",
-    "slot": "WR",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -180153,9 +180153,9 @@
     "owner": "Jose",
     "player": "Chris Olave",
     "position": "WR",
-    "slot": "WR",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -180164,7 +180164,7 @@
     "owner": "Jose",
     "player": "Bhayshul Tuten",
     "position": "RB",
-    "slot": "BE",
+    "slot": "IR",
     "points": 0,
     "started": false
   },
@@ -180187,7 +180187,7 @@
     "player": "Jaylen Warren",
     "position": "RB",
     "slot": "RB",
-    "points": 3.6,
+    "points": 5.6,
     "started": true
   },
   {
@@ -180198,19 +180198,8 @@
     "player": "Rico Dowdle",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 2.9,
+    "points": 6.4,
     "started": true
-  },
-  {
-    "year": 2026,
-    "week": 15,
-    "team": "Kingdom Builders \ud83e\udd81",
-    "owner": "Jose",
-    "player": "Romeo Doubs",
-    "position": "WR",
-    "slot": "IR",
-    "points": 0,
-    "started": false
   },
   {
     "year": 2026,
@@ -180231,7 +180220,7 @@
     "player": "Broncos D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 10.0,
+    "points": 8.0,
     "started": true
   },
   {
@@ -180285,9 +180274,9 @@
     "owner": "Jose",
     "player": "Brian Thomas Jr.",
     "position": "WR",
-    "slot": "BE",
+    "slot": "WR",
     "points": 0,
-    "started": false
+    "started": true
   },
   {
     "year": 2026,
@@ -180310,6 +180299,17 @@
     "slot": "BE",
     "points": 0,
     "started": false
+  },
+  {
+    "year": 2026,
+    "week": 15,
+    "team": "Kingdom Builders \ud83e\udd81",
+    "owner": "Jose",
+    "player": "Josh Cameron",
+    "position": "WR",
+    "slot": "WR",
+    "points": 0,
+    "started": true
   },
   {
     "year": 2026,
@@ -180528,7 +180528,7 @@
     "player": "Jaylen Waddle",
     "position": "WR",
     "slot": "WR",
-    "points": 4.7,
+    "points": 10.3,
     "started": true
   },
   {
@@ -181154,9 +181154,9 @@
     "owner": "Frankie",
     "player": "Denzel Boston",
     "position": "WR",
-    "slot": "RB/WR/TE",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -181187,9 +181187,9 @@
     "owner": "Frankie",
     "player": "Harold Fannin Jr.",
     "position": "TE",
-    "slot": "BE",
+    "slot": "RB/WR/TE",
     "points": 0,
-    "started": false
+    "started": true
   },
   {
     "year": 2026,
@@ -181298,7 +181298,7 @@
     "player": "Chris Boswell",
     "position": "K",
     "slot": "K",
-    "points": 7.0,
+    "points": 10.0,
     "started": true
   },
   {
@@ -181331,7 +181331,7 @@
     "player": "Jonah Coleman",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 6.9,
+    "points": 15.2,
     "started": true
   },
   {
@@ -181606,7 +181606,7 @@
     "player": "Pat Bryant",
     "position": "WR",
     "slot": "BE",
-    "points": 3.0,
+    "points": 8.2,
     "started": false
   },
   {
@@ -181704,9 +181704,9 @@
     "owner": "kevin",
     "player": "Chris Rodriguez Jr.",
     "position": "RB",
-    "slot": "BE",
+    "slot": "RB",
     "points": 0,
-    "started": false
+    "started": true
   },
   {
     "year": 2026,
@@ -181715,9 +181715,9 @@
     "owner": "kevin",
     "player": "Jonathan Taylor",
     "position": "RB",
-    "slot": "RB",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -181793,7 +181793,7 @@
     "player": "Wil Lutz",
     "position": "K",
     "slot": "K",
-    "points": 4.0,
+    "points": 3.0,
     "started": true
   },
   {
@@ -181815,7 +181815,7 @@
     "player": "Roman Wilson",
     "position": "WR",
     "slot": "BE",
-    "points": 0.0,
+    "points": 4.7,
     "started": false
   },
   {
@@ -182343,7 +182343,7 @@
     "player": "Bo Nix",
     "position": "QB",
     "slot": "BE",
-    "points": -1.28,
+    "points": 1.46,
     "started": false
   },
   {
@@ -182386,9 +182386,9 @@
     "owner": "Jose",
     "player": "Nico Collins",
     "position": "WR",
-    "slot": "WR",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -182397,9 +182397,9 @@
     "owner": "Jose",
     "player": "Chris Olave",
     "position": "WR",
-    "slot": "WR",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -182408,7 +182408,7 @@
     "owner": "Jose",
     "player": "Bhayshul Tuten",
     "position": "RB",
-    "slot": "BE",
+    "slot": "IR",
     "points": 0,
     "started": false
   },
@@ -182431,7 +182431,7 @@
     "player": "Jaylen Warren",
     "position": "RB",
     "slot": "RB",
-    "points": 3.6,
+    "points": 5.6,
     "started": true
   },
   {
@@ -182442,19 +182442,8 @@
     "player": "Rico Dowdle",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 2.9,
+    "points": 6.4,
     "started": true
-  },
-  {
-    "year": 2026,
-    "week": 16,
-    "team": "Kingdom Builders \ud83e\udd81",
-    "owner": "Jose",
-    "player": "Romeo Doubs",
-    "position": "WR",
-    "slot": "IR",
-    "points": 0,
-    "started": false
   },
   {
     "year": 2026,
@@ -182475,7 +182464,7 @@
     "player": "Broncos D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 10.0,
+    "points": 8.0,
     "started": true
   },
   {
@@ -182529,9 +182518,9 @@
     "owner": "Jose",
     "player": "Brian Thomas Jr.",
     "position": "WR",
-    "slot": "BE",
+    "slot": "WR",
     "points": 0,
-    "started": false
+    "started": true
   },
   {
     "year": 2026,
@@ -182554,6 +182543,17 @@
     "slot": "BE",
     "points": 0,
     "started": false
+  },
+  {
+    "year": 2026,
+    "week": 16,
+    "team": "Kingdom Builders \ud83e\udd81",
+    "owner": "Jose",
+    "player": "Josh Cameron",
+    "position": "WR",
+    "slot": "WR",
+    "points": 0,
+    "started": true
   },
   {
     "year": 2026,
@@ -182772,7 +182772,7 @@
     "player": "Jaylen Waddle",
     "position": "WR",
     "slot": "WR",
-    "points": 4.7,
+    "points": 10.3,
     "started": true
   },
   {
@@ -183398,9 +183398,9 @@
     "owner": "Frankie",
     "player": "Denzel Boston",
     "position": "WR",
-    "slot": "RB/WR/TE",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -183431,9 +183431,9 @@
     "owner": "Frankie",
     "player": "Harold Fannin Jr.",
     "position": "TE",
-    "slot": "BE",
+    "slot": "RB/WR/TE",
     "points": 0,
-    "started": false
+    "started": true
   },
   {
     "year": 2026,
@@ -183542,7 +183542,7 @@
     "player": "Chris Boswell",
     "position": "K",
     "slot": "K",
-    "points": 7.0,
+    "points": 10.0,
     "started": true
   },
   {
@@ -183575,7 +183575,7 @@
     "player": "Jonah Coleman",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 6.9,
+    "points": 15.2,
     "started": true
   },
   {
@@ -183850,7 +183850,7 @@
     "player": "Pat Bryant",
     "position": "WR",
     "slot": "BE",
-    "points": 3.0,
+    "points": 8.2,
     "started": false
   },
   {
@@ -183948,9 +183948,9 @@
     "owner": "kevin",
     "player": "Chris Rodriguez Jr.",
     "position": "RB",
-    "slot": "BE",
+    "slot": "RB",
     "points": 0,
-    "started": false
+    "started": true
   },
   {
     "year": 2026,
@@ -183959,9 +183959,9 @@
     "owner": "kevin",
     "player": "Jonathan Taylor",
     "position": "RB",
-    "slot": "RB",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -184037,7 +184037,7 @@
     "player": "Wil Lutz",
     "position": "K",
     "slot": "K",
-    "points": 4.0,
+    "points": 3.0,
     "started": true
   },
   {
@@ -184059,7 +184059,7 @@
     "player": "Roman Wilson",
     "position": "WR",
     "slot": "BE",
-    "points": 0.0,
+    "points": 4.7,
     "started": false
   },
   {
@@ -184587,7 +184587,7 @@
     "player": "Bo Nix",
     "position": "QB",
     "slot": "BE",
-    "points": -1.28,
+    "points": 1.46,
     "started": false
   },
   {
@@ -184630,9 +184630,9 @@
     "owner": "Jose",
     "player": "Nico Collins",
     "position": "WR",
-    "slot": "WR",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -184641,9 +184641,9 @@
     "owner": "Jose",
     "player": "Chris Olave",
     "position": "WR",
-    "slot": "WR",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -184652,7 +184652,7 @@
     "owner": "Jose",
     "player": "Bhayshul Tuten",
     "position": "RB",
-    "slot": "BE",
+    "slot": "IR",
     "points": 0,
     "started": false
   },
@@ -184675,7 +184675,7 @@
     "player": "Jaylen Warren",
     "position": "RB",
     "slot": "RB",
-    "points": 3.6,
+    "points": 5.6,
     "started": true
   },
   {
@@ -184686,19 +184686,8 @@
     "player": "Rico Dowdle",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 2.9,
+    "points": 6.4,
     "started": true
-  },
-  {
-    "year": 2026,
-    "week": 17,
-    "team": "Kingdom Builders \ud83e\udd81",
-    "owner": "Jose",
-    "player": "Romeo Doubs",
-    "position": "WR",
-    "slot": "IR",
-    "points": 0,
-    "started": false
   },
   {
     "year": 2026,
@@ -184719,7 +184708,7 @@
     "player": "Broncos D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 10.0,
+    "points": 8.0,
     "started": true
   },
   {
@@ -184773,9 +184762,9 @@
     "owner": "Jose",
     "player": "Brian Thomas Jr.",
     "position": "WR",
-    "slot": "BE",
+    "slot": "WR",
     "points": 0,
-    "started": false
+    "started": true
   },
   {
     "year": 2026,
@@ -184798,6 +184787,17 @@
     "slot": "BE",
     "points": 0,
     "started": false
+  },
+  {
+    "year": 2026,
+    "week": 17,
+    "team": "Kingdom Builders \ud83e\udd81",
+    "owner": "Jose",
+    "player": "Josh Cameron",
+    "position": "WR",
+    "slot": "WR",
+    "points": 0,
+    "started": true
   },
   {
     "year": 2026,
@@ -185016,7 +185016,7 @@
     "player": "Jaylen Waddle",
     "position": "WR",
     "slot": "WR",
-    "points": 4.7,
+    "points": 10.3,
     "started": true
   },
   {
@@ -185642,9 +185642,9 @@
     "owner": "Frankie",
     "player": "Denzel Boston",
     "position": "WR",
-    "slot": "RB/WR/TE",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -185675,9 +185675,9 @@
     "owner": "Frankie",
     "player": "Harold Fannin Jr.",
     "position": "TE",
-    "slot": "BE",
+    "slot": "RB/WR/TE",
     "points": 0,
-    "started": false
+    "started": true
   },
   {
     "year": 2026,
@@ -185786,7 +185786,7 @@
     "player": "Chris Boswell",
     "position": "K",
     "slot": "K",
-    "points": 7.0,
+    "points": 10.0,
     "started": true
   },
   {
@@ -185819,7 +185819,7 @@
     "player": "Jonah Coleman",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 6.9,
+    "points": 15.2,
     "started": true
   },
   {
@@ -186094,7 +186094,7 @@
     "player": "Pat Bryant",
     "position": "WR",
     "slot": "BE",
-    "points": 3.0,
+    "points": 8.2,
     "started": false
   }
 ]
