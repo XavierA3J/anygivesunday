@@ -172640,7 +172640,7 @@
     "owner": "kevin",
     "player": "Jacory Croskey-Merritt",
     "position": "RB",
-    "slot": "IR",
+    "slot": "BE",
     "points": 0,
     "started": false
   },
@@ -172652,7 +172652,7 @@
     "player": "Joe Burrow",
     "position": "QB",
     "slot": "QB",
-    "points": 0,
+    "points": 19.14,
     "started": true
   },
   {
@@ -172663,7 +172663,7 @@
     "player": "Ollie Gordon II",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 13.2,
     "started": true
   },
   {
@@ -172687,17 +172687,6 @@
     "slot": "RB",
     "points": 0,
     "started": true
-  },
-  {
-    "year": 2026,
-    "week": 12,
-    "team": "THE ALGORITHM",
-    "owner": "kevin",
-    "player": "Matt Gay",
-    "position": "K",
-    "slot": "BE",
-    "points": 0,
-    "started": false
   },
   {
     "year": 2026,
@@ -172729,7 +172718,7 @@
     "player": "Chris Rodriguez Jr.",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 21.8,
     "started": true
   },
   {
@@ -172740,7 +172729,7 @@
     "player": "Jonathan Taylor",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 34.9,
     "started": false
   },
   {
@@ -172773,7 +172762,7 @@
     "player": "Alvin Kamara",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 2.3,
     "started": false
   },
   {
@@ -172806,7 +172795,7 @@
     "player": "Jets D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 13.0,
     "started": true
   },
   {
@@ -172828,7 +172817,7 @@
     "player": "Malik Nabers",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 11.7,
     "started": true
   },
   {
@@ -172882,9 +172871,9 @@
     "owner": "Joseph",
     "player": "Buccaneers D/ST",
     "position": "D/ST",
-    "slot": "D/ST",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -172957,21 +172946,10 @@
     "week": 12,
     "team": "News 13 ",
     "owner": "Joseph",
-    "player": "Laquon Treadwell",
-    "position": "WR",
-    "slot": "BE",
-    "points": 0,
-    "started": false
-  },
-  {
-    "year": 2026,
-    "week": 12,
-    "team": "News 13 ",
-    "owner": "Joseph",
     "player": "Mason Taylor",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 8.0,
     "started": true
   },
   {
@@ -172982,7 +172960,7 @@
     "player": "Dominic Zvada",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 10.0,
     "started": true
   },
   {
@@ -172993,8 +172971,19 @@
     "player": "J.J. McCarthy",
     "position": "QB",
     "slot": "BE",
-    "points": 0,
+    "points": 12.72,
     "started": false
+  },
+  {
+    "year": 2026,
+    "week": 12,
+    "team": "News 13 ",
+    "owner": "Joseph",
+    "player": "Giants D/ST",
+    "position": "D/ST",
+    "slot": "D/ST",
+    "points": 6.0,
+    "started": true
   },
   {
     "year": 2026,
@@ -173037,7 +173026,7 @@
     "player": "Kyle Pitts Sr.",
     "position": "TE",
     "slot": "BE",
-    "points": 0,
+    "points": 4.9,
     "started": false
   },
   {
@@ -173059,7 +173048,7 @@
     "player": "Tank Dell",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 10.4,
     "started": false
   },
   {
@@ -173070,7 +173059,7 @@
     "player": "Caleb Douglas",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 7.9,
     "started": true
   },
   {
@@ -173124,9 +173113,9 @@
     "owner": "Daniel",
     "player": "Brock Purdy",
     "position": "QB",
-    "slot": "QB",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -173136,7 +173125,7 @@
     "player": "Braelon Allen",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 7.2,
     "started": true
   },
   {
@@ -173190,9 +173179,9 @@
     "owner": "Daniel",
     "player": "Mac Jones",
     "position": "QB",
-    "slot": "BE",
+    "slot": "QB",
     "points": 0,
-    "started": false
+    "started": true
   },
   {
     "year": 2026,
@@ -173224,7 +173213,7 @@
     "player": "Drake London",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 18.8,
     "started": true
   },
   {
@@ -173235,7 +173224,7 @@
     "player": "Breece Hall",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 2.3,
     "started": true
   },
   {
@@ -173246,7 +173235,7 @@
     "player": "Drake Maye",
     "position": "QB",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -173257,7 +173246,7 @@
     "player": "Rhamondre Stevenson",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 0.0,
     "started": true
   },
   {
@@ -173268,7 +173257,7 @@
     "player": "Jakobi Meyers",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 12.0,
     "started": false
   },
   {
@@ -173279,7 +173268,7 @@
     "player": "Isaiah Likely",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 4.0,
     "started": true
   },
   {
@@ -173290,7 +173279,7 @@
     "player": "Jordyn Tyson",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 6.8,
     "started": false
   },
   {
@@ -173334,7 +173323,7 @@
     "player": "A.J. Brown",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -173345,7 +173334,7 @@
     "player": "Jason Sanders",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 11.0,
     "started": true
   },
   {
@@ -173356,7 +173345,7 @@
     "player": "Derrick Henry",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 9.9,
     "started": true
   },
   {
@@ -173410,9 +173399,9 @@
     "owner": "Jose",
     "player": "Nico Collins",
     "position": "WR",
-    "slot": "BE",
-    "points": 0,
-    "started": false
+    "slot": "WR",
+    "points": 12.1,
+    "started": true
   },
   {
     "year": 2026,
@@ -173421,9 +173410,9 @@
     "owner": "Jose",
     "player": "Chris Olave",
     "position": "WR",
-    "slot": "BE",
-    "points": 0,
-    "started": false
+    "slot": "WR",
+    "points": 21.9,
+    "started": true
   },
   {
     "year": 2026,
@@ -173433,7 +173422,7 @@
     "player": "Bhayshul Tuten",
     "position": "RB",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -173477,7 +173466,7 @@
     "player": "Trevor Lawrence",
     "position": "QB",
     "slot": "QB",
-    "points": 0,
+    "points": 16.42,
     "started": true
   },
   {
@@ -173499,7 +173488,7 @@
     "player": "Cam Little",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 15.0,
     "started": true
   },
   {
@@ -173510,7 +173499,7 @@
     "player": "Jordan Addison",
     "position": "WR",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -173521,7 +173510,7 @@
     "player": "Brenton Strange",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 10.8,
     "started": true
   },
   {
@@ -173542,9 +173531,9 @@
     "owner": "Jose",
     "player": "Brian Thomas Jr.",
     "position": "WR",
-    "slot": "WR",
-    "points": 0,
-    "started": true
+    "slot": "BE",
+    "points": 1.7,
+    "started": false
   },
   {
     "year": 2026,
@@ -173554,7 +173543,7 @@
     "player": "Justice Hill",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 14.5,
     "started": false
   },
   {
@@ -173565,7 +173554,7 @@
     "player": "Patriots D/ST",
     "position": "D/ST",
     "slot": "BE",
-    "points": 0,
+    "points": 10.0,
     "started": false
   },
   {
@@ -173575,9 +173564,9 @@
     "owner": "Jose",
     "player": "Josh Cameron",
     "position": "WR",
-    "slot": "WR",
-    "points": 0,
-    "started": true
+    "slot": "BE",
+    "points": 10.8,
+    "started": false
   },
   {
     "year": 2026,
@@ -173598,7 +173587,7 @@
     "player": "Ka'imi Fairbairn",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 11.0,
     "started": true
   },
   {
@@ -173609,7 +173598,7 @@
     "player": "T.J. Hockenson",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 18.3,
     "started": true
   },
   {
@@ -173631,7 +173620,7 @@
     "player": "Chase Brown",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 4.0,
     "started": true
   },
   {
@@ -173652,9 +173641,9 @@
     "owner": "Najee",
     "player": "Tee Higgins",
     "position": "WR",
-    "slot": "WR",
-    "points": 0,
-    "started": true
+    "slot": "BE",
+    "points": 0.0,
+    "started": false
   },
   {
     "year": 2026,
@@ -173697,7 +173686,7 @@
     "player": "Justin Jefferson",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 15.4,
     "started": true
   },
   {
@@ -173708,7 +173697,7 @@
     "player": "Omar Cooper Jr.",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -173741,7 +173730,7 @@
     "player": "Gavin Bartholomew",
     "position": "TE",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -173749,11 +173738,11 @@
     "week": 12,
     "team": "Rome's Five-Star Chefs",
     "owner": "Najee",
-    "player": "Emari Demercado",
-    "position": "RB",
-    "slot": "BE",
-    "points": 0,
-    "started": false
+    "player": "Malik Washington",
+    "position": "WR",
+    "slot": "WR",
+    "points": 3.3,
+    "started": true
   },
   {
     "year": 2026,
@@ -173763,7 +173752,7 @@
     "player": "Ja'Marr Chase",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 2.5,
     "started": true
   },
   {
@@ -173785,7 +173774,7 @@
     "player": "Travis Etienne Jr.",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 11.9,
     "started": true
   },
   {
@@ -173807,7 +173796,7 @@
     "player": "Tyler Warren",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 12.3,
     "started": true
   },
   {
@@ -173818,7 +173807,7 @@
     "player": "Tony Pollard",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 14.2,
     "started": true
   },
   {
@@ -173872,8 +173861,8 @@
     "owner": "Michael",
     "player": "Woody Marks",
     "position": "RB",
-    "slot": "IR",
-    "points": 0,
+    "slot": "BE",
+    "points": 8.8,
     "started": false
   },
   {
@@ -173895,7 +173884,7 @@
     "player": "Devin Singletary",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 2.9,
     "started": false
   },
   {
@@ -173917,18 +173906,7 @@
     "player": "Tyler Shough",
     "position": "QB",
     "slot": "QB",
-    "points": 0,
-    "started": true
-  },
-  {
-    "year": 2026,
-    "week": 12,
-    "team": "The Wrath of Shiva",
-    "owner": "Michael",
-    "player": "Bengals D/ST",
-    "position": "D/ST",
-    "slot": "D/ST",
-    "points": 0,
+    "points": 13.22,
     "started": true
   },
   {
@@ -173939,8 +173917,19 @@
     "player": "Devaughn Vele",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 11.7,
     "started": false
+  },
+  {
+    "year": 2026,
+    "week": 12,
+    "team": "The Wrath of Shiva",
+    "owner": "Michael",
+    "player": "Commanders D/ST",
+    "position": "D/ST",
+    "slot": "D/ST",
+    "points": 0,
+    "started": true
   },
   {
     "year": 2026,
@@ -173950,7 +173939,7 @@
     "player": "Bijan Robinson",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 28.3,
     "started": true
   },
   {
@@ -174005,7 +173994,7 @@
     "player": "Jordan Mason",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 13.5,
     "started": false
   },
   {
@@ -174038,7 +174027,7 @@
     "player": "Jaguars D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 2.0,
     "started": true
   },
   {
@@ -174060,7 +174049,7 @@
     "player": "Cam Skattebo",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 7.3,
     "started": true
   },
   {
@@ -174082,7 +174071,7 @@
     "player": "C.J. Stroud",
     "position": "QB",
     "slot": "BE",
-    "points": 0,
+    "points": 24.86,
     "started": false
   },
   {
@@ -174093,7 +174082,7 @@
     "player": "Evan McPherson",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 8.0,
     "started": true
   },
   {
@@ -174147,9 +174136,9 @@
     "owner": "Laureano",
     "player": "Brock Bowers",
     "position": "TE",
-    "slot": "TE",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -174159,7 +174148,7 @@
     "player": "David Montgomery",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 6.5,
     "started": true
   },
   {
@@ -174181,7 +174170,7 @@
     "player": "Will Reichard",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 4.0,
     "started": true
   },
   {
@@ -174192,7 +174181,7 @@
     "player": "Mack Hollins",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -174203,7 +174192,7 @@
     "player": "Aaron Jones Sr.",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 14.0,
     "started": true
   },
   {
@@ -174214,7 +174203,7 @@
     "player": "Kirk Cousins",
     "position": "QB",
     "slot": "QB",
-    "points": 0,
+    "points": 9.24,
     "started": true
   },
   {
@@ -174279,9 +174268,9 @@
     "owner": "Laureano",
     "player": "Michael Mayer",
     "position": "TE",
-    "slot": "BE",
+    "slot": "TE",
     "points": 0,
-    "started": false
+    "started": true
   },
   {
     "year": 2026,
@@ -174291,7 +174280,7 @@
     "player": "Texans D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 1.0,
     "started": true
   },
   {
@@ -174324,7 +174313,7 @@
     "player": "Omarion Hampton",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 0.0,
     "started": true
   },
   {
@@ -174500,7 +174489,7 @@
     "player": "Ladd McConkey",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 0.0,
     "started": true
   },
   {
@@ -174522,7 +174511,7 @@
     "player": "Carnell Tate",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 24.1,
     "started": true
   },
   {
@@ -174533,7 +174522,7 @@
     "player": "Alec Pierce",
     "position": "WR",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -174621,7 +174610,7 @@
     "player": "Adonai Mitchell",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 19.5,
     "started": true
   },
   {
@@ -174632,7 +174621,7 @@
     "player": "Samaje Perine",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 6.4,
     "started": false
   },
   {
@@ -174643,7 +174632,7 @@
     "player": "Mike Gesicki",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 2.1,
     "started": true
   },
   {
@@ -174654,7 +174643,7 @@
     "player": "Chargers D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 10.0,
     "started": true
   },
   {
@@ -174687,7 +174676,7 @@
     "player": "Vikings D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 17.0,
     "started": true
   },
   {
@@ -174698,7 +174687,7 @@
     "player": "Spencer Shrader",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 14.0,
     "started": true
   },
   {
@@ -174753,7 +174742,7 @@
     "player": "Lamar Jackson",
     "position": "QB",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -174775,7 +174764,7 @@
     "player": "Zay Flowers",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 28.0,
     "started": true
   },
   {
@@ -174797,7 +174786,7 @@
     "player": "Garrett Wilson",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 11.4,
     "started": true
   },
   {
@@ -174819,7 +174808,7 @@
     "player": "Parker Washington",
     "position": "WR",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -174841,7 +174830,7 @@
     "player": "Xavier Hutchinson",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 0.0,
     "started": true
   },
   {
@@ -174863,7 +174852,7 @@
     "player": "DeMario Douglas",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -174884,7 +174873,7 @@
     "owner": "kevin",
     "player": "Jacory Croskey-Merritt",
     "position": "RB",
-    "slot": "IR",
+    "slot": "BE",
     "points": 0,
     "started": false
   },
@@ -174896,7 +174885,7 @@
     "player": "Joe Burrow",
     "position": "QB",
     "slot": "QB",
-    "points": 0,
+    "points": 19.14,
     "started": true
   },
   {
@@ -174907,7 +174896,7 @@
     "player": "Ollie Gordon II",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 13.2,
     "started": true
   },
   {
@@ -174931,17 +174920,6 @@
     "slot": "RB",
     "points": 0,
     "started": true
-  },
-  {
-    "year": 2026,
-    "week": 13,
-    "team": "THE ALGORITHM",
-    "owner": "kevin",
-    "player": "Matt Gay",
-    "position": "K",
-    "slot": "BE",
-    "points": 0,
-    "started": false
   },
   {
     "year": 2026,
@@ -174973,7 +174951,7 @@
     "player": "Chris Rodriguez Jr.",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 21.8,
     "started": true
   },
   {
@@ -174984,7 +174962,7 @@
     "player": "Jonathan Taylor",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 34.9,
     "started": false
   },
   {
@@ -175017,7 +174995,7 @@
     "player": "Alvin Kamara",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 2.3,
     "started": false
   },
   {
@@ -175050,7 +175028,7 @@
     "player": "Jets D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 13.0,
     "started": true
   },
   {
@@ -175072,7 +175050,7 @@
     "player": "Malik Nabers",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 11.7,
     "started": true
   },
   {
@@ -175126,9 +175104,9 @@
     "owner": "Joseph",
     "player": "Buccaneers D/ST",
     "position": "D/ST",
-    "slot": "D/ST",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -175201,21 +175179,10 @@
     "week": 13,
     "team": "News 13 ",
     "owner": "Joseph",
-    "player": "Laquon Treadwell",
-    "position": "WR",
-    "slot": "BE",
-    "points": 0,
-    "started": false
-  },
-  {
-    "year": 2026,
-    "week": 13,
-    "team": "News 13 ",
-    "owner": "Joseph",
     "player": "Mason Taylor",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 8.0,
     "started": true
   },
   {
@@ -175226,7 +175193,7 @@
     "player": "Dominic Zvada",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 10.0,
     "started": true
   },
   {
@@ -175237,8 +175204,19 @@
     "player": "J.J. McCarthy",
     "position": "QB",
     "slot": "BE",
-    "points": 0,
+    "points": 12.72,
     "started": false
+  },
+  {
+    "year": 2026,
+    "week": 13,
+    "team": "News 13 ",
+    "owner": "Joseph",
+    "player": "Giants D/ST",
+    "position": "D/ST",
+    "slot": "D/ST",
+    "points": 6.0,
+    "started": true
   },
   {
     "year": 2026,
@@ -175281,7 +175259,7 @@
     "player": "Kyle Pitts Sr.",
     "position": "TE",
     "slot": "BE",
-    "points": 0,
+    "points": 4.9,
     "started": false
   },
   {
@@ -175303,7 +175281,7 @@
     "player": "Tank Dell",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 10.4,
     "started": false
   },
   {
@@ -175314,7 +175292,7 @@
     "player": "Caleb Douglas",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 7.9,
     "started": true
   },
   {
@@ -175368,9 +175346,9 @@
     "owner": "Daniel",
     "player": "Brock Purdy",
     "position": "QB",
-    "slot": "QB",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -175380,7 +175358,7 @@
     "player": "Braelon Allen",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 7.2,
     "started": true
   },
   {
@@ -175434,9 +175412,9 @@
     "owner": "Daniel",
     "player": "Mac Jones",
     "position": "QB",
-    "slot": "BE",
+    "slot": "QB",
     "points": 0,
-    "started": false
+    "started": true
   },
   {
     "year": 2026,
@@ -175468,7 +175446,7 @@
     "player": "Drake London",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 18.8,
     "started": true
   },
   {
@@ -175479,7 +175457,7 @@
     "player": "Breece Hall",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 2.3,
     "started": true
   },
   {
@@ -175490,7 +175468,7 @@
     "player": "Drake Maye",
     "position": "QB",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -175501,7 +175479,7 @@
     "player": "Rhamondre Stevenson",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 0.0,
     "started": true
   },
   {
@@ -175512,7 +175490,7 @@
     "player": "Jakobi Meyers",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 12.0,
     "started": false
   },
   {
@@ -175523,7 +175501,7 @@
     "player": "Isaiah Likely",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 4.0,
     "started": true
   },
   {
@@ -175534,7 +175512,7 @@
     "player": "Jordyn Tyson",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 6.8,
     "started": false
   },
   {
@@ -175578,7 +175556,7 @@
     "player": "A.J. Brown",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -175589,7 +175567,7 @@
     "player": "Jason Sanders",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 11.0,
     "started": true
   },
   {
@@ -175600,7 +175578,7 @@
     "player": "Derrick Henry",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 9.9,
     "started": true
   },
   {
@@ -175654,9 +175632,9 @@
     "owner": "Jose",
     "player": "Nico Collins",
     "position": "WR",
-    "slot": "BE",
-    "points": 0,
-    "started": false
+    "slot": "WR",
+    "points": 12.1,
+    "started": true
   },
   {
     "year": 2026,
@@ -175665,9 +175643,9 @@
     "owner": "Jose",
     "player": "Chris Olave",
     "position": "WR",
-    "slot": "BE",
-    "points": 0,
-    "started": false
+    "slot": "WR",
+    "points": 21.9,
+    "started": true
   },
   {
     "year": 2026,
@@ -175677,7 +175655,7 @@
     "player": "Bhayshul Tuten",
     "position": "RB",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -175721,7 +175699,7 @@
     "player": "Trevor Lawrence",
     "position": "QB",
     "slot": "QB",
-    "points": 0,
+    "points": 16.42,
     "started": true
   },
   {
@@ -175743,7 +175721,7 @@
     "player": "Cam Little",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 15.0,
     "started": true
   },
   {
@@ -175754,7 +175732,7 @@
     "player": "Jordan Addison",
     "position": "WR",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -175765,7 +175743,7 @@
     "player": "Brenton Strange",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 10.8,
     "started": true
   },
   {
@@ -175786,9 +175764,9 @@
     "owner": "Jose",
     "player": "Brian Thomas Jr.",
     "position": "WR",
-    "slot": "WR",
-    "points": 0,
-    "started": true
+    "slot": "BE",
+    "points": 1.7,
+    "started": false
   },
   {
     "year": 2026,
@@ -175798,7 +175776,7 @@
     "player": "Justice Hill",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 14.5,
     "started": false
   },
   {
@@ -175809,7 +175787,7 @@
     "player": "Patriots D/ST",
     "position": "D/ST",
     "slot": "BE",
-    "points": 0,
+    "points": 10.0,
     "started": false
   },
   {
@@ -175819,9 +175797,9 @@
     "owner": "Jose",
     "player": "Josh Cameron",
     "position": "WR",
-    "slot": "WR",
-    "points": 0,
-    "started": true
+    "slot": "BE",
+    "points": 10.8,
+    "started": false
   },
   {
     "year": 2026,
@@ -175842,7 +175820,7 @@
     "player": "Ka'imi Fairbairn",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 11.0,
     "started": true
   },
   {
@@ -175853,7 +175831,7 @@
     "player": "T.J. Hockenson",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 18.3,
     "started": true
   },
   {
@@ -175875,7 +175853,7 @@
     "player": "Chase Brown",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 4.0,
     "started": true
   },
   {
@@ -175896,9 +175874,9 @@
     "owner": "Najee",
     "player": "Tee Higgins",
     "position": "WR",
-    "slot": "WR",
-    "points": 0,
-    "started": true
+    "slot": "BE",
+    "points": 0.0,
+    "started": false
   },
   {
     "year": 2026,
@@ -175941,7 +175919,7 @@
     "player": "Justin Jefferson",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 15.4,
     "started": true
   },
   {
@@ -175952,7 +175930,7 @@
     "player": "Omar Cooper Jr.",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -175985,7 +175963,7 @@
     "player": "Gavin Bartholomew",
     "position": "TE",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -175993,11 +175971,11 @@
     "week": 13,
     "team": "Rome's Five-Star Chefs",
     "owner": "Najee",
-    "player": "Emari Demercado",
-    "position": "RB",
-    "slot": "BE",
-    "points": 0,
-    "started": false
+    "player": "Malik Washington",
+    "position": "WR",
+    "slot": "WR",
+    "points": 3.3,
+    "started": true
   },
   {
     "year": 2026,
@@ -176007,7 +175985,7 @@
     "player": "Ja'Marr Chase",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 2.5,
     "started": true
   },
   {
@@ -176029,7 +176007,7 @@
     "player": "Travis Etienne Jr.",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 11.9,
     "started": true
   },
   {
@@ -176051,7 +176029,7 @@
     "player": "Tyler Warren",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 12.3,
     "started": true
   },
   {
@@ -176062,7 +176040,7 @@
     "player": "Tony Pollard",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 14.2,
     "started": true
   },
   {
@@ -176116,8 +176094,8 @@
     "owner": "Michael",
     "player": "Woody Marks",
     "position": "RB",
-    "slot": "IR",
-    "points": 0,
+    "slot": "BE",
+    "points": 8.8,
     "started": false
   },
   {
@@ -176139,7 +176117,7 @@
     "player": "Devin Singletary",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 2.9,
     "started": false
   },
   {
@@ -176161,18 +176139,7 @@
     "player": "Tyler Shough",
     "position": "QB",
     "slot": "QB",
-    "points": 0,
-    "started": true
-  },
-  {
-    "year": 2026,
-    "week": 13,
-    "team": "The Wrath of Shiva",
-    "owner": "Michael",
-    "player": "Bengals D/ST",
-    "position": "D/ST",
-    "slot": "D/ST",
-    "points": 0,
+    "points": 13.22,
     "started": true
   },
   {
@@ -176183,8 +176150,19 @@
     "player": "Devaughn Vele",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 11.7,
     "started": false
+  },
+  {
+    "year": 2026,
+    "week": 13,
+    "team": "The Wrath of Shiva",
+    "owner": "Michael",
+    "player": "Commanders D/ST",
+    "position": "D/ST",
+    "slot": "D/ST",
+    "points": 0,
+    "started": true
   },
   {
     "year": 2026,
@@ -176194,7 +176172,7 @@
     "player": "Bijan Robinson",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 28.3,
     "started": true
   },
   {
@@ -176249,7 +176227,7 @@
     "player": "Jordan Mason",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 13.5,
     "started": false
   },
   {
@@ -176282,7 +176260,7 @@
     "player": "Jaguars D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 2.0,
     "started": true
   },
   {
@@ -176304,7 +176282,7 @@
     "player": "Cam Skattebo",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 7.3,
     "started": true
   },
   {
@@ -176326,7 +176304,7 @@
     "player": "C.J. Stroud",
     "position": "QB",
     "slot": "BE",
-    "points": 0,
+    "points": 24.86,
     "started": false
   },
   {
@@ -176337,7 +176315,7 @@
     "player": "Evan McPherson",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 8.0,
     "started": true
   },
   {
@@ -176391,9 +176369,9 @@
     "owner": "Laureano",
     "player": "Brock Bowers",
     "position": "TE",
-    "slot": "TE",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -176403,7 +176381,7 @@
     "player": "David Montgomery",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 6.5,
     "started": true
   },
   {
@@ -176425,7 +176403,7 @@
     "player": "Will Reichard",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 4.0,
     "started": true
   },
   {
@@ -176436,7 +176414,7 @@
     "player": "Mack Hollins",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -176447,7 +176425,7 @@
     "player": "Aaron Jones Sr.",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 14.0,
     "started": true
   },
   {
@@ -176458,7 +176436,7 @@
     "player": "Kirk Cousins",
     "position": "QB",
     "slot": "QB",
-    "points": 0,
+    "points": 9.24,
     "started": true
   },
   {
@@ -176523,9 +176501,9 @@
     "owner": "Laureano",
     "player": "Michael Mayer",
     "position": "TE",
-    "slot": "BE",
+    "slot": "TE",
     "points": 0,
-    "started": false
+    "started": true
   },
   {
     "year": 2026,
@@ -176535,7 +176513,7 @@
     "player": "Texans D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 1.0,
     "started": true
   },
   {
@@ -176568,7 +176546,7 @@
     "player": "Omarion Hampton",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 0.0,
     "started": true
   },
   {
@@ -176744,7 +176722,7 @@
     "player": "Ladd McConkey",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 0.0,
     "started": true
   },
   {
@@ -176766,7 +176744,7 @@
     "player": "Carnell Tate",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 24.1,
     "started": true
   },
   {
@@ -176777,7 +176755,7 @@
     "player": "Alec Pierce",
     "position": "WR",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -176865,7 +176843,7 @@
     "player": "Adonai Mitchell",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 19.5,
     "started": true
   },
   {
@@ -176876,7 +176854,7 @@
     "player": "Samaje Perine",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 6.4,
     "started": false
   },
   {
@@ -176887,7 +176865,7 @@
     "player": "Mike Gesicki",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 2.1,
     "started": true
   },
   {
@@ -176898,7 +176876,7 @@
     "player": "Chargers D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 10.0,
     "started": true
   },
   {
@@ -176931,7 +176909,7 @@
     "player": "Vikings D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 17.0,
     "started": true
   },
   {
@@ -176942,7 +176920,7 @@
     "player": "Spencer Shrader",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 14.0,
     "started": true
   },
   {
@@ -176997,7 +176975,7 @@
     "player": "Lamar Jackson",
     "position": "QB",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -177019,7 +176997,7 @@
     "player": "Zay Flowers",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 28.0,
     "started": true
   },
   {
@@ -177041,7 +177019,7 @@
     "player": "Garrett Wilson",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 11.4,
     "started": true
   },
   {
@@ -177063,7 +177041,7 @@
     "player": "Parker Washington",
     "position": "WR",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -177085,7 +177063,7 @@
     "player": "Xavier Hutchinson",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 0.0,
     "started": true
   },
   {
@@ -177107,7 +177085,7 @@
     "player": "DeMario Douglas",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -177128,7 +177106,7 @@
     "owner": "kevin",
     "player": "Jacory Croskey-Merritt",
     "position": "RB",
-    "slot": "IR",
+    "slot": "BE",
     "points": 0,
     "started": false
   },
@@ -177140,7 +177118,7 @@
     "player": "Joe Burrow",
     "position": "QB",
     "slot": "QB",
-    "points": 0,
+    "points": 19.14,
     "started": true
   },
   {
@@ -177151,7 +177129,7 @@
     "player": "Ollie Gordon II",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 13.2,
     "started": true
   },
   {
@@ -177175,17 +177153,6 @@
     "slot": "RB",
     "points": 0,
     "started": true
-  },
-  {
-    "year": 2026,
-    "week": 14,
-    "team": "THE ALGORITHM",
-    "owner": "kevin",
-    "player": "Matt Gay",
-    "position": "K",
-    "slot": "BE",
-    "points": 0,
-    "started": false
   },
   {
     "year": 2026,
@@ -177217,7 +177184,7 @@
     "player": "Chris Rodriguez Jr.",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 21.8,
     "started": true
   },
   {
@@ -177228,7 +177195,7 @@
     "player": "Jonathan Taylor",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 34.9,
     "started": false
   },
   {
@@ -177261,7 +177228,7 @@
     "player": "Alvin Kamara",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 2.3,
     "started": false
   },
   {
@@ -177294,7 +177261,7 @@
     "player": "Jets D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 13.0,
     "started": true
   },
   {
@@ -177316,7 +177283,7 @@
     "player": "Malik Nabers",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 11.7,
     "started": true
   },
   {
@@ -177370,9 +177337,9 @@
     "owner": "Joseph",
     "player": "Buccaneers D/ST",
     "position": "D/ST",
-    "slot": "D/ST",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -177445,21 +177412,10 @@
     "week": 14,
     "team": "News 13 ",
     "owner": "Joseph",
-    "player": "Laquon Treadwell",
-    "position": "WR",
-    "slot": "BE",
-    "points": 0,
-    "started": false
-  },
-  {
-    "year": 2026,
-    "week": 14,
-    "team": "News 13 ",
-    "owner": "Joseph",
     "player": "Mason Taylor",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 8.0,
     "started": true
   },
   {
@@ -177470,7 +177426,7 @@
     "player": "Dominic Zvada",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 10.0,
     "started": true
   },
   {
@@ -177481,8 +177437,19 @@
     "player": "J.J. McCarthy",
     "position": "QB",
     "slot": "BE",
-    "points": 0,
+    "points": 12.72,
     "started": false
+  },
+  {
+    "year": 2026,
+    "week": 14,
+    "team": "News 13 ",
+    "owner": "Joseph",
+    "player": "Giants D/ST",
+    "position": "D/ST",
+    "slot": "D/ST",
+    "points": 6.0,
+    "started": true
   },
   {
     "year": 2026,
@@ -177525,7 +177492,7 @@
     "player": "Kyle Pitts Sr.",
     "position": "TE",
     "slot": "BE",
-    "points": 0,
+    "points": 4.9,
     "started": false
   },
   {
@@ -177547,7 +177514,7 @@
     "player": "Tank Dell",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 10.4,
     "started": false
   },
   {
@@ -177558,7 +177525,7 @@
     "player": "Caleb Douglas",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 7.9,
     "started": true
   },
   {
@@ -177612,9 +177579,9 @@
     "owner": "Daniel",
     "player": "Brock Purdy",
     "position": "QB",
-    "slot": "QB",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -177624,7 +177591,7 @@
     "player": "Braelon Allen",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 7.2,
     "started": true
   },
   {
@@ -177678,9 +177645,9 @@
     "owner": "Daniel",
     "player": "Mac Jones",
     "position": "QB",
-    "slot": "BE",
+    "slot": "QB",
     "points": 0,
-    "started": false
+    "started": true
   },
   {
     "year": 2026,
@@ -177712,7 +177679,7 @@
     "player": "Drake London",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 18.8,
     "started": true
   },
   {
@@ -177723,7 +177690,7 @@
     "player": "Breece Hall",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 2.3,
     "started": true
   },
   {
@@ -177734,7 +177701,7 @@
     "player": "Drake Maye",
     "position": "QB",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -177745,7 +177712,7 @@
     "player": "Rhamondre Stevenson",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 0.0,
     "started": true
   },
   {
@@ -177756,7 +177723,7 @@
     "player": "Jakobi Meyers",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 12.0,
     "started": false
   },
   {
@@ -177767,7 +177734,7 @@
     "player": "Isaiah Likely",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 4.0,
     "started": true
   },
   {
@@ -177778,7 +177745,7 @@
     "player": "Jordyn Tyson",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 6.8,
     "started": false
   },
   {
@@ -177822,7 +177789,7 @@
     "player": "A.J. Brown",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -177833,7 +177800,7 @@
     "player": "Jason Sanders",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 11.0,
     "started": true
   },
   {
@@ -177844,7 +177811,7 @@
     "player": "Derrick Henry",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 9.9,
     "started": true
   },
   {
@@ -177898,9 +177865,9 @@
     "owner": "Jose",
     "player": "Nico Collins",
     "position": "WR",
-    "slot": "BE",
-    "points": 0,
-    "started": false
+    "slot": "WR",
+    "points": 12.1,
+    "started": true
   },
   {
     "year": 2026,
@@ -177909,9 +177876,9 @@
     "owner": "Jose",
     "player": "Chris Olave",
     "position": "WR",
-    "slot": "BE",
-    "points": 0,
-    "started": false
+    "slot": "WR",
+    "points": 21.9,
+    "started": true
   },
   {
     "year": 2026,
@@ -177921,7 +177888,7 @@
     "player": "Bhayshul Tuten",
     "position": "RB",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -177965,7 +177932,7 @@
     "player": "Trevor Lawrence",
     "position": "QB",
     "slot": "QB",
-    "points": 0,
+    "points": 16.42,
     "started": true
   },
   {
@@ -177987,7 +177954,7 @@
     "player": "Cam Little",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 15.0,
     "started": true
   },
   {
@@ -177998,7 +177965,7 @@
     "player": "Jordan Addison",
     "position": "WR",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -178009,7 +177976,7 @@
     "player": "Brenton Strange",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 10.8,
     "started": true
   },
   {
@@ -178030,9 +177997,9 @@
     "owner": "Jose",
     "player": "Brian Thomas Jr.",
     "position": "WR",
-    "slot": "WR",
-    "points": 0,
-    "started": true
+    "slot": "BE",
+    "points": 1.7,
+    "started": false
   },
   {
     "year": 2026,
@@ -178042,7 +178009,7 @@
     "player": "Justice Hill",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 14.5,
     "started": false
   },
   {
@@ -178053,7 +178020,7 @@
     "player": "Patriots D/ST",
     "position": "D/ST",
     "slot": "BE",
-    "points": 0,
+    "points": 10.0,
     "started": false
   },
   {
@@ -178063,9 +178030,9 @@
     "owner": "Jose",
     "player": "Josh Cameron",
     "position": "WR",
-    "slot": "WR",
-    "points": 0,
-    "started": true
+    "slot": "BE",
+    "points": 10.8,
+    "started": false
   },
   {
     "year": 2026,
@@ -178086,7 +178053,7 @@
     "player": "Ka'imi Fairbairn",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 11.0,
     "started": true
   },
   {
@@ -178097,7 +178064,7 @@
     "player": "T.J. Hockenson",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 18.3,
     "started": true
   },
   {
@@ -178119,7 +178086,7 @@
     "player": "Chase Brown",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 4.0,
     "started": true
   },
   {
@@ -178140,9 +178107,9 @@
     "owner": "Najee",
     "player": "Tee Higgins",
     "position": "WR",
-    "slot": "WR",
-    "points": 0,
-    "started": true
+    "slot": "BE",
+    "points": 0.0,
+    "started": false
   },
   {
     "year": 2026,
@@ -178185,7 +178152,7 @@
     "player": "Justin Jefferson",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 15.4,
     "started": true
   },
   {
@@ -178196,7 +178163,7 @@
     "player": "Omar Cooper Jr.",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -178229,7 +178196,7 @@
     "player": "Gavin Bartholomew",
     "position": "TE",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -178237,11 +178204,11 @@
     "week": 14,
     "team": "Rome's Five-Star Chefs",
     "owner": "Najee",
-    "player": "Emari Demercado",
-    "position": "RB",
-    "slot": "BE",
-    "points": 0,
-    "started": false
+    "player": "Malik Washington",
+    "position": "WR",
+    "slot": "WR",
+    "points": 3.3,
+    "started": true
   },
   {
     "year": 2026,
@@ -178251,7 +178218,7 @@
     "player": "Ja'Marr Chase",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 2.5,
     "started": true
   },
   {
@@ -178273,7 +178240,7 @@
     "player": "Travis Etienne Jr.",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 11.9,
     "started": true
   },
   {
@@ -178295,7 +178262,7 @@
     "player": "Tyler Warren",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 12.3,
     "started": true
   },
   {
@@ -178306,7 +178273,7 @@
     "player": "Tony Pollard",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 14.2,
     "started": true
   },
   {
@@ -178360,8 +178327,8 @@
     "owner": "Michael",
     "player": "Woody Marks",
     "position": "RB",
-    "slot": "IR",
-    "points": 0,
+    "slot": "BE",
+    "points": 8.8,
     "started": false
   },
   {
@@ -178383,7 +178350,7 @@
     "player": "Devin Singletary",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 2.9,
     "started": false
   },
   {
@@ -178405,18 +178372,7 @@
     "player": "Tyler Shough",
     "position": "QB",
     "slot": "QB",
-    "points": 0,
-    "started": true
-  },
-  {
-    "year": 2026,
-    "week": 14,
-    "team": "The Wrath of Shiva",
-    "owner": "Michael",
-    "player": "Bengals D/ST",
-    "position": "D/ST",
-    "slot": "D/ST",
-    "points": 0,
+    "points": 13.22,
     "started": true
   },
   {
@@ -178427,8 +178383,19 @@
     "player": "Devaughn Vele",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 11.7,
     "started": false
+  },
+  {
+    "year": 2026,
+    "week": 14,
+    "team": "The Wrath of Shiva",
+    "owner": "Michael",
+    "player": "Commanders D/ST",
+    "position": "D/ST",
+    "slot": "D/ST",
+    "points": 0,
+    "started": true
   },
   {
     "year": 2026,
@@ -178438,7 +178405,7 @@
     "player": "Bijan Robinson",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 28.3,
     "started": true
   },
   {
@@ -178493,7 +178460,7 @@
     "player": "Jordan Mason",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 13.5,
     "started": false
   },
   {
@@ -178526,7 +178493,7 @@
     "player": "Jaguars D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 2.0,
     "started": true
   },
   {
@@ -178548,7 +178515,7 @@
     "player": "Cam Skattebo",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 7.3,
     "started": true
   },
   {
@@ -178570,7 +178537,7 @@
     "player": "C.J. Stroud",
     "position": "QB",
     "slot": "BE",
-    "points": 0,
+    "points": 24.86,
     "started": false
   },
   {
@@ -178581,7 +178548,7 @@
     "player": "Evan McPherson",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 8.0,
     "started": true
   },
   {
@@ -178635,9 +178602,9 @@
     "owner": "Laureano",
     "player": "Brock Bowers",
     "position": "TE",
-    "slot": "TE",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -178647,7 +178614,7 @@
     "player": "David Montgomery",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 6.5,
     "started": true
   },
   {
@@ -178669,7 +178636,7 @@
     "player": "Will Reichard",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 4.0,
     "started": true
   },
   {
@@ -178680,7 +178647,7 @@
     "player": "Mack Hollins",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -178691,7 +178658,7 @@
     "player": "Aaron Jones Sr.",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 14.0,
     "started": true
   },
   {
@@ -178702,7 +178669,7 @@
     "player": "Kirk Cousins",
     "position": "QB",
     "slot": "QB",
-    "points": 0,
+    "points": 9.24,
     "started": true
   },
   {
@@ -178767,9 +178734,9 @@
     "owner": "Laureano",
     "player": "Michael Mayer",
     "position": "TE",
-    "slot": "BE",
+    "slot": "TE",
     "points": 0,
-    "started": false
+    "started": true
   },
   {
     "year": 2026,
@@ -178779,7 +178746,7 @@
     "player": "Texans D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 1.0,
     "started": true
   },
   {
@@ -178812,7 +178779,7 @@
     "player": "Omarion Hampton",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 0.0,
     "started": true
   },
   {
@@ -178988,7 +178955,7 @@
     "player": "Ladd McConkey",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 0.0,
     "started": true
   },
   {
@@ -179010,7 +178977,7 @@
     "player": "Carnell Tate",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 24.1,
     "started": true
   },
   {
@@ -179021,7 +178988,7 @@
     "player": "Alec Pierce",
     "position": "WR",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -179109,7 +179076,7 @@
     "player": "Adonai Mitchell",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 19.5,
     "started": true
   },
   {
@@ -179120,7 +179087,7 @@
     "player": "Samaje Perine",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 6.4,
     "started": false
   },
   {
@@ -179131,7 +179098,7 @@
     "player": "Mike Gesicki",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 2.1,
     "started": true
   },
   {
@@ -179142,7 +179109,7 @@
     "player": "Chargers D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 10.0,
     "started": true
   },
   {
@@ -179175,7 +179142,7 @@
     "player": "Vikings D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 17.0,
     "started": true
   },
   {
@@ -179186,7 +179153,7 @@
     "player": "Spencer Shrader",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 14.0,
     "started": true
   },
   {
@@ -179241,7 +179208,7 @@
     "player": "Lamar Jackson",
     "position": "QB",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -179263,7 +179230,7 @@
     "player": "Zay Flowers",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 28.0,
     "started": true
   },
   {
@@ -179285,7 +179252,7 @@
     "player": "Garrett Wilson",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 11.4,
     "started": true
   },
   {
@@ -179307,7 +179274,7 @@
     "player": "Parker Washington",
     "position": "WR",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -179329,7 +179296,7 @@
     "player": "Xavier Hutchinson",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 0.0,
     "started": true
   },
   {
@@ -179351,7 +179318,7 @@
     "player": "DeMario Douglas",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -179372,7 +179339,7 @@
     "owner": "kevin",
     "player": "Jacory Croskey-Merritt",
     "position": "RB",
-    "slot": "IR",
+    "slot": "BE",
     "points": 0,
     "started": false
   },
@@ -179384,7 +179351,7 @@
     "player": "Joe Burrow",
     "position": "QB",
     "slot": "QB",
-    "points": 0,
+    "points": 19.14,
     "started": true
   },
   {
@@ -179395,7 +179362,7 @@
     "player": "Ollie Gordon II",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 13.2,
     "started": true
   },
   {
@@ -179419,17 +179386,6 @@
     "slot": "RB",
     "points": 0,
     "started": true
-  },
-  {
-    "year": 2026,
-    "week": 15,
-    "team": "THE ALGORITHM",
-    "owner": "kevin",
-    "player": "Matt Gay",
-    "position": "K",
-    "slot": "BE",
-    "points": 0,
-    "started": false
   },
   {
     "year": 2026,
@@ -179461,7 +179417,7 @@
     "player": "Chris Rodriguez Jr.",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 21.8,
     "started": true
   },
   {
@@ -179472,7 +179428,7 @@
     "player": "Jonathan Taylor",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 34.9,
     "started": false
   },
   {
@@ -179505,7 +179461,7 @@
     "player": "Alvin Kamara",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 2.3,
     "started": false
   },
   {
@@ -179538,7 +179494,7 @@
     "player": "Jets D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 13.0,
     "started": true
   },
   {
@@ -179560,7 +179516,7 @@
     "player": "Malik Nabers",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 11.7,
     "started": true
   },
   {
@@ -179614,9 +179570,9 @@
     "owner": "Joseph",
     "player": "Buccaneers D/ST",
     "position": "D/ST",
-    "slot": "D/ST",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -179689,21 +179645,10 @@
     "week": 15,
     "team": "News 13 ",
     "owner": "Joseph",
-    "player": "Laquon Treadwell",
-    "position": "WR",
-    "slot": "BE",
-    "points": 0,
-    "started": false
-  },
-  {
-    "year": 2026,
-    "week": 15,
-    "team": "News 13 ",
-    "owner": "Joseph",
     "player": "Mason Taylor",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 8.0,
     "started": true
   },
   {
@@ -179714,7 +179659,7 @@
     "player": "Dominic Zvada",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 10.0,
     "started": true
   },
   {
@@ -179725,8 +179670,19 @@
     "player": "J.J. McCarthy",
     "position": "QB",
     "slot": "BE",
-    "points": 0,
+    "points": 12.72,
     "started": false
+  },
+  {
+    "year": 2026,
+    "week": 15,
+    "team": "News 13 ",
+    "owner": "Joseph",
+    "player": "Giants D/ST",
+    "position": "D/ST",
+    "slot": "D/ST",
+    "points": 6.0,
+    "started": true
   },
   {
     "year": 2026,
@@ -179769,7 +179725,7 @@
     "player": "Kyle Pitts Sr.",
     "position": "TE",
     "slot": "BE",
-    "points": 0,
+    "points": 4.9,
     "started": false
   },
   {
@@ -179791,7 +179747,7 @@
     "player": "Tank Dell",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 10.4,
     "started": false
   },
   {
@@ -179802,7 +179758,7 @@
     "player": "Caleb Douglas",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 7.9,
     "started": true
   },
   {
@@ -179856,9 +179812,9 @@
     "owner": "Daniel",
     "player": "Brock Purdy",
     "position": "QB",
-    "slot": "QB",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -179868,7 +179824,7 @@
     "player": "Braelon Allen",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 7.2,
     "started": true
   },
   {
@@ -179922,9 +179878,9 @@
     "owner": "Daniel",
     "player": "Mac Jones",
     "position": "QB",
-    "slot": "BE",
+    "slot": "QB",
     "points": 0,
-    "started": false
+    "started": true
   },
   {
     "year": 2026,
@@ -179956,7 +179912,7 @@
     "player": "Drake London",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 18.8,
     "started": true
   },
   {
@@ -179967,7 +179923,7 @@
     "player": "Breece Hall",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 2.3,
     "started": true
   },
   {
@@ -179978,7 +179934,7 @@
     "player": "Drake Maye",
     "position": "QB",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -179989,7 +179945,7 @@
     "player": "Rhamondre Stevenson",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 0.0,
     "started": true
   },
   {
@@ -180000,7 +179956,7 @@
     "player": "Jakobi Meyers",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 12.0,
     "started": false
   },
   {
@@ -180011,7 +179967,7 @@
     "player": "Isaiah Likely",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 4.0,
     "started": true
   },
   {
@@ -180022,7 +179978,7 @@
     "player": "Jordyn Tyson",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 6.8,
     "started": false
   },
   {
@@ -180066,7 +180022,7 @@
     "player": "A.J. Brown",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -180077,7 +180033,7 @@
     "player": "Jason Sanders",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 11.0,
     "started": true
   },
   {
@@ -180088,7 +180044,7 @@
     "player": "Derrick Henry",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 9.9,
     "started": true
   },
   {
@@ -180142,9 +180098,9 @@
     "owner": "Jose",
     "player": "Nico Collins",
     "position": "WR",
-    "slot": "BE",
-    "points": 0,
-    "started": false
+    "slot": "WR",
+    "points": 12.1,
+    "started": true
   },
   {
     "year": 2026,
@@ -180153,9 +180109,9 @@
     "owner": "Jose",
     "player": "Chris Olave",
     "position": "WR",
-    "slot": "BE",
-    "points": 0,
-    "started": false
+    "slot": "WR",
+    "points": 21.9,
+    "started": true
   },
   {
     "year": 2026,
@@ -180165,7 +180121,7 @@
     "player": "Bhayshul Tuten",
     "position": "RB",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -180209,7 +180165,7 @@
     "player": "Trevor Lawrence",
     "position": "QB",
     "slot": "QB",
-    "points": 0,
+    "points": 16.42,
     "started": true
   },
   {
@@ -180231,7 +180187,7 @@
     "player": "Cam Little",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 15.0,
     "started": true
   },
   {
@@ -180242,7 +180198,7 @@
     "player": "Jordan Addison",
     "position": "WR",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -180253,7 +180209,7 @@
     "player": "Brenton Strange",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 10.8,
     "started": true
   },
   {
@@ -180274,9 +180230,9 @@
     "owner": "Jose",
     "player": "Brian Thomas Jr.",
     "position": "WR",
-    "slot": "WR",
-    "points": 0,
-    "started": true
+    "slot": "BE",
+    "points": 1.7,
+    "started": false
   },
   {
     "year": 2026,
@@ -180286,7 +180242,7 @@
     "player": "Justice Hill",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 14.5,
     "started": false
   },
   {
@@ -180297,7 +180253,7 @@
     "player": "Patriots D/ST",
     "position": "D/ST",
     "slot": "BE",
-    "points": 0,
+    "points": 10.0,
     "started": false
   },
   {
@@ -180307,9 +180263,9 @@
     "owner": "Jose",
     "player": "Josh Cameron",
     "position": "WR",
-    "slot": "WR",
-    "points": 0,
-    "started": true
+    "slot": "BE",
+    "points": 10.8,
+    "started": false
   },
   {
     "year": 2026,
@@ -180330,7 +180286,7 @@
     "player": "Ka'imi Fairbairn",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 11.0,
     "started": true
   },
   {
@@ -180341,7 +180297,7 @@
     "player": "T.J. Hockenson",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 18.3,
     "started": true
   },
   {
@@ -180363,7 +180319,7 @@
     "player": "Chase Brown",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 4.0,
     "started": true
   },
   {
@@ -180384,9 +180340,9 @@
     "owner": "Najee",
     "player": "Tee Higgins",
     "position": "WR",
-    "slot": "WR",
-    "points": 0,
-    "started": true
+    "slot": "BE",
+    "points": 0.0,
+    "started": false
   },
   {
     "year": 2026,
@@ -180429,7 +180385,7 @@
     "player": "Justin Jefferson",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 15.4,
     "started": true
   },
   {
@@ -180440,7 +180396,7 @@
     "player": "Omar Cooper Jr.",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -180473,7 +180429,7 @@
     "player": "Gavin Bartholomew",
     "position": "TE",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -180481,11 +180437,11 @@
     "week": 15,
     "team": "Rome's Five-Star Chefs",
     "owner": "Najee",
-    "player": "Emari Demercado",
-    "position": "RB",
-    "slot": "BE",
-    "points": 0,
-    "started": false
+    "player": "Malik Washington",
+    "position": "WR",
+    "slot": "WR",
+    "points": 3.3,
+    "started": true
   },
   {
     "year": 2026,
@@ -180495,7 +180451,7 @@
     "player": "Ja'Marr Chase",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 2.5,
     "started": true
   },
   {
@@ -180517,7 +180473,7 @@
     "player": "Travis Etienne Jr.",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 11.9,
     "started": true
   },
   {
@@ -180539,7 +180495,7 @@
     "player": "Tyler Warren",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 12.3,
     "started": true
   },
   {
@@ -180550,7 +180506,7 @@
     "player": "Tony Pollard",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 14.2,
     "started": true
   },
   {
@@ -180604,8 +180560,8 @@
     "owner": "Michael",
     "player": "Woody Marks",
     "position": "RB",
-    "slot": "IR",
-    "points": 0,
+    "slot": "BE",
+    "points": 8.8,
     "started": false
   },
   {
@@ -180627,7 +180583,7 @@
     "player": "Devin Singletary",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 2.9,
     "started": false
   },
   {
@@ -180649,18 +180605,7 @@
     "player": "Tyler Shough",
     "position": "QB",
     "slot": "QB",
-    "points": 0,
-    "started": true
-  },
-  {
-    "year": 2026,
-    "week": 15,
-    "team": "The Wrath of Shiva",
-    "owner": "Michael",
-    "player": "Bengals D/ST",
-    "position": "D/ST",
-    "slot": "D/ST",
-    "points": 0,
+    "points": 13.22,
     "started": true
   },
   {
@@ -180671,8 +180616,19 @@
     "player": "Devaughn Vele",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 11.7,
     "started": false
+  },
+  {
+    "year": 2026,
+    "week": 15,
+    "team": "The Wrath of Shiva",
+    "owner": "Michael",
+    "player": "Commanders D/ST",
+    "position": "D/ST",
+    "slot": "D/ST",
+    "points": 0,
+    "started": true
   },
   {
     "year": 2026,
@@ -180682,7 +180638,7 @@
     "player": "Bijan Robinson",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 28.3,
     "started": true
   },
   {
@@ -180737,7 +180693,7 @@
     "player": "Jordan Mason",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 13.5,
     "started": false
   },
   {
@@ -180770,7 +180726,7 @@
     "player": "Jaguars D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 2.0,
     "started": true
   },
   {
@@ -180792,7 +180748,7 @@
     "player": "Cam Skattebo",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 7.3,
     "started": true
   },
   {
@@ -180814,7 +180770,7 @@
     "player": "C.J. Stroud",
     "position": "QB",
     "slot": "BE",
-    "points": 0,
+    "points": 24.86,
     "started": false
   },
   {
@@ -180825,7 +180781,7 @@
     "player": "Evan McPherson",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 8.0,
     "started": true
   },
   {
@@ -180879,9 +180835,9 @@
     "owner": "Laureano",
     "player": "Brock Bowers",
     "position": "TE",
-    "slot": "TE",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -180891,7 +180847,7 @@
     "player": "David Montgomery",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 6.5,
     "started": true
   },
   {
@@ -180913,7 +180869,7 @@
     "player": "Will Reichard",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 4.0,
     "started": true
   },
   {
@@ -180924,7 +180880,7 @@
     "player": "Mack Hollins",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -180935,7 +180891,7 @@
     "player": "Aaron Jones Sr.",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 14.0,
     "started": true
   },
   {
@@ -180946,7 +180902,7 @@
     "player": "Kirk Cousins",
     "position": "QB",
     "slot": "QB",
-    "points": 0,
+    "points": 9.24,
     "started": true
   },
   {
@@ -181011,9 +180967,9 @@
     "owner": "Laureano",
     "player": "Michael Mayer",
     "position": "TE",
-    "slot": "BE",
+    "slot": "TE",
     "points": 0,
-    "started": false
+    "started": true
   },
   {
     "year": 2026,
@@ -181023,7 +180979,7 @@
     "player": "Texans D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 1.0,
     "started": true
   },
   {
@@ -181056,7 +181012,7 @@
     "player": "Omarion Hampton",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 0.0,
     "started": true
   },
   {
@@ -181232,7 +181188,7 @@
     "player": "Ladd McConkey",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 0.0,
     "started": true
   },
   {
@@ -181254,7 +181210,7 @@
     "player": "Carnell Tate",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 24.1,
     "started": true
   },
   {
@@ -181265,7 +181221,7 @@
     "player": "Alec Pierce",
     "position": "WR",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -181353,7 +181309,7 @@
     "player": "Adonai Mitchell",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 19.5,
     "started": true
   },
   {
@@ -181364,7 +181320,7 @@
     "player": "Samaje Perine",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 6.4,
     "started": false
   },
   {
@@ -181375,7 +181331,7 @@
     "player": "Mike Gesicki",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 2.1,
     "started": true
   },
   {
@@ -181386,7 +181342,7 @@
     "player": "Chargers D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 10.0,
     "started": true
   },
   {
@@ -181419,7 +181375,7 @@
     "player": "Vikings D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 17.0,
     "started": true
   },
   {
@@ -181430,7 +181386,7 @@
     "player": "Spencer Shrader",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 14.0,
     "started": true
   },
   {
@@ -181485,7 +181441,7 @@
     "player": "Lamar Jackson",
     "position": "QB",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -181507,7 +181463,7 @@
     "player": "Zay Flowers",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 28.0,
     "started": true
   },
   {
@@ -181529,7 +181485,7 @@
     "player": "Garrett Wilson",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 11.4,
     "started": true
   },
   {
@@ -181551,7 +181507,7 @@
     "player": "Parker Washington",
     "position": "WR",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -181573,7 +181529,7 @@
     "player": "Xavier Hutchinson",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 0.0,
     "started": true
   },
   {
@@ -181595,7 +181551,7 @@
     "player": "DeMario Douglas",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -181616,7 +181572,7 @@
     "owner": "kevin",
     "player": "Jacory Croskey-Merritt",
     "position": "RB",
-    "slot": "IR",
+    "slot": "BE",
     "points": 0,
     "started": false
   },
@@ -181628,7 +181584,7 @@
     "player": "Joe Burrow",
     "position": "QB",
     "slot": "QB",
-    "points": 0,
+    "points": 19.14,
     "started": true
   },
   {
@@ -181639,7 +181595,7 @@
     "player": "Ollie Gordon II",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 13.2,
     "started": true
   },
   {
@@ -181663,17 +181619,6 @@
     "slot": "RB",
     "points": 0,
     "started": true
-  },
-  {
-    "year": 2026,
-    "week": 16,
-    "team": "THE ALGORITHM",
-    "owner": "kevin",
-    "player": "Matt Gay",
-    "position": "K",
-    "slot": "BE",
-    "points": 0,
-    "started": false
   },
   {
     "year": 2026,
@@ -181705,7 +181650,7 @@
     "player": "Chris Rodriguez Jr.",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 21.8,
     "started": true
   },
   {
@@ -181716,7 +181661,7 @@
     "player": "Jonathan Taylor",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 34.9,
     "started": false
   },
   {
@@ -181749,7 +181694,7 @@
     "player": "Alvin Kamara",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 2.3,
     "started": false
   },
   {
@@ -181782,7 +181727,7 @@
     "player": "Jets D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 13.0,
     "started": true
   },
   {
@@ -181804,7 +181749,7 @@
     "player": "Malik Nabers",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 11.7,
     "started": true
   },
   {
@@ -181858,9 +181803,9 @@
     "owner": "Joseph",
     "player": "Buccaneers D/ST",
     "position": "D/ST",
-    "slot": "D/ST",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -181933,21 +181878,10 @@
     "week": 16,
     "team": "News 13 ",
     "owner": "Joseph",
-    "player": "Laquon Treadwell",
-    "position": "WR",
-    "slot": "BE",
-    "points": 0,
-    "started": false
-  },
-  {
-    "year": 2026,
-    "week": 16,
-    "team": "News 13 ",
-    "owner": "Joseph",
     "player": "Mason Taylor",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 8.0,
     "started": true
   },
   {
@@ -181958,7 +181892,7 @@
     "player": "Dominic Zvada",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 10.0,
     "started": true
   },
   {
@@ -181969,8 +181903,19 @@
     "player": "J.J. McCarthy",
     "position": "QB",
     "slot": "BE",
-    "points": 0,
+    "points": 12.72,
     "started": false
+  },
+  {
+    "year": 2026,
+    "week": 16,
+    "team": "News 13 ",
+    "owner": "Joseph",
+    "player": "Giants D/ST",
+    "position": "D/ST",
+    "slot": "D/ST",
+    "points": 6.0,
+    "started": true
   },
   {
     "year": 2026,
@@ -182013,7 +181958,7 @@
     "player": "Kyle Pitts Sr.",
     "position": "TE",
     "slot": "BE",
-    "points": 0,
+    "points": 4.9,
     "started": false
   },
   {
@@ -182035,7 +181980,7 @@
     "player": "Tank Dell",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 10.4,
     "started": false
   },
   {
@@ -182046,7 +181991,7 @@
     "player": "Caleb Douglas",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 7.9,
     "started": true
   },
   {
@@ -182100,9 +182045,9 @@
     "owner": "Daniel",
     "player": "Brock Purdy",
     "position": "QB",
-    "slot": "QB",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -182112,7 +182057,7 @@
     "player": "Braelon Allen",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 7.2,
     "started": true
   },
   {
@@ -182166,9 +182111,9 @@
     "owner": "Daniel",
     "player": "Mac Jones",
     "position": "QB",
-    "slot": "BE",
+    "slot": "QB",
     "points": 0,
-    "started": false
+    "started": true
   },
   {
     "year": 2026,
@@ -182200,7 +182145,7 @@
     "player": "Drake London",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 18.8,
     "started": true
   },
   {
@@ -182211,7 +182156,7 @@
     "player": "Breece Hall",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 2.3,
     "started": true
   },
   {
@@ -182222,7 +182167,7 @@
     "player": "Drake Maye",
     "position": "QB",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -182233,7 +182178,7 @@
     "player": "Rhamondre Stevenson",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 0.0,
     "started": true
   },
   {
@@ -182244,7 +182189,7 @@
     "player": "Jakobi Meyers",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 12.0,
     "started": false
   },
   {
@@ -182255,7 +182200,7 @@
     "player": "Isaiah Likely",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 4.0,
     "started": true
   },
   {
@@ -182266,7 +182211,7 @@
     "player": "Jordyn Tyson",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 6.8,
     "started": false
   },
   {
@@ -182310,7 +182255,7 @@
     "player": "A.J. Brown",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -182321,7 +182266,7 @@
     "player": "Jason Sanders",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 11.0,
     "started": true
   },
   {
@@ -182332,7 +182277,7 @@
     "player": "Derrick Henry",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 9.9,
     "started": true
   },
   {
@@ -182386,9 +182331,9 @@
     "owner": "Jose",
     "player": "Nico Collins",
     "position": "WR",
-    "slot": "BE",
-    "points": 0,
-    "started": false
+    "slot": "WR",
+    "points": 12.1,
+    "started": true
   },
   {
     "year": 2026,
@@ -182397,9 +182342,9 @@
     "owner": "Jose",
     "player": "Chris Olave",
     "position": "WR",
-    "slot": "BE",
-    "points": 0,
-    "started": false
+    "slot": "WR",
+    "points": 21.9,
+    "started": true
   },
   {
     "year": 2026,
@@ -182409,7 +182354,7 @@
     "player": "Bhayshul Tuten",
     "position": "RB",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -182453,7 +182398,7 @@
     "player": "Trevor Lawrence",
     "position": "QB",
     "slot": "QB",
-    "points": 0,
+    "points": 16.42,
     "started": true
   },
   {
@@ -182475,7 +182420,7 @@
     "player": "Cam Little",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 15.0,
     "started": true
   },
   {
@@ -182486,7 +182431,7 @@
     "player": "Jordan Addison",
     "position": "WR",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -182497,7 +182442,7 @@
     "player": "Brenton Strange",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 10.8,
     "started": true
   },
   {
@@ -182518,9 +182463,9 @@
     "owner": "Jose",
     "player": "Brian Thomas Jr.",
     "position": "WR",
-    "slot": "WR",
-    "points": 0,
-    "started": true
+    "slot": "BE",
+    "points": 1.7,
+    "started": false
   },
   {
     "year": 2026,
@@ -182530,7 +182475,7 @@
     "player": "Justice Hill",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 14.5,
     "started": false
   },
   {
@@ -182541,7 +182486,7 @@
     "player": "Patriots D/ST",
     "position": "D/ST",
     "slot": "BE",
-    "points": 0,
+    "points": 10.0,
     "started": false
   },
   {
@@ -182551,9 +182496,9 @@
     "owner": "Jose",
     "player": "Josh Cameron",
     "position": "WR",
-    "slot": "WR",
-    "points": 0,
-    "started": true
+    "slot": "BE",
+    "points": 10.8,
+    "started": false
   },
   {
     "year": 2026,
@@ -182574,7 +182519,7 @@
     "player": "Ka'imi Fairbairn",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 11.0,
     "started": true
   },
   {
@@ -182585,7 +182530,7 @@
     "player": "T.J. Hockenson",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 18.3,
     "started": true
   },
   {
@@ -182607,7 +182552,7 @@
     "player": "Chase Brown",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 4.0,
     "started": true
   },
   {
@@ -182628,9 +182573,9 @@
     "owner": "Najee",
     "player": "Tee Higgins",
     "position": "WR",
-    "slot": "WR",
-    "points": 0,
-    "started": true
+    "slot": "BE",
+    "points": 0.0,
+    "started": false
   },
   {
     "year": 2026,
@@ -182673,7 +182618,7 @@
     "player": "Justin Jefferson",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 15.4,
     "started": true
   },
   {
@@ -182684,7 +182629,7 @@
     "player": "Omar Cooper Jr.",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -182717,7 +182662,7 @@
     "player": "Gavin Bartholomew",
     "position": "TE",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -182725,11 +182670,11 @@
     "week": 16,
     "team": "Rome's Five-Star Chefs",
     "owner": "Najee",
-    "player": "Emari Demercado",
-    "position": "RB",
-    "slot": "BE",
-    "points": 0,
-    "started": false
+    "player": "Malik Washington",
+    "position": "WR",
+    "slot": "WR",
+    "points": 3.3,
+    "started": true
   },
   {
     "year": 2026,
@@ -182739,7 +182684,7 @@
     "player": "Ja'Marr Chase",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 2.5,
     "started": true
   },
   {
@@ -182761,7 +182706,7 @@
     "player": "Travis Etienne Jr.",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 11.9,
     "started": true
   },
   {
@@ -182783,7 +182728,7 @@
     "player": "Tyler Warren",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 12.3,
     "started": true
   },
   {
@@ -182794,7 +182739,7 @@
     "player": "Tony Pollard",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 14.2,
     "started": true
   },
   {
@@ -182848,8 +182793,8 @@
     "owner": "Michael",
     "player": "Woody Marks",
     "position": "RB",
-    "slot": "IR",
-    "points": 0,
+    "slot": "BE",
+    "points": 8.8,
     "started": false
   },
   {
@@ -182871,7 +182816,7 @@
     "player": "Devin Singletary",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 2.9,
     "started": false
   },
   {
@@ -182893,18 +182838,7 @@
     "player": "Tyler Shough",
     "position": "QB",
     "slot": "QB",
-    "points": 0,
-    "started": true
-  },
-  {
-    "year": 2026,
-    "week": 16,
-    "team": "The Wrath of Shiva",
-    "owner": "Michael",
-    "player": "Bengals D/ST",
-    "position": "D/ST",
-    "slot": "D/ST",
-    "points": 0,
+    "points": 13.22,
     "started": true
   },
   {
@@ -182915,8 +182849,19 @@
     "player": "Devaughn Vele",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 11.7,
     "started": false
+  },
+  {
+    "year": 2026,
+    "week": 16,
+    "team": "The Wrath of Shiva",
+    "owner": "Michael",
+    "player": "Commanders D/ST",
+    "position": "D/ST",
+    "slot": "D/ST",
+    "points": 0,
+    "started": true
   },
   {
     "year": 2026,
@@ -182926,7 +182871,7 @@
     "player": "Bijan Robinson",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 28.3,
     "started": true
   },
   {
@@ -182981,7 +182926,7 @@
     "player": "Jordan Mason",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 13.5,
     "started": false
   },
   {
@@ -183014,7 +182959,7 @@
     "player": "Jaguars D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 2.0,
     "started": true
   },
   {
@@ -183036,7 +182981,7 @@
     "player": "Cam Skattebo",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 7.3,
     "started": true
   },
   {
@@ -183058,7 +183003,7 @@
     "player": "C.J. Stroud",
     "position": "QB",
     "slot": "BE",
-    "points": 0,
+    "points": 24.86,
     "started": false
   },
   {
@@ -183069,7 +183014,7 @@
     "player": "Evan McPherson",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 8.0,
     "started": true
   },
   {
@@ -183123,9 +183068,9 @@
     "owner": "Laureano",
     "player": "Brock Bowers",
     "position": "TE",
-    "slot": "TE",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -183135,7 +183080,7 @@
     "player": "David Montgomery",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 6.5,
     "started": true
   },
   {
@@ -183157,7 +183102,7 @@
     "player": "Will Reichard",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 4.0,
     "started": true
   },
   {
@@ -183168,7 +183113,7 @@
     "player": "Mack Hollins",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -183179,7 +183124,7 @@
     "player": "Aaron Jones Sr.",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 14.0,
     "started": true
   },
   {
@@ -183190,7 +183135,7 @@
     "player": "Kirk Cousins",
     "position": "QB",
     "slot": "QB",
-    "points": 0,
+    "points": 9.24,
     "started": true
   },
   {
@@ -183255,9 +183200,9 @@
     "owner": "Laureano",
     "player": "Michael Mayer",
     "position": "TE",
-    "slot": "BE",
+    "slot": "TE",
     "points": 0,
-    "started": false
+    "started": true
   },
   {
     "year": 2026,
@@ -183267,7 +183212,7 @@
     "player": "Texans D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 1.0,
     "started": true
   },
   {
@@ -183300,7 +183245,7 @@
     "player": "Omarion Hampton",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 0.0,
     "started": true
   },
   {
@@ -183476,7 +183421,7 @@
     "player": "Ladd McConkey",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 0.0,
     "started": true
   },
   {
@@ -183498,7 +183443,7 @@
     "player": "Carnell Tate",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 24.1,
     "started": true
   },
   {
@@ -183509,7 +183454,7 @@
     "player": "Alec Pierce",
     "position": "WR",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -183597,7 +183542,7 @@
     "player": "Adonai Mitchell",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 19.5,
     "started": true
   },
   {
@@ -183608,7 +183553,7 @@
     "player": "Samaje Perine",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 6.4,
     "started": false
   },
   {
@@ -183619,7 +183564,7 @@
     "player": "Mike Gesicki",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 2.1,
     "started": true
   },
   {
@@ -183630,7 +183575,7 @@
     "player": "Chargers D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 10.0,
     "started": true
   },
   {
@@ -183663,7 +183608,7 @@
     "player": "Vikings D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 17.0,
     "started": true
   },
   {
@@ -183674,7 +183619,7 @@
     "player": "Spencer Shrader",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 14.0,
     "started": true
   },
   {
@@ -183729,7 +183674,7 @@
     "player": "Lamar Jackson",
     "position": "QB",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -183751,7 +183696,7 @@
     "player": "Zay Flowers",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 28.0,
     "started": true
   },
   {
@@ -183773,7 +183718,7 @@
     "player": "Garrett Wilson",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 11.4,
     "started": true
   },
   {
@@ -183795,7 +183740,7 @@
     "player": "Parker Washington",
     "position": "WR",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -183817,7 +183762,7 @@
     "player": "Xavier Hutchinson",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 0.0,
     "started": true
   },
   {
@@ -183839,7 +183784,7 @@
     "player": "DeMario Douglas",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -183860,7 +183805,7 @@
     "owner": "kevin",
     "player": "Jacory Croskey-Merritt",
     "position": "RB",
-    "slot": "IR",
+    "slot": "BE",
     "points": 0,
     "started": false
   },
@@ -183872,7 +183817,7 @@
     "player": "Joe Burrow",
     "position": "QB",
     "slot": "QB",
-    "points": 0,
+    "points": 19.14,
     "started": true
   },
   {
@@ -183883,7 +183828,7 @@
     "player": "Ollie Gordon II",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 13.2,
     "started": true
   },
   {
@@ -183907,17 +183852,6 @@
     "slot": "RB",
     "points": 0,
     "started": true
-  },
-  {
-    "year": 2026,
-    "week": 17,
-    "team": "THE ALGORITHM",
-    "owner": "kevin",
-    "player": "Matt Gay",
-    "position": "K",
-    "slot": "BE",
-    "points": 0,
-    "started": false
   },
   {
     "year": 2026,
@@ -183949,7 +183883,7 @@
     "player": "Chris Rodriguez Jr.",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 21.8,
     "started": true
   },
   {
@@ -183960,7 +183894,7 @@
     "player": "Jonathan Taylor",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 34.9,
     "started": false
   },
   {
@@ -183993,7 +183927,7 @@
     "player": "Alvin Kamara",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 2.3,
     "started": false
   },
   {
@@ -184026,7 +183960,7 @@
     "player": "Jets D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 13.0,
     "started": true
   },
   {
@@ -184048,7 +183982,7 @@
     "player": "Malik Nabers",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 11.7,
     "started": true
   },
   {
@@ -184102,9 +184036,9 @@
     "owner": "Joseph",
     "player": "Buccaneers D/ST",
     "position": "D/ST",
-    "slot": "D/ST",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -184177,21 +184111,10 @@
     "week": 17,
     "team": "News 13 ",
     "owner": "Joseph",
-    "player": "Laquon Treadwell",
-    "position": "WR",
-    "slot": "BE",
-    "points": 0,
-    "started": false
-  },
-  {
-    "year": 2026,
-    "week": 17,
-    "team": "News 13 ",
-    "owner": "Joseph",
     "player": "Mason Taylor",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 8.0,
     "started": true
   },
   {
@@ -184202,7 +184125,7 @@
     "player": "Dominic Zvada",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 10.0,
     "started": true
   },
   {
@@ -184213,8 +184136,19 @@
     "player": "J.J. McCarthy",
     "position": "QB",
     "slot": "BE",
-    "points": 0,
+    "points": 12.72,
     "started": false
+  },
+  {
+    "year": 2026,
+    "week": 17,
+    "team": "News 13 ",
+    "owner": "Joseph",
+    "player": "Giants D/ST",
+    "position": "D/ST",
+    "slot": "D/ST",
+    "points": 6.0,
+    "started": true
   },
   {
     "year": 2026,
@@ -184257,7 +184191,7 @@
     "player": "Kyle Pitts Sr.",
     "position": "TE",
     "slot": "BE",
-    "points": 0,
+    "points": 4.9,
     "started": false
   },
   {
@@ -184279,7 +184213,7 @@
     "player": "Tank Dell",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 10.4,
     "started": false
   },
   {
@@ -184290,7 +184224,7 @@
     "player": "Caleb Douglas",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 7.9,
     "started": true
   },
   {
@@ -184344,9 +184278,9 @@
     "owner": "Daniel",
     "player": "Brock Purdy",
     "position": "QB",
-    "slot": "QB",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -184356,7 +184290,7 @@
     "player": "Braelon Allen",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 7.2,
     "started": true
   },
   {
@@ -184410,9 +184344,9 @@
     "owner": "Daniel",
     "player": "Mac Jones",
     "position": "QB",
-    "slot": "BE",
+    "slot": "QB",
     "points": 0,
-    "started": false
+    "started": true
   },
   {
     "year": 2026,
@@ -184444,7 +184378,7 @@
     "player": "Drake London",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 18.8,
     "started": true
   },
   {
@@ -184455,7 +184389,7 @@
     "player": "Breece Hall",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 2.3,
     "started": true
   },
   {
@@ -184466,7 +184400,7 @@
     "player": "Drake Maye",
     "position": "QB",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -184477,7 +184411,7 @@
     "player": "Rhamondre Stevenson",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 0.0,
     "started": true
   },
   {
@@ -184488,7 +184422,7 @@
     "player": "Jakobi Meyers",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 12.0,
     "started": false
   },
   {
@@ -184499,7 +184433,7 @@
     "player": "Isaiah Likely",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 4.0,
     "started": true
   },
   {
@@ -184510,7 +184444,7 @@
     "player": "Jordyn Tyson",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 6.8,
     "started": false
   },
   {
@@ -184554,7 +184488,7 @@
     "player": "A.J. Brown",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -184565,7 +184499,7 @@
     "player": "Jason Sanders",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 11.0,
     "started": true
   },
   {
@@ -184576,7 +184510,7 @@
     "player": "Derrick Henry",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 9.9,
     "started": true
   },
   {
@@ -184630,9 +184564,9 @@
     "owner": "Jose",
     "player": "Nico Collins",
     "position": "WR",
-    "slot": "BE",
-    "points": 0,
-    "started": false
+    "slot": "WR",
+    "points": 12.1,
+    "started": true
   },
   {
     "year": 2026,
@@ -184641,9 +184575,9 @@
     "owner": "Jose",
     "player": "Chris Olave",
     "position": "WR",
-    "slot": "BE",
-    "points": 0,
-    "started": false
+    "slot": "WR",
+    "points": 21.9,
+    "started": true
   },
   {
     "year": 2026,
@@ -184653,7 +184587,7 @@
     "player": "Bhayshul Tuten",
     "position": "RB",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -184697,7 +184631,7 @@
     "player": "Trevor Lawrence",
     "position": "QB",
     "slot": "QB",
-    "points": 0,
+    "points": 16.42,
     "started": true
   },
   {
@@ -184719,7 +184653,7 @@
     "player": "Cam Little",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 15.0,
     "started": true
   },
   {
@@ -184730,7 +184664,7 @@
     "player": "Jordan Addison",
     "position": "WR",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -184741,7 +184675,7 @@
     "player": "Brenton Strange",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 10.8,
     "started": true
   },
   {
@@ -184762,9 +184696,9 @@
     "owner": "Jose",
     "player": "Brian Thomas Jr.",
     "position": "WR",
-    "slot": "WR",
-    "points": 0,
-    "started": true
+    "slot": "BE",
+    "points": 1.7,
+    "started": false
   },
   {
     "year": 2026,
@@ -184774,7 +184708,7 @@
     "player": "Justice Hill",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 14.5,
     "started": false
   },
   {
@@ -184785,7 +184719,7 @@
     "player": "Patriots D/ST",
     "position": "D/ST",
     "slot": "BE",
-    "points": 0,
+    "points": 10.0,
     "started": false
   },
   {
@@ -184795,9 +184729,9 @@
     "owner": "Jose",
     "player": "Josh Cameron",
     "position": "WR",
-    "slot": "WR",
-    "points": 0,
-    "started": true
+    "slot": "BE",
+    "points": 10.8,
+    "started": false
   },
   {
     "year": 2026,
@@ -184818,7 +184752,7 @@
     "player": "Ka'imi Fairbairn",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 11.0,
     "started": true
   },
   {
@@ -184829,7 +184763,7 @@
     "player": "T.J. Hockenson",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 18.3,
     "started": true
   },
   {
@@ -184851,7 +184785,7 @@
     "player": "Chase Brown",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 4.0,
     "started": true
   },
   {
@@ -184872,9 +184806,9 @@
     "owner": "Najee",
     "player": "Tee Higgins",
     "position": "WR",
-    "slot": "WR",
-    "points": 0,
-    "started": true
+    "slot": "BE",
+    "points": 0.0,
+    "started": false
   },
   {
     "year": 2026,
@@ -184917,7 +184851,7 @@
     "player": "Justin Jefferson",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 15.4,
     "started": true
   },
   {
@@ -184928,7 +184862,7 @@
     "player": "Omar Cooper Jr.",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -184961,7 +184895,7 @@
     "player": "Gavin Bartholomew",
     "position": "TE",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -184969,11 +184903,11 @@
     "week": 17,
     "team": "Rome's Five-Star Chefs",
     "owner": "Najee",
-    "player": "Emari Demercado",
-    "position": "RB",
-    "slot": "BE",
-    "points": 0,
-    "started": false
+    "player": "Malik Washington",
+    "position": "WR",
+    "slot": "WR",
+    "points": 3.3,
+    "started": true
   },
   {
     "year": 2026,
@@ -184983,7 +184917,7 @@
     "player": "Ja'Marr Chase",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 2.5,
     "started": true
   },
   {
@@ -185005,7 +184939,7 @@
     "player": "Travis Etienne Jr.",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 11.9,
     "started": true
   },
   {
@@ -185027,7 +184961,7 @@
     "player": "Tyler Warren",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 12.3,
     "started": true
   },
   {
@@ -185038,7 +184972,7 @@
     "player": "Tony Pollard",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 14.2,
     "started": true
   },
   {
@@ -185092,8 +185026,8 @@
     "owner": "Michael",
     "player": "Woody Marks",
     "position": "RB",
-    "slot": "IR",
-    "points": 0,
+    "slot": "BE",
+    "points": 8.8,
     "started": false
   },
   {
@@ -185115,7 +185049,7 @@
     "player": "Devin Singletary",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 2.9,
     "started": false
   },
   {
@@ -185137,18 +185071,7 @@
     "player": "Tyler Shough",
     "position": "QB",
     "slot": "QB",
-    "points": 0,
-    "started": true
-  },
-  {
-    "year": 2026,
-    "week": 17,
-    "team": "The Wrath of Shiva",
-    "owner": "Michael",
-    "player": "Bengals D/ST",
-    "position": "D/ST",
-    "slot": "D/ST",
-    "points": 0,
+    "points": 13.22,
     "started": true
   },
   {
@@ -185159,8 +185082,19 @@
     "player": "Devaughn Vele",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 11.7,
     "started": false
+  },
+  {
+    "year": 2026,
+    "week": 17,
+    "team": "The Wrath of Shiva",
+    "owner": "Michael",
+    "player": "Commanders D/ST",
+    "position": "D/ST",
+    "slot": "D/ST",
+    "points": 0,
+    "started": true
   },
   {
     "year": 2026,
@@ -185170,7 +185104,7 @@
     "player": "Bijan Robinson",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 28.3,
     "started": true
   },
   {
@@ -185225,7 +185159,7 @@
     "player": "Jordan Mason",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 13.5,
     "started": false
   },
   {
@@ -185258,7 +185192,7 @@
     "player": "Jaguars D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 2.0,
     "started": true
   },
   {
@@ -185280,7 +185214,7 @@
     "player": "Cam Skattebo",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 7.3,
     "started": true
   },
   {
@@ -185302,7 +185236,7 @@
     "player": "C.J. Stroud",
     "position": "QB",
     "slot": "BE",
-    "points": 0,
+    "points": 24.86,
     "started": false
   },
   {
@@ -185313,7 +185247,7 @@
     "player": "Evan McPherson",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 8.0,
     "started": true
   },
   {
@@ -185367,9 +185301,9 @@
     "owner": "Laureano",
     "player": "Brock Bowers",
     "position": "TE",
-    "slot": "TE",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -185379,7 +185313,7 @@
     "player": "David Montgomery",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 6.5,
     "started": true
   },
   {
@@ -185401,7 +185335,7 @@
     "player": "Will Reichard",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 4.0,
     "started": true
   },
   {
@@ -185412,7 +185346,7 @@
     "player": "Mack Hollins",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -185423,7 +185357,7 @@
     "player": "Aaron Jones Sr.",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 14.0,
     "started": true
   },
   {
@@ -185434,7 +185368,7 @@
     "player": "Kirk Cousins",
     "position": "QB",
     "slot": "QB",
-    "points": 0,
+    "points": 9.24,
     "started": true
   },
   {
@@ -185499,9 +185433,9 @@
     "owner": "Laureano",
     "player": "Michael Mayer",
     "position": "TE",
-    "slot": "BE",
+    "slot": "TE",
     "points": 0,
-    "started": false
+    "started": true
   },
   {
     "year": 2026,
@@ -185511,7 +185445,7 @@
     "player": "Texans D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 1.0,
     "started": true
   },
   {
@@ -185544,7 +185478,7 @@
     "player": "Omarion Hampton",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 0.0,
     "started": true
   },
   {
@@ -185720,7 +185654,7 @@
     "player": "Ladd McConkey",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 0.0,
     "started": true
   },
   {
@@ -185742,7 +185676,7 @@
     "player": "Carnell Tate",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 24.1,
     "started": true
   },
   {
@@ -185753,7 +185687,7 @@
     "player": "Alec Pierce",
     "position": "WR",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -185841,7 +185775,7 @@
     "player": "Adonai Mitchell",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 19.5,
     "started": true
   },
   {
@@ -185852,7 +185786,7 @@
     "player": "Samaje Perine",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 6.4,
     "started": false
   },
   {
@@ -185863,7 +185797,7 @@
     "player": "Mike Gesicki",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 2.1,
     "started": true
   },
   {
@@ -185874,7 +185808,7 @@
     "player": "Chargers D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 10.0,
     "started": true
   },
   {
@@ -185907,7 +185841,7 @@
     "player": "Vikings D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 17.0,
     "started": true
   },
   {
@@ -185918,7 +185852,7 @@
     "player": "Spencer Shrader",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 14.0,
     "started": true
   },
   {
@@ -185973,7 +185907,7 @@
     "player": "Lamar Jackson",
     "position": "QB",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -185995,7 +185929,7 @@
     "player": "Zay Flowers",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 28.0,
     "started": true
   },
   {
@@ -186017,7 +185951,7 @@
     "player": "Garrett Wilson",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 11.4,
     "started": true
   },
   {
@@ -186039,7 +185973,7 @@
     "player": "Parker Washington",
     "position": "WR",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -186061,7 +185995,7 @@
     "player": "Xavier Hutchinson",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 0.0,
     "started": true
   },
   {
@@ -186083,7 +186017,7 @@
     "player": "DeMario Douglas",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
