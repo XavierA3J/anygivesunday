@@ -67,6 +67,64 @@
     ]
   },
   {
+    "player": "Christian McCaffrey",
+    "position": "RB",
+    "overall_started_points": 1569.26,
+    "overall_bench_points": 0.0,
+    "overall_started_games": 69,
+    "overall_bench_games": 16,
+    "best_team_owner": "Daniel",
+    "best_team_started_points": 764.1,
+    "best_team_started_games": 32,
+    "teams": [
+      {
+        "owner": "Daniel",
+        "started_points": 764.1,
+        "started_games": 32,
+        "bench_points": 0.0,
+        "bench_games": 2,
+        "total_points": 764.1,
+        "total_games": 34
+      },
+      {
+        "owner": "Frankie",
+        "started_points": 412.9,
+        "started_games": 16,
+        "bench_points": 0.0,
+        "bench_games": 1,
+        "total_points": 412.9,
+        "total_games": 17
+      },
+      {
+        "owner": "Fabian",
+        "started_points": 344.46,
+        "started_games": 16,
+        "bench_points": 0.0,
+        "bench_games": 1,
+        "total_points": 344.46,
+        "total_games": 17
+      },
+      {
+        "owner": "Sway",
+        "started_points": 47.8,
+        "started_games": 5,
+        "bench_points": 0.0,
+        "bench_games": 11,
+        "total_points": 47.8,
+        "total_games": 16
+      },
+      {
+        "owner": "Joseph",
+        "started_points": 0.0,
+        "started_games": 0,
+        "bench_points": 0.0,
+        "bench_games": 1,
+        "total_points": 0.0,
+        "total_games": 1
+      }
+    ]
+  },
+  {
     "player": "Jahmyr Gibbs",
     "position": "RB",
     "overall_started_points": 1557.0,
@@ -272,64 +330,6 @@
     ]
   },
   {
-    "player": "Christian McCaffrey",
-    "position": "RB",
-    "overall_started_points": 1454.66,
-    "overall_bench_points": 0.0,
-    "overall_started_games": 69,
-    "overall_bench_games": 16,
-    "best_team_owner": "Daniel",
-    "best_team_started_points": 649.5,
-    "best_team_started_games": 32,
-    "teams": [
-      {
-        "owner": "Daniel",
-        "started_points": 649.5,
-        "started_games": 32,
-        "bench_points": 0.0,
-        "bench_games": 2,
-        "total_points": 649.5,
-        "total_games": 34
-      },
-      {
-        "owner": "Frankie",
-        "started_points": 412.9,
-        "started_games": 16,
-        "bench_points": 0.0,
-        "bench_games": 1,
-        "total_points": 412.9,
-        "total_games": 17
-      },
-      {
-        "owner": "Fabian",
-        "started_points": 344.46,
-        "started_games": 16,
-        "bench_points": 0.0,
-        "bench_games": 1,
-        "total_points": 344.46,
-        "total_games": 17
-      },
-      {
-        "owner": "Sway",
-        "started_points": 47.8,
-        "started_games": 5,
-        "bench_points": 0.0,
-        "bench_games": 11,
-        "total_points": 47.8,
-        "total_games": 16
-      },
-      {
-        "owner": "Joseph",
-        "started_points": 0.0,
-        "started_games": 0,
-        "bench_points": 0.0,
-        "bench_games": 1,
-        "total_points": 0.0,
-        "total_games": 1
-      }
-    ]
-  },
-  {
     "player": "Ja'Marr Chase",
     "position": "WR",
     "overall_started_points": 1451.82,
@@ -381,23 +381,14 @@
   {
     "player": "Derrick Henry",
     "position": "RB",
-    "overall_started_points": 1384.3,
+    "overall_started_points": 1382.5,
     "overall_bench_points": 0.0,
     "overall_started_games": 80,
     "overall_bench_games": 5,
-    "best_team_owner": "Xavier",
-    "best_team_started_points": 328.86,
-    "best_team_started_games": 24,
+    "best_team_owner": "Daniel",
+    "best_team_started_points": 327.3,
+    "best_team_started_games": 16,
     "teams": [
-      {
-        "owner": "Xavier",
-        "started_points": 328.86,
-        "started_games": 24,
-        "bench_points": 0.0,
-        "bench_games": 1,
-        "total_points": 328.86,
-        "total_games": 25
-      },
       {
         "owner": "Daniel",
         "started_points": 327.3,
@@ -406,6 +397,15 @@
         "bench_games": 1,
         "total_points": 327.3,
         "total_games": 17
+      },
+      {
+        "owner": "Xavier",
+        "started_points": 327.06,
+        "started_games": 24,
+        "bench_points": 0.0,
+        "bench_games": 1,
+        "total_points": 327.06,
+        "total_games": 25
       },
       {
         "owner": "luis",
@@ -1397,6 +1397,149 @@
     ]
   },
   {
+    "player": "George Kittle",
+    "position": "TE",
+    "overall_started_points": 1011.4,
+    "overall_bench_points": 16.0,
+    "overall_started_games": 68,
+    "overall_bench_games": 17,
+    "best_team_owner": "Michael",
+    "best_team_started_points": 239.9,
+    "best_team_started_games": 14,
+    "teams": [
+      {
+        "owner": "Michael",
+        "started_points": 239.9,
+        "started_games": 14,
+        "bench_points": 0.0,
+        "bench_games": 3,
+        "total_points": 239.9,
+        "total_games": 17
+      },
+      {
+        "owner": "Frankie",
+        "started_points": 227.9,
+        "started_games": 15,
+        "bench_points": 3.2,
+        "bench_games": 2,
+        "total_points": 231.1,
+        "total_games": 17
+      },
+      {
+        "owner": "Luis",
+        "started_points": 187.4,
+        "started_games": 12,
+        "bench_points": 0.0,
+        "bench_games": 1,
+        "total_points": 187.4,
+        "total_games": 13
+      },
+      {
+        "owner": "Jean",
+        "started_points": 177.8,
+        "started_games": 13,
+        "bench_points": 6.8,
+        "bench_games": 4,
+        "total_points": 184.6,
+        "total_games": 17
+      },
+      {
+        "owner": "kevin",
+        "started_points": 155.6,
+        "started_games": 11,
+        "bench_points": 0.0,
+        "bench_games": 6,
+        "total_points": 155.6,
+        "total_games": 17
+      },
+      {
+        "owner": "Joseph",
+        "started_points": 22.8,
+        "started_games": 3,
+        "bench_points": 6.0,
+        "bench_games": 1,
+        "total_points": 28.8,
+        "total_games": 4
+      }
+    ]
+  },
+  {
+    "player": "Stefon Diggs",
+    "position": "WR",
+    "overall_started_points": 1008.0,
+    "overall_bench_points": 102.92,
+    "overall_started_games": 63,
+    "overall_bench_games": 13,
+    "best_team_owner": "Michael",
+    "best_team_started_points": 273.1,
+    "best_team_started_games": 16,
+    "teams": [
+      {
+        "owner": "Michael",
+        "started_points": 273.1,
+        "started_games": 16,
+        "bench_points": 0.0,
+        "bench_games": 1,
+        "total_points": 273.1,
+        "total_games": 17
+      },
+      {
+        "owner": "kevin",
+        "started_points": 271.6,
+        "started_games": 14,
+        "bench_points": 0.0,
+        "bench_games": 1,
+        "total_points": 271.6,
+        "total_games": 15
+      },
+      {
+        "owner": "Sway",
+        "started_points": 191.3,
+        "started_games": 15,
+        "bench_points": 33.6,
+        "bench_games": 3,
+        "total_points": 224.9,
+        "total_games": 18
+      },
+      {
+        "owner": "Najee",
+        "started_points": 131.3,
+        "started_games": 10,
+        "bench_points": 0.0,
+        "bench_games": 1,
+        "total_points": 131.3,
+        "total_games": 11
+      },
+      {
+        "owner": "Xavier",
+        "started_points": 65.1,
+        "started_games": 4,
+        "bench_points": 56.82,
+        "bench_games": 4,
+        "total_points": 121.92,
+        "total_games": 8
+      },
+      {
+        "owner": "Joseph",
+        "started_points": 63.9,
+        "started_games": 3,
+        "bench_points": 0.0,
+        "bench_games": 1,
+        "total_points": 63.9,
+        "total_games": 4
+      },
+      {
+        "owner": "Jose",
+        "started_points": 11.7,
+        "started_games": 1,
+        "bench_points": 12.5,
+        "bench_games": 2,
+        "total_points": 24.2,
+        "total_games": 3
+      }
+    ]
+  },
+  {
     "player": "Chris Olave",
     "position": "WR",
     "overall_started_points": 1003.9,
@@ -1522,6 +1665,64 @@
     ]
   },
   {
+    "player": "Jaxon Smith-Njigba",
+    "position": "WR",
+    "overall_started_points": 969.16,
+    "overall_bench_points": 232.4,
+    "overall_started_games": 40,
+    "overall_bench_games": 24,
+    "best_team_owner": "Laureano",
+    "best_team_started_points": 485.96,
+    "best_team_started_games": 16,
+    "teams": [
+      {
+        "owner": "Laureano",
+        "started_points": 485.96,
+        "started_games": 16,
+        "bench_points": 0.0,
+        "bench_games": 1,
+        "total_points": 485.96,
+        "total_games": 17
+      },
+      {
+        "owner": "Fabian",
+        "started_points": 473.9,
+        "started_games": 23,
+        "bench_points": 152.3,
+        "bench_games": 11,
+        "total_points": 626.2,
+        "total_games": 34
+      },
+      {
+        "owner": "Sway",
+        "started_points": 9.3,
+        "started_games": 1,
+        "bench_points": 13.1,
+        "bench_games": 2,
+        "total_points": 22.4,
+        "total_games": 3
+      },
+      {
+        "owner": "Xavier",
+        "started_points": 0.0,
+        "started_games": 0,
+        "bench_points": 27.0,
+        "bench_games": 6,
+        "total_points": 27.0,
+        "total_games": 6
+      },
+      {
+        "owner": "Joseph",
+        "started_points": 0.0,
+        "started_games": 0,
+        "bench_points": 40.0,
+        "bench_games": 4,
+        "total_points": 40.0,
+        "total_games": 4
+      }
+    ]
+  },
+  {
     "player": "Puka Nacua",
     "position": "WR",
     "overall_started_points": 967.7,
@@ -1576,6 +1777,55 @@
         "bench_games": 0,
         "total_points": 53.7,
         "total_games": 2
+      }
+    ]
+  },
+  {
+    "player": "Rhamondre Stevenson",
+    "position": "RB",
+    "overall_started_points": 940.5,
+    "overall_bench_points": 149.7,
+    "overall_started_games": 59,
+    "overall_bench_games": 26,
+    "best_team_owner": "Xavier",
+    "best_team_started_points": 635.7,
+    "best_team_started_games": 37,
+    "teams": [
+      {
+        "owner": "Xavier",
+        "started_points": 635.7,
+        "started_games": 37,
+        "bench_points": 73.1,
+        "bench_games": 14,
+        "total_points": 708.8,
+        "total_games": 51
+      },
+      {
+        "owner": "Daniel",
+        "started_points": 207.0,
+        "started_games": 13,
+        "bench_points": 30.9,
+        "bench_games": 4,
+        "total_points": 237.9,
+        "total_games": 17
+      },
+      {
+        "owner": "kevin",
+        "started_points": 68.7,
+        "started_games": 5,
+        "bench_points": 0.0,
+        "bench_games": 4,
+        "total_points": 68.7,
+        "total_games": 9
+      },
+      {
+        "owner": "Sway",
+        "started_points": 29.1,
+        "started_games": 4,
+        "bench_points": 45.7,
+        "bench_games": 4,
+        "total_points": 74.8,
+        "total_games": 8
       }
     ]
   },
@@ -1647,73 +1897,6 @@
     ]
   },
   {
-    "player": "George Kittle",
-    "position": "TE",
-    "overall_started_points": 930.4,
-    "overall_bench_points": 16.0,
-    "overall_started_games": 68,
-    "overall_bench_games": 17,
-    "best_team_owner": "Michael",
-    "best_team_started_points": 239.9,
-    "best_team_started_games": 14,
-    "teams": [
-      {
-        "owner": "Michael",
-        "started_points": 239.9,
-        "started_games": 14,
-        "bench_points": 0.0,
-        "bench_games": 3,
-        "total_points": 239.9,
-        "total_games": 17
-      },
-      {
-        "owner": "Luis",
-        "started_points": 187.4,
-        "started_games": 12,
-        "bench_points": 0.0,
-        "bench_games": 1,
-        "total_points": 187.4,
-        "total_games": 13
-      },
-      {
-        "owner": "Jean",
-        "started_points": 177.8,
-        "started_games": 13,
-        "bench_points": 6.8,
-        "bench_games": 4,
-        "total_points": 184.6,
-        "total_games": 17
-      },
-      {
-        "owner": "kevin",
-        "started_points": 155.6,
-        "started_games": 11,
-        "bench_points": 0.0,
-        "bench_games": 6,
-        "total_points": 155.6,
-        "total_games": 17
-      },
-      {
-        "owner": "Frankie",
-        "started_points": 146.9,
-        "started_games": 15,
-        "bench_points": 3.2,
-        "bench_games": 2,
-        "total_points": 150.1,
-        "total_games": 17
-      },
-      {
-        "owner": "Joseph",
-        "started_points": 22.8,
-        "started_games": 3,
-        "bench_points": 6.0,
-        "bench_games": 1,
-        "total_points": 28.8,
-        "total_games": 4
-      }
-    ]
-  },
-  {
     "player": "Breece Hall",
     "position": "RB",
     "overall_started_points": 929.06,
@@ -1772,78 +1955,60 @@
     ]
   },
   {
-    "player": "Stefon Diggs",
+    "player": "Mike Evans",
     "position": "WR",
-    "overall_started_points": 926.4,
-    "overall_bench_points": 102.92,
-    "overall_started_games": 63,
-    "overall_bench_games": 13,
-    "best_team_owner": "Michael",
-    "best_team_started_points": 273.1,
-    "best_team_started_games": 16,
+    "overall_started_points": 926.5,
+    "overall_bench_points": 61.4,
+    "overall_started_games": 59,
+    "overall_bench_games": 26,
+    "best_team_owner": "Najee",
+    "best_team_started_points": 343.6,
+    "best_team_started_games": 22,
     "teams": [
       {
-        "owner": "Michael",
-        "started_points": 273.1,
-        "started_games": 16,
-        "bench_points": 0.0,
-        "bench_games": 1,
-        "total_points": 273.1,
-        "total_games": 17
-      },
-      {
-        "owner": "kevin",
-        "started_points": 271.6,
-        "started_games": 14,
-        "bench_points": 0.0,
-        "bench_games": 1,
-        "total_points": 271.6,
-        "total_games": 15
-      },
-      {
-        "owner": "Sway",
-        "started_points": 191.3,
-        "started_games": 15,
-        "bench_points": 33.6,
+        "owner": "Najee",
+        "started_points": 343.6,
+        "started_games": 22,
+        "bench_points": 7.0,
         "bench_games": 3,
-        "total_points": 224.9,
-        "total_games": 18
+        "total_points": 350.6,
+        "total_games": 25
       },
       {
         "owner": "Xavier",
-        "started_points": 65.1,
-        "started_games": 4,
-        "bench_points": 56.82,
-        "bench_games": 4,
-        "total_points": 121.92,
-        "total_games": 8
+        "started_points": 289.3,
+        "started_games": 16,
+        "bench_points": 33.2,
+        "bench_games": 10,
+        "total_points": 322.5,
+        "total_games": 26
+      },
+      {
+        "owner": "Sway",
+        "started_points": 233.4,
+        "started_games": 15,
+        "bench_points": 0.0,
+        "bench_games": 2,
+        "total_points": 233.4,
+        "total_games": 17
       },
       {
         "owner": "Joseph",
-        "started_points": 63.9,
+        "started_points": 34.0,
         "started_games": 3,
         "bench_points": 0.0,
         "bench_games": 1,
-        "total_points": 63.9,
+        "total_points": 34.0,
         "total_games": 4
       },
       {
-        "owner": "Najee",
-        "started_points": 49.7,
-        "started_games": 10,
-        "bench_points": 0.0,
-        "bench_games": 1,
-        "total_points": 49.7,
-        "total_games": 11
-      },
-      {
-        "owner": "Jose",
-        "started_points": 11.7,
-        "started_games": 1,
-        "bench_points": 12.5,
-        "bench_games": 2,
-        "total_points": 24.2,
-        "total_games": 3
+        "owner": "Frankie",
+        "started_points": 26.2,
+        "started_games": 3,
+        "bench_points": 21.2,
+        "bench_games": 10,
+        "total_points": 47.4,
+        "total_games": 13
       }
     ]
   },
@@ -2116,64 +2281,6 @@
     ]
   },
   {
-    "player": "Mike Evans",
-    "position": "WR",
-    "overall_started_points": 891.1,
-    "overall_bench_points": 61.4,
-    "overall_started_games": 59,
-    "overall_bench_games": 26,
-    "best_team_owner": "Najee",
-    "best_team_started_points": 308.2,
-    "best_team_started_games": 22,
-    "teams": [
-      {
-        "owner": "Najee",
-        "started_points": 308.2,
-        "started_games": 22,
-        "bench_points": 7.0,
-        "bench_games": 3,
-        "total_points": 315.2,
-        "total_games": 25
-      },
-      {
-        "owner": "Xavier",
-        "started_points": 289.3,
-        "started_games": 16,
-        "bench_points": 33.2,
-        "bench_games": 10,
-        "total_points": 322.5,
-        "total_games": 26
-      },
-      {
-        "owner": "Sway",
-        "started_points": 233.4,
-        "started_games": 15,
-        "bench_points": 0.0,
-        "bench_games": 2,
-        "total_points": 233.4,
-        "total_games": 17
-      },
-      {
-        "owner": "Joseph",
-        "started_points": 34.0,
-        "started_games": 3,
-        "bench_points": 0.0,
-        "bench_games": 1,
-        "total_points": 34.0,
-        "total_games": 4
-      },
-      {
-        "owner": "Frankie",
-        "started_points": 26.2,
-        "started_games": 3,
-        "bench_points": 21.2,
-        "bench_games": 10,
-        "total_points": 47.4,
-        "total_games": 13
-      }
-    ]
-  },
-  {
     "player": "Tee Higgins",
     "position": "WR",
     "overall_started_points": 861.4,
@@ -2317,6 +2424,104 @@
     ]
   },
   {
+    "player": "Nico Collins",
+    "position": "WR",
+    "overall_started_points": 852.4,
+    "overall_bench_points": 105.4,
+    "overall_started_games": 49,
+    "overall_bench_games": 24,
+    "best_team_owner": "Xavier",
+    "best_team_started_points": 400.6,
+    "best_team_started_games": 24,
+    "teams": [
+      {
+        "owner": "Xavier",
+        "started_points": 400.6,
+        "started_games": 24,
+        "bench_points": 78.5,
+        "bench_games": 10,
+        "total_points": 479.1,
+        "total_games": 34
+      },
+      {
+        "owner": "Jose",
+        "started_points": 243.0,
+        "started_games": 14,
+        "bench_points": 0.0,
+        "bench_games": 3,
+        "total_points": 243.0,
+        "total_games": 17
+      },
+      {
+        "owner": "Sway",
+        "started_points": 208.8,
+        "started_games": 11,
+        "bench_points": 0.0,
+        "bench_games": 6,
+        "total_points": 208.8,
+        "total_games": 17
+      },
+      {
+        "owner": "Najee",
+        "started_points": 0.0,
+        "started_games": 0,
+        "bench_points": 14.4,
+        "bench_games": 2,
+        "total_points": 14.4,
+        "total_games": 2
+      },
+      {
+        "owner": "Fabian",
+        "started_points": 0.0,
+        "started_games": 0,
+        "bench_points": 12.5,
+        "bench_games": 3,
+        "total_points": 12.5,
+        "total_games": 3
+      }
+    ]
+  },
+  {
+    "player": "Trey McBride",
+    "position": "TE",
+    "overall_started_points": 850.4,
+    "overall_bench_points": 110.4,
+    "overall_started_games": 49,
+    "overall_bench_games": 11,
+    "best_team_owner": "Luis",
+    "best_team_started_points": 493.3,
+    "best_team_started_games": 28,
+    "teams": [
+      {
+        "owner": "Luis",
+        "started_points": 493.3,
+        "started_games": 28,
+        "bench_points": 0.0,
+        "bench_games": 1,
+        "total_points": 493.3,
+        "total_games": 29
+      },
+      {
+        "owner": "Jose",
+        "started_points": 351.9,
+        "started_games": 20,
+        "bench_points": 0.0,
+        "bench_games": 2,
+        "total_points": 351.9,
+        "total_games": 22
+      },
+      {
+        "owner": "kevin",
+        "started_points": 5.2,
+        "started_games": 1,
+        "bench_points": 110.4,
+        "bench_games": 8,
+        "total_points": 115.6,
+        "total_games": 9
+      }
+    ]
+  },
+  {
     "player": "Travis Etienne Jr.",
     "position": "RB",
     "overall_started_points": 842.7,
@@ -2362,64 +2567,6 @@
         "bench_games": 3,
         "total_points": 150.0,
         "total_games": 11
-      }
-    ]
-  },
-  {
-    "player": "Nico Collins",
-    "position": "WR",
-    "overall_started_points": 815.8,
-    "overall_bench_points": 105.4,
-    "overall_started_games": 49,
-    "overall_bench_games": 24,
-    "best_team_owner": "Xavier",
-    "best_team_started_points": 400.6,
-    "best_team_started_games": 24,
-    "teams": [
-      {
-        "owner": "Xavier",
-        "started_points": 400.6,
-        "started_games": 24,
-        "bench_points": 78.5,
-        "bench_games": 10,
-        "total_points": 479.1,
-        "total_games": 34
-      },
-      {
-        "owner": "Sway",
-        "started_points": 208.8,
-        "started_games": 11,
-        "bench_points": 0.0,
-        "bench_games": 6,
-        "total_points": 208.8,
-        "total_games": 17
-      },
-      {
-        "owner": "Jose",
-        "started_points": 206.4,
-        "started_games": 14,
-        "bench_points": 0.0,
-        "bench_games": 3,
-        "total_points": 206.4,
-        "total_games": 17
-      },
-      {
-        "owner": "Najee",
-        "started_points": 0.0,
-        "started_games": 0,
-        "bench_points": 14.4,
-        "bench_games": 2,
-        "total_points": 14.4,
-        "total_games": 2
-      },
-      {
-        "owner": "Fabian",
-        "started_points": 0.0,
-        "started_games": 0,
-        "bench_points": 12.5,
-        "bench_games": 3,
-        "total_points": 12.5,
-        "total_games": 3
       }
     ]
   },
@@ -2643,6 +2790,73 @@
     ]
   },
   {
+    "player": "Chuba Hubbard",
+    "position": "RB",
+    "overall_started_points": 786.5,
+    "overall_bench_points": 205.5,
+    "overall_started_games": 43,
+    "overall_bench_games": 31,
+    "best_team_owner": "kevin",
+    "best_team_started_points": 327.0,
+    "best_team_started_games": 13,
+    "teams": [
+      {
+        "owner": "kevin",
+        "started_points": 327.0,
+        "started_games": 13,
+        "bench_points": 15.3,
+        "bench_games": 3,
+        "total_points": 342.3,
+        "total_games": 16
+      },
+      {
+        "owner": "Sway",
+        "started_points": 153.8,
+        "started_games": 9,
+        "bench_points": 55.2,
+        "bench_games": 9,
+        "total_points": 209.0,
+        "total_games": 18
+      },
+      {
+        "owner": "Joseph",
+        "started_points": 144.4,
+        "started_games": 9,
+        "bench_points": 74.7,
+        "bench_games": 8,
+        "total_points": 219.1,
+        "total_games": 17
+      },
+      {
+        "owner": "Daniel",
+        "started_points": 81.0,
+        "started_games": 4,
+        "bench_points": 0.0,
+        "bench_games": 0,
+        "total_points": 81.0,
+        "total_games": 4
+      },
+      {
+        "owner": "Luis",
+        "started_points": 80.3,
+        "started_games": 8,
+        "bench_points": 41.4,
+        "bench_games": 9,
+        "total_points": 121.7,
+        "total_games": 17
+      },
+      {
+        "owner": "Michael",
+        "started_points": 0.0,
+        "started_games": 0,
+        "bench_points": 18.9,
+        "bench_games": 2,
+        "total_points": 18.9,
+        "total_games": 2
+      }
+    ]
+  },
+  {
     "player": "Drake London",
     "position": "WR",
     "overall_started_points": 776.7,
@@ -2688,64 +2902,6 @@
         "bench_games": 14,
         "total_points": 170.28,
         "total_games": 17
-      }
-    ]
-  },
-  {
-    "player": "Jaxon Smith-Njigba",
-    "position": "WR",
-    "overall_started_points": 772.36,
-    "overall_bench_points": 232.4,
-    "overall_started_games": 40,
-    "overall_bench_games": 24,
-    "best_team_owner": "Fabian",
-    "best_team_started_points": 473.9,
-    "best_team_started_games": 23,
-    "teams": [
-      {
-        "owner": "Fabian",
-        "started_points": 473.9,
-        "started_games": 23,
-        "bench_points": 152.3,
-        "bench_games": 11,
-        "total_points": 626.2,
-        "total_games": 34
-      },
-      {
-        "owner": "Laureano",
-        "started_points": 289.16,
-        "started_games": 16,
-        "bench_points": 0.0,
-        "bench_games": 1,
-        "total_points": 289.16,
-        "total_games": 17
-      },
-      {
-        "owner": "Sway",
-        "started_points": 9.3,
-        "started_games": 1,
-        "bench_points": 13.1,
-        "bench_games": 2,
-        "total_points": 22.4,
-        "total_games": 3
-      },
-      {
-        "owner": "Xavier",
-        "started_points": 0.0,
-        "started_games": 0,
-        "bench_points": 27.0,
-        "bench_games": 6,
-        "total_points": 27.0,
-        "total_games": 6
-      },
-      {
-        "owner": "Joseph",
-        "started_points": 0.0,
-        "started_games": 0,
-        "bench_points": 40.0,
-        "bench_games": 4,
-        "total_points": 40.0,
-        "total_games": 4
       }
     ]
   },
@@ -2810,21 +2966,21 @@
   {
     "player": "David Montgomery",
     "position": "RB",
-    "overall_started_points": 739.94,
+    "overall_started_points": 742.34,
     "overall_bench_points": 134.9,
     "overall_started_games": 60,
     "overall_bench_games": 25,
     "best_team_owner": "Laureano",
-    "best_team_started_points": 220.62,
+    "best_team_started_points": 223.02,
     "best_team_started_games": 23,
     "teams": [
       {
         "owner": "Laureano",
-        "started_points": 220.62,
+        "started_points": 223.02,
         "started_games": 23,
         "bench_points": 43.7,
         "bench_games": 11,
-        "total_points": 264.32,
+        "total_points": 266.72,
         "total_games": 34
       },
       {
@@ -2853,46 +3009,6 @@
         "bench_games": 8,
         "total_points": 176.6,
         "total_games": 17
-      }
-    ]
-  },
-  {
-    "player": "Trey McBride",
-    "position": "TE",
-    "overall_started_points": 738.2,
-    "overall_bench_points": 110.4,
-    "overall_started_games": 49,
-    "overall_bench_games": 11,
-    "best_team_owner": "Luis",
-    "best_team_started_points": 381.1,
-    "best_team_started_games": 28,
-    "teams": [
-      {
-        "owner": "Luis",
-        "started_points": 381.1,
-        "started_games": 28,
-        "bench_points": 0.0,
-        "bench_games": 1,
-        "total_points": 381.1,
-        "total_games": 29
-      },
-      {
-        "owner": "Jose",
-        "started_points": 351.9,
-        "started_games": 20,
-        "bench_points": 0.0,
-        "bench_games": 2,
-        "total_points": 351.9,
-        "total_games": 22
-      },
-      {
-        "owner": "kevin",
-        "started_points": 5.2,
-        "started_games": 1,
-        "bench_points": 110.4,
-        "bench_games": 8,
-        "total_points": 115.6,
-        "total_games": 9
       }
     ]
   },
@@ -2982,55 +3098,6 @@
         "bench_games": 0,
         "total_points": 24.6,
         "total_games": 3
-      }
-    ]
-  },
-  {
-    "player": "Rhamondre Stevenson",
-    "position": "RB",
-    "overall_started_points": 676.5,
-    "overall_bench_points": 149.7,
-    "overall_started_games": 59,
-    "overall_bench_games": 26,
-    "best_team_owner": "Xavier",
-    "best_team_started_points": 371.7,
-    "best_team_started_games": 37,
-    "teams": [
-      {
-        "owner": "Xavier",
-        "started_points": 371.7,
-        "started_games": 37,
-        "bench_points": 73.1,
-        "bench_games": 14,
-        "total_points": 444.8,
-        "total_games": 51
-      },
-      {
-        "owner": "Daniel",
-        "started_points": 207.0,
-        "started_games": 13,
-        "bench_points": 30.9,
-        "bench_games": 4,
-        "total_points": 237.9,
-        "total_games": 17
-      },
-      {
-        "owner": "kevin",
-        "started_points": 68.7,
-        "started_games": 5,
-        "bench_points": 0.0,
-        "bench_games": 4,
-        "total_points": 68.7,
-        "total_games": 9
-      },
-      {
-        "owner": "Sway",
-        "started_points": 29.1,
-        "started_games": 4,
-        "bench_points": 45.7,
-        "bench_games": 4,
-        "total_points": 74.8,
-        "total_games": 8
       }
     ]
   },
@@ -3301,7 +3368,7 @@
     "player": "Austin Ekeler",
     "position": "RB",
     "overall_started_points": 653.7,
-    "overall_bench_points": 48.7,
+    "overall_bench_points": 84.1,
     "overall_started_games": 39,
     "overall_bench_games": 23,
     "best_team_owner": "Sway",
@@ -3339,9 +3406,9 @@
         "owner": "Najee",
         "started_points": 9.2,
         "started_games": 1,
-        "bench_points": 6.4,
+        "bench_points": 41.8,
         "bench_games": 7,
-        "total_points": 15.6,
+        "total_points": 51.0,
         "total_games": 8
       },
       {
@@ -3359,7 +3426,7 @@
     "player": "Keenan Allen",
     "position": "WR",
     "overall_started_points": 633.86,
-    "overall_bench_points": 228.5,
+    "overall_bench_points": 248.3,
     "overall_started_games": 40,
     "overall_bench_games": 43,
     "best_team_owner": "Joseph",
@@ -3397,9 +3464,9 @@
         "owner": "kevin",
         "started_points": 44.3,
         "started_games": 5,
-        "bench_points": 0.0,
+        "bench_points": 19.8,
         "bench_games": 6,
-        "total_points": 44.3,
+        "total_points": 64.1,
         "total_games": 11
       },
       {
@@ -3633,6 +3700,46 @@
     ]
   },
   {
+    "player": "Bucky Irving",
+    "position": "RB",
+    "overall_started_points": 606.9,
+    "overall_bench_points": 81.7,
+    "overall_started_games": 33,
+    "overall_bench_games": 17,
+    "best_team_owner": "Fabian",
+    "best_team_started_points": 367.4,
+    "best_team_started_games": 19,
+    "teams": [
+      {
+        "owner": "Fabian",
+        "started_points": 367.4,
+        "started_games": 19,
+        "bench_points": 16.1,
+        "bench_games": 10,
+        "total_points": 383.5,
+        "total_games": 29
+      },
+      {
+        "owner": "Najee",
+        "started_points": 198.4,
+        "started_games": 11,
+        "bench_points": 65.6,
+        "bench_games": 7,
+        "total_points": 264.0,
+        "total_games": 18
+      },
+      {
+        "owner": "Laureano",
+        "started_points": 41.1,
+        "started_games": 3,
+        "bench_points": 0.0,
+        "bench_games": 0,
+        "total_points": 41.1,
+        "total_games": 3
+      }
+    ]
+  },
+  {
     "player": "Deebo Samuel",
     "position": "WR",
     "overall_started_points": 602.9,
@@ -3789,73 +3896,6 @@
     ]
   },
   {
-    "player": "Chuba Hubbard",
-    "position": "RB",
-    "overall_started_points": 592.7,
-    "overall_bench_points": 205.5,
-    "overall_started_games": 43,
-    "overall_bench_games": 31,
-    "best_team_owner": "Sway",
-    "best_team_started_points": 153.8,
-    "best_team_started_games": 9,
-    "teams": [
-      {
-        "owner": "Sway",
-        "started_points": 153.8,
-        "started_games": 9,
-        "bench_points": 55.2,
-        "bench_games": 9,
-        "total_points": 209.0,
-        "total_games": 18
-      },
-      {
-        "owner": "Joseph",
-        "started_points": 144.4,
-        "started_games": 9,
-        "bench_points": 74.7,
-        "bench_games": 8,
-        "total_points": 219.1,
-        "total_games": 17
-      },
-      {
-        "owner": "kevin",
-        "started_points": 133.2,
-        "started_games": 13,
-        "bench_points": 15.3,
-        "bench_games": 3,
-        "total_points": 148.5,
-        "total_games": 16
-      },
-      {
-        "owner": "Daniel",
-        "started_points": 81.0,
-        "started_games": 4,
-        "bench_points": 0.0,
-        "bench_games": 0,
-        "total_points": 81.0,
-        "total_games": 4
-      },
-      {
-        "owner": "Luis",
-        "started_points": 80.3,
-        "started_games": 8,
-        "bench_points": 41.4,
-        "bench_games": 9,
-        "total_points": 121.7,
-        "total_games": 17
-      },
-      {
-        "owner": "Michael",
-        "started_points": 0.0,
-        "started_games": 0,
-        "bench_points": 18.9,
-        "bench_games": 2,
-        "total_points": 18.9,
-        "total_games": 2
-      }
-    ]
-  },
-  {
     "player": "Brock Bowers",
     "position": "TE",
     "overall_started_points": 592.7,
@@ -3892,6 +3932,64 @@
         "bench_games": 9,
         "total_points": 155.8,
         "total_games": 17
+      }
+    ]
+  },
+  {
+    "player": "Jayden Daniels",
+    "position": "QB",
+    "overall_started_points": 585.16,
+    "overall_bench_points": 99.34,
+    "overall_started_games": 32,
+    "overall_bench_games": 17,
+    "best_team_owner": "Xavier",
+    "best_team_started_points": 340.36,
+    "best_team_started_games": 15,
+    "teams": [
+      {
+        "owner": "Xavier",
+        "started_points": 340.36,
+        "started_games": 15,
+        "bench_points": 30.24,
+        "bench_games": 2,
+        "total_points": 370.6,
+        "total_games": 17
+      },
+      {
+        "owner": "kevin",
+        "started_points": 110.0,
+        "started_games": 6,
+        "bench_points": 49.24,
+        "bench_games": 8,
+        "total_points": 159.24,
+        "total_games": 14
+      },
+      {
+        "owner": "Sway",
+        "started_points": 94.98,
+        "started_games": 9,
+        "bench_points": 0.0,
+        "bench_games": 0,
+        "total_points": 94.98,
+        "total_games": 9
+      },
+      {
+        "owner": "Laureano",
+        "started_points": 39.82,
+        "started_games": 2,
+        "bench_points": 17.14,
+        "bench_games": 3,
+        "total_points": 56.96,
+        "total_games": 5
+      },
+      {
+        "owner": "Jose",
+        "started_points": 0.0,
+        "started_games": 0,
+        "bench_points": 2.72,
+        "bench_games": 4,
+        "total_points": 2.72,
+        "total_games": 4
       }
     ]
   },
@@ -4101,64 +4199,6 @@
         "bench_games": 19,
         "total_points": 713.48,
         "total_games": 46
-      }
-    ]
-  },
-  {
-    "player": "Jayden Daniels",
-    "position": "QB",
-    "overall_started_points": 542.56,
-    "overall_bench_points": 99.34,
-    "overall_started_games": 32,
-    "overall_bench_games": 17,
-    "best_team_owner": "Xavier",
-    "best_team_started_points": 340.36,
-    "best_team_started_games": 15,
-    "teams": [
-      {
-        "owner": "Xavier",
-        "started_points": 340.36,
-        "started_games": 15,
-        "bench_points": 30.24,
-        "bench_games": 2,
-        "total_points": 370.6,
-        "total_games": 17
-      },
-      {
-        "owner": "kevin",
-        "started_points": 110.0,
-        "started_games": 6,
-        "bench_points": 49.24,
-        "bench_games": 8,
-        "total_points": 159.24,
-        "total_games": 14
-      },
-      {
-        "owner": "Sway",
-        "started_points": 52.38,
-        "started_games": 9,
-        "bench_points": 0.0,
-        "bench_games": 0,
-        "total_points": 52.38,
-        "total_games": 9
-      },
-      {
-        "owner": "Laureano",
-        "started_points": 39.82,
-        "started_games": 2,
-        "bench_points": 17.14,
-        "bench_games": 3,
-        "total_points": 56.96,
-        "total_games": 5
-      },
-      {
-        "owner": "Jose",
-        "started_points": 0.0,
-        "started_games": 0,
-        "bench_points": 2.72,
-        "bench_games": 4,
-        "total_points": 2.72,
-        "total_games": 4
       }
     ]
   },
@@ -4462,6 +4502,46 @@
     ]
   },
   {
+    "player": "Ashton Jeanty",
+    "position": "RB",
+    "overall_started_points": 515.1,
+    "overall_bench_points": 0.0,
+    "overall_started_games": 33,
+    "overall_bench_games": 1,
+    "best_team_owner": "Michael",
+    "best_team_started_points": 266.4,
+    "best_team_started_games": 17,
+    "teams": [
+      {
+        "owner": "Michael",
+        "started_points": 266.4,
+        "started_games": 17,
+        "bench_points": 0.0,
+        "bench_games": 0,
+        "total_points": 266.4,
+        "total_games": 17
+      },
+      {
+        "owner": "Xavier",
+        "started_points": 229.3,
+        "started_games": 14,
+        "bench_points": 0.0,
+        "bench_games": 1,
+        "total_points": 229.3,
+        "total_games": 15
+      },
+      {
+        "owner": "kevin",
+        "started_points": 19.4,
+        "started_games": 2,
+        "bench_points": 0.0,
+        "bench_games": 0,
+        "total_points": 19.4,
+        "total_games": 2
+      }
+    ]
+  },
+  {
     "player": "James Conner",
     "position": "RB",
     "overall_started_points": 511.9,
@@ -4707,6 +4787,55 @@
         "bench_points": 42.72,
         "bench_games": 3,
         "total_points": 42.72,
+        "total_games": 3
+      }
+    ]
+  },
+  {
+    "player": "49ers D/ST",
+    "position": "D/ST",
+    "overall_started_points": 493.5,
+    "overall_bench_points": 25.0,
+    "overall_started_games": 60,
+    "overall_bench_games": 9,
+    "best_team_owner": "Daniel",
+    "best_team_started_points": 386.0,
+    "best_team_started_games": 42,
+    "teams": [
+      {
+        "owner": "Daniel",
+        "started_points": 386.0,
+        "started_games": 42,
+        "bench_points": 0.0,
+        "bench_games": 2,
+        "total_points": 386.0,
+        "total_games": 44
+      },
+      {
+        "owner": "Luis",
+        "started_points": 77.0,
+        "started_games": 13,
+        "bench_points": 25.0,
+        "bench_games": 7,
+        "total_points": 102.0,
+        "total_games": 20
+      },
+      {
+        "owner": "Frankie",
+        "started_points": 16.5,
+        "started_games": 2,
+        "bench_points": 0.0,
+        "bench_games": 0,
+        "total_points": 16.5,
+        "total_games": 2
+      },
+      {
+        "owner": "kevin",
+        "started_points": 14.0,
+        "started_games": 3,
+        "bench_points": 0.0,
+        "bench_games": 0,
+        "total_points": 14.0,
         "total_games": 3
       }
     ]
@@ -5002,42 +5131,42 @@
     ]
   },
   {
-    "player": "Bucky Irving",
-    "position": "RB",
-    "overall_started_points": 460.5,
-    "overall_bench_points": 81.7,
-    "overall_started_games": 33,
-    "overall_bench_games": 17,
+    "player": "Baker Mayfield",
+    "position": "QB",
+    "overall_started_points": 463.16,
+    "overall_bench_points": 398.58,
+    "overall_started_games": 28,
+    "overall_bench_games": 21,
     "best_team_owner": "Fabian",
-    "best_team_started_points": 221.0,
-    "best_team_started_games": 19,
+    "best_team_started_points": 291.24,
+    "best_team_started_games": 18,
     "teams": [
       {
         "owner": "Fabian",
-        "started_points": 221.0,
-        "started_games": 19,
-        "bench_points": 16.1,
-        "bench_games": 10,
-        "total_points": 237.1,
-        "total_games": 29
+        "started_points": 291.24,
+        "started_games": 18,
+        "bench_points": 285.5,
+        "bench_games": 13,
+        "total_points": 576.74,
+        "total_games": 31
       },
       {
         "owner": "Najee",
-        "started_points": 198.4,
-        "started_games": 11,
-        "bench_points": 65.6,
+        "started_points": 171.92,
+        "started_games": 10,
+        "bench_points": 99.78,
         "bench_games": 7,
-        "total_points": 264.0,
-        "total_games": 18
+        "total_points": 271.7,
+        "total_games": 17
       },
       {
-        "owner": "Laureano",
-        "started_points": 41.1,
-        "started_games": 3,
-        "bench_points": 0.0,
-        "bench_games": 0,
-        "total_points": 41.1,
-        "total_games": 3
+        "owner": "Sway",
+        "started_points": 0.0,
+        "started_games": 0,
+        "bench_points": 13.3,
+        "bench_games": 1,
+        "total_points": 13.3,
+        "total_games": 1
       }
     ]
   },
@@ -5618,41 +5747,90 @@
     ]
   },
   {
-    "player": "Ashton Jeanty",
-    "position": "RB",
-    "overall_started_points": 432.3,
-    "overall_bench_points": 0.0,
-    "overall_started_games": 33,
-    "overall_bench_games": 1,
-    "best_team_owner": "Xavier",
-    "best_team_started_points": 229.3,
-    "best_team_started_games": 14,
+    "player": "Ka'imi Fairbairn",
+    "position": "K",
+    "overall_started_points": 429.0,
+    "overall_bench_points": 33.0,
+    "overall_started_games": 39,
+    "overall_bench_games": 6,
+    "best_team_owner": "Najee",
+    "best_team_started_points": 345.0,
+    "best_team_started_games": 30,
     "teams": [
       {
-        "owner": "Xavier",
-        "started_points": 229.3,
-        "started_games": 14,
-        "bench_points": 0.0,
-        "bench_games": 1,
-        "total_points": 229.3,
-        "total_games": 15
+        "owner": "Najee",
+        "started_points": 345.0,
+        "started_games": 30,
+        "bench_points": 33.0,
+        "bench_games": 5,
+        "total_points": 378.0,
+        "total_games": 35
       },
       {
-        "owner": "Michael",
-        "started_points": 183.6,
-        "started_games": 17,
+        "owner": "Luis",
+        "started_points": 51.0,
+        "started_games": 4,
         "bench_points": 0.0,
         "bench_games": 0,
-        "total_points": 183.6,
+        "total_points": 51.0,
+        "total_games": 4
+      },
+      {
+        "owner": "Xavier",
+        "started_points": 30.0,
+        "started_games": 4,
+        "bench_points": 0.0,
+        "bench_games": 1,
+        "total_points": 30.0,
+        "total_games": 5
+      },
+      {
+        "owner": "Laureano",
+        "started_points": 3.0,
+        "started_games": 1,
+        "bench_points": 0.0,
+        "bench_games": 0,
+        "total_points": 3.0,
+        "total_games": 1
+      }
+    ]
+  },
+  {
+    "player": "Tetairoa McMillan",
+    "position": "WR",
+    "overall_started_points": 421.8,
+    "overall_bench_points": 10.2,
+    "overall_started_games": 31,
+    "overall_bench_games": 3,
+    "best_team_owner": "Frankie",
+    "best_team_started_points": 226.1,
+    "best_team_started_games": 16,
+    "teams": [
+      {
+        "owner": "Frankie",
+        "started_points": 226.1,
+        "started_games": 16,
+        "bench_points": 0.0,
+        "bench_games": 1,
+        "total_points": 226.1,
         "total_games": 17
       },
       {
-        "owner": "kevin",
-        "started_points": 19.4,
+        "owner": "Jose",
+        "started_points": 165.9,
+        "started_games": 13,
+        "bench_points": 10.2,
+        "bench_games": 2,
+        "total_points": 176.1,
+        "total_games": 15
+      },
+      {
+        "owner": "Sway",
+        "started_points": 29.8,
         "started_games": 2,
         "bench_points": 0.0,
         "bench_games": 0,
-        "total_points": 19.4,
+        "total_points": 29.8,
         "total_games": 2
       }
     ]
@@ -5806,46 +5984,6 @@
         "bench_games": 9,
         "total_points": 116.9,
         "total_games": 9
-      }
-    ]
-  },
-  {
-    "player": "Baker Mayfield",
-    "position": "QB",
-    "overall_started_points": 407.0,
-    "overall_bench_points": 398.58,
-    "overall_started_games": 28,
-    "overall_bench_games": 21,
-    "best_team_owner": "Fabian",
-    "best_team_started_points": 235.08,
-    "best_team_started_games": 18,
-    "teams": [
-      {
-        "owner": "Fabian",
-        "started_points": 235.08,
-        "started_games": 18,
-        "bench_points": 285.5,
-        "bench_games": 13,
-        "total_points": 520.58,
-        "total_games": 31
-      },
-      {
-        "owner": "Najee",
-        "started_points": 171.92,
-        "started_games": 10,
-        "bench_points": 99.78,
-        "bench_games": 7,
-        "total_points": 271.7,
-        "total_games": 17
-      },
-      {
-        "owner": "Sway",
-        "started_points": 0.0,
-        "started_games": 0,
-        "bench_points": 13.3,
-        "bench_games": 1,
-        "total_points": 13.3,
-        "total_games": 1
       }
     ]
   },
@@ -6104,104 +6242,6 @@
     ]
   },
   {
-    "player": "Ka'imi Fairbairn",
-    "position": "K",
-    "overall_started_points": 399.0,
-    "overall_bench_points": 33.0,
-    "overall_started_games": 39,
-    "overall_bench_games": 6,
-    "best_team_owner": "Najee",
-    "best_team_started_points": 315.0,
-    "best_team_started_games": 30,
-    "teams": [
-      {
-        "owner": "Najee",
-        "started_points": 315.0,
-        "started_games": 30,
-        "bench_points": 33.0,
-        "bench_games": 5,
-        "total_points": 348.0,
-        "total_games": 35
-      },
-      {
-        "owner": "Luis",
-        "started_points": 51.0,
-        "started_games": 4,
-        "bench_points": 0.0,
-        "bench_games": 0,
-        "total_points": 51.0,
-        "total_games": 4
-      },
-      {
-        "owner": "Xavier",
-        "started_points": 30.0,
-        "started_games": 4,
-        "bench_points": 0.0,
-        "bench_games": 1,
-        "total_points": 30.0,
-        "total_games": 5
-      },
-      {
-        "owner": "Laureano",
-        "started_points": 3.0,
-        "started_games": 1,
-        "bench_points": 0.0,
-        "bench_games": 0,
-        "total_points": 3.0,
-        "total_games": 1
-      }
-    ]
-  },
-  {
-    "player": "49ers D/ST",
-    "position": "D/ST",
-    "overall_started_points": 397.5,
-    "overall_bench_points": 25.0,
-    "overall_started_games": 60,
-    "overall_bench_games": 9,
-    "best_team_owner": "Daniel",
-    "best_team_started_points": 290.0,
-    "best_team_started_games": 42,
-    "teams": [
-      {
-        "owner": "Daniel",
-        "started_points": 290.0,
-        "started_games": 42,
-        "bench_points": 0.0,
-        "bench_games": 2,
-        "total_points": 290.0,
-        "total_games": 44
-      },
-      {
-        "owner": "Luis",
-        "started_points": 77.0,
-        "started_games": 13,
-        "bench_points": 25.0,
-        "bench_games": 7,
-        "total_points": 102.0,
-        "total_games": 20
-      },
-      {
-        "owner": "Frankie",
-        "started_points": 16.5,
-        "started_games": 2,
-        "bench_points": 0.0,
-        "bench_games": 0,
-        "total_points": 16.5,
-        "total_games": 2
-      },
-      {
-        "owner": "kevin",
-        "started_points": 14.0,
-        "started_games": 3,
-        "bench_points": 0.0,
-        "bench_games": 0,
-        "total_points": 14.0,
-        "total_games": 3
-      }
-    ]
-  },
-  {
     "player": "Jake Bates",
     "position": "K",
     "overall_started_points": 396.0,
@@ -6398,6 +6438,64 @@
     ]
   },
   {
+    "player": "Ladd McConkey",
+    "position": "WR",
+    "overall_started_points": 383.3,
+    "overall_bench_points": 146.1,
+    "overall_started_games": 36,
+    "overall_bench_games": 15,
+    "best_team_owner": "Najee",
+    "best_team_started_points": 164.9,
+    "best_team_started_games": 13,
+    "teams": [
+      {
+        "owner": "Najee",
+        "started_points": 164.9,
+        "started_games": 13,
+        "bench_points": 0.0,
+        "bench_games": 1,
+        "total_points": 164.9,
+        "total_games": 14
+      },
+      {
+        "owner": "kevin",
+        "started_points": 112.0,
+        "started_games": 7,
+        "bench_points": 105.9,
+        "bench_games": 8,
+        "total_points": 217.9,
+        "total_games": 15
+      },
+      {
+        "owner": "Fabian",
+        "started_points": 86.4,
+        "started_games": 13,
+        "bench_points": 20.7,
+        "bench_games": 4,
+        "total_points": 107.1,
+        "total_games": 17
+      },
+      {
+        "owner": "Joseph",
+        "started_points": 20.0,
+        "started_games": 3,
+        "bench_points": 0.0,
+        "bench_games": 0,
+        "total_points": 20.0,
+        "total_games": 3
+      },
+      {
+        "owner": "Frankie",
+        "started_points": 0.0,
+        "started_games": 0,
+        "bench_points": 19.5,
+        "bench_games": 2,
+        "total_points": 19.5,
+        "total_games": 2
+      }
+    ]
+  },
+  {
     "player": "Christian Kirk",
     "position": "WR",
     "overall_started_points": 373.0,
@@ -6459,7 +6557,7 @@
     "player": "Patriots D/ST",
     "position": "D/ST",
     "overall_started_points": 372.5,
-    "overall_bench_points": 65.0,
+    "overall_bench_points": 71.0,
     "overall_started_games": 50,
     "overall_bench_games": 9,
     "best_team_owner": "Xavier",
@@ -6515,9 +6613,9 @@
         "owner": "Jose",
         "started_points": 0.0,
         "started_games": 0,
-        "bench_points": 60.0,
+        "bench_points": 66.0,
         "bench_games": 6,
-        "total_points": 60.0,
+        "total_points": 66.0,
         "total_games": 6
       }
     ]
@@ -6617,6 +6715,37 @@
         "bench_games": 14,
         "total_points": 80.9,
         "total_games": 17
+      }
+    ]
+  },
+  {
+    "player": "Emeka Egbuka",
+    "position": "WR",
+    "overall_started_points": 360.1,
+    "overall_bench_points": 27.0,
+    "overall_started_games": 28,
+    "overall_bench_games": 6,
+    "best_team_owner": "Najee",
+    "best_team_started_points": 248.0,
+    "best_team_started_games": 20,
+    "teams": [
+      {
+        "owner": "Najee",
+        "started_points": 248.0,
+        "started_games": 20,
+        "bench_points": 27.0,
+        "bench_games": 5,
+        "total_points": 275.0,
+        "total_games": 25
+      },
+      {
+        "owner": "Joseph",
+        "started_points": 112.1,
+        "started_games": 8,
+        "bench_points": 0.0,
+        "bench_games": 1,
+        "total_points": 112.1,
+        "total_games": 9
       }
     ]
   },
@@ -6750,104 +6879,6 @@
         "bench_points": 4.6,
         "bench_games": 2,
         "total_points": 4.6,
-        "total_games": 2
-      }
-    ]
-  },
-  {
-    "player": "Tetairoa McMillan",
-    "position": "WR",
-    "overall_started_points": 349.8,
-    "overall_bench_points": 10.2,
-    "overall_started_games": 31,
-    "overall_bench_games": 3,
-    "best_team_owner": "Jose",
-    "best_team_started_points": 165.9,
-    "best_team_started_games": 13,
-    "teams": [
-      {
-        "owner": "Jose",
-        "started_points": 165.9,
-        "started_games": 13,
-        "bench_points": 10.2,
-        "bench_games": 2,
-        "total_points": 176.1,
-        "total_games": 15
-      },
-      {
-        "owner": "Frankie",
-        "started_points": 154.1,
-        "started_games": 16,
-        "bench_points": 0.0,
-        "bench_games": 1,
-        "total_points": 154.1,
-        "total_games": 17
-      },
-      {
-        "owner": "Sway",
-        "started_points": 29.8,
-        "started_games": 2,
-        "bench_points": 0.0,
-        "bench_games": 0,
-        "total_points": 29.8,
-        "total_games": 2
-      }
-    ]
-  },
-  {
-    "player": "Ladd McConkey",
-    "position": "WR",
-    "overall_started_points": 348.5,
-    "overall_bench_points": 146.1,
-    "overall_started_games": 36,
-    "overall_bench_games": 15,
-    "best_team_owner": "Najee",
-    "best_team_started_points": 164.9,
-    "best_team_started_games": 13,
-    "teams": [
-      {
-        "owner": "Najee",
-        "started_points": 164.9,
-        "started_games": 13,
-        "bench_points": 0.0,
-        "bench_games": 1,
-        "total_points": 164.9,
-        "total_games": 14
-      },
-      {
-        "owner": "kevin",
-        "started_points": 112.0,
-        "started_games": 7,
-        "bench_points": 105.9,
-        "bench_games": 8,
-        "total_points": 217.9,
-        "total_games": 15
-      },
-      {
-        "owner": "Fabian",
-        "started_points": 51.6,
-        "started_games": 13,
-        "bench_points": 20.7,
-        "bench_games": 4,
-        "total_points": 72.3,
-        "total_games": 17
-      },
-      {
-        "owner": "Joseph",
-        "started_points": 20.0,
-        "started_games": 3,
-        "bench_points": 0.0,
-        "bench_games": 0,
-        "total_points": 20.0,
-        "total_games": 3
-      },
-      {
-        "owner": "Frankie",
-        "started_points": 0.0,
-        "started_games": 0,
-        "bench_points": 19.5,
-        "bench_games": 2,
-        "total_points": 19.5,
         "total_games": 2
       }
     ]
@@ -7052,7 +7083,7 @@
     "player": "Seahawks D/ST",
     "position": "D/ST",
     "overall_started_points": 335.0,
-    "overall_bench_points": 45.5,
+    "overall_bench_points": 63.5,
     "overall_started_games": 34,
     "overall_bench_games": 16,
     "best_team_owner": "Jose",
@@ -7072,9 +7103,9 @@
         "owner": "Fabian",
         "started_points": 92.0,
         "started_games": 11,
-        "bench_points": 10.0,
+        "bench_points": 28.0,
         "bench_games": 9,
-        "total_points": 102.0,
+        "total_points": 120.0,
         "total_games": 20
       },
       {
@@ -7326,67 +7357,9 @@
     ]
   },
   {
-    "player": "DeAndre Hopkins",
-    "position": "WR",
-    "overall_started_points": 322.3,
-    "overall_bench_points": 189.0,
-    "overall_started_games": 23,
-    "overall_bench_games": 33,
-    "best_team_owner": "Frankie",
-    "best_team_started_points": 174.1,
-    "best_team_started_games": 11,
-    "teams": [
-      {
-        "owner": "Frankie",
-        "started_points": 174.1,
-        "started_games": 11,
-        "bench_points": 88.3,
-        "bench_games": 16,
-        "total_points": 262.4,
-        "total_games": 27
-      },
-      {
-        "owner": "Jose",
-        "started_points": 148.2,
-        "started_games": 11,
-        "bench_points": 72.8,
-        "bench_games": 6,
-        "total_points": 221.0,
-        "total_games": 17
-      },
-      {
-        "owner": "kevin",
-        "started_points": 0.0,
-        "started_games": 0,
-        "bench_points": 8.8,
-        "bench_games": 4,
-        "total_points": 8.8,
-        "total_games": 4
-      },
-      {
-        "owner": "Joseph",
-        "started_points": 0.0,
-        "started_games": 0,
-        "bench_points": 2.3,
-        "bench_games": 2,
-        "total_points": 2.3,
-        "total_games": 2
-      },
-      {
-        "owner": "Sway",
-        "started_points": 0.0,
-        "started_games": 1,
-        "bench_points": 16.8,
-        "bench_games": 5,
-        "total_points": 16.8,
-        "total_games": 6
-      }
-    ]
-  },
-  {
     "player": "Jets D/ST",
     "position": "D/ST",
-    "overall_started_points": 319.0,
+    "overall_started_points": 325.0,
     "overall_bench_points": 23.5,
     "overall_started_games": 37,
     "overall_bench_games": 11,
@@ -7405,11 +7378,11 @@
       },
       {
         "owner": "kevin",
-        "started_points": 78.0,
+        "started_points": 84.0,
         "started_games": 6,
         "bench_points": 8.5,
         "bench_games": 2,
-        "total_points": 86.5,
+        "total_points": 92.5,
         "total_games": 8
       },
       {
@@ -7478,6 +7451,153 @@
     ]
   },
   {
+    "player": "Quinshon Judkins",
+    "position": "RB",
+    "overall_started_points": 322.5,
+    "overall_bench_points": 10.1,
+    "overall_started_games": 28,
+    "overall_bench_games": 6,
+    "best_team_owner": "kevin",
+    "best_team_started_points": 208.8,
+    "best_team_started_games": 19,
+    "teams": [
+      {
+        "owner": "kevin",
+        "started_points": 208.8,
+        "started_games": 19,
+        "bench_points": 0.0,
+        "bench_games": 4,
+        "total_points": 208.8,
+        "total_games": 23
+      },
+      {
+        "owner": "Luis",
+        "started_points": 39.5,
+        "started_games": 3,
+        "bench_points": 0.0,
+        "bench_games": 0,
+        "total_points": 39.5,
+        "total_games": 3
+      },
+      {
+        "owner": "Joseph",
+        "started_points": 38.0,
+        "started_games": 2,
+        "bench_points": 10.1,
+        "bench_games": 2,
+        "total_points": 48.1,
+        "total_games": 4
+      },
+      {
+        "owner": "Sway",
+        "started_points": 19.4,
+        "started_games": 2,
+        "bench_points": 0.0,
+        "bench_games": 0,
+        "total_points": 19.4,
+        "total_games": 2
+      },
+      {
+        "owner": "Daniel",
+        "started_points": 16.8,
+        "started_games": 2,
+        "bench_points": 0.0,
+        "bench_games": 0,
+        "total_points": 16.8,
+        "total_games": 2
+      }
+    ]
+  },
+  {
+    "player": "DeAndre Hopkins",
+    "position": "WR",
+    "overall_started_points": 322.3,
+    "overall_bench_points": 189.0,
+    "overall_started_games": 23,
+    "overall_bench_games": 33,
+    "best_team_owner": "Frankie",
+    "best_team_started_points": 174.1,
+    "best_team_started_games": 11,
+    "teams": [
+      {
+        "owner": "Frankie",
+        "started_points": 174.1,
+        "started_games": 11,
+        "bench_points": 88.3,
+        "bench_games": 16,
+        "total_points": 262.4,
+        "total_games": 27
+      },
+      {
+        "owner": "Jose",
+        "started_points": 148.2,
+        "started_games": 11,
+        "bench_points": 72.8,
+        "bench_games": 6,
+        "total_points": 221.0,
+        "total_games": 17
+      },
+      {
+        "owner": "kevin",
+        "started_points": 0.0,
+        "started_games": 0,
+        "bench_points": 8.8,
+        "bench_games": 4,
+        "total_points": 8.8,
+        "total_games": 4
+      },
+      {
+        "owner": "Joseph",
+        "started_points": 0.0,
+        "started_games": 0,
+        "bench_points": 2.3,
+        "bench_games": 2,
+        "total_points": 2.3,
+        "total_games": 2
+      },
+      {
+        "owner": "Sway",
+        "started_points": 0.0,
+        "started_games": 1,
+        "bench_points": 16.8,
+        "bench_games": 5,
+        "total_points": 16.8,
+        "total_games": 6
+      }
+    ]
+  },
+  {
+    "player": "Omarion Hampton",
+    "position": "RB",
+    "overall_started_points": 318.3,
+    "overall_bench_points": 52.8,
+    "overall_started_games": 20,
+    "overall_bench_games": 14,
+    "best_team_owner": "Frankie",
+    "best_team_started_points": 191.3,
+    "best_team_started_games": 12,
+    "teams": [
+      {
+        "owner": "Frankie",
+        "started_points": 191.3,
+        "started_games": 12,
+        "bench_points": 38.1,
+        "bench_games": 5,
+        "total_points": 229.4,
+        "total_games": 17
+      },
+      {
+        "owner": "Xavier",
+        "started_points": 127.0,
+        "started_games": 8,
+        "bench_points": 14.7,
+        "bench_games": 9,
+        "total_points": 141.7,
+        "total_games": 17
+      }
+    ]
+  },
+  {
     "player": "Rico Dowdle",
     "position": "RB",
     "overall_started_points": 314.3,
@@ -7514,6 +7634,46 @@
         "bench_games": 9,
         "total_points": 95.8,
         "total_games": 17
+      }
+    ]
+  },
+  {
+    "player": "Zach Charbonnet",
+    "position": "RB",
+    "overall_started_points": 314.2,
+    "overall_bench_points": 209.2,
+    "overall_started_games": 27,
+    "overall_bench_games": 40,
+    "best_team_owner": "Joseph",
+    "best_team_started_points": 169.4,
+    "best_team_started_games": 16,
+    "teams": [
+      {
+        "owner": "Joseph",
+        "started_points": 169.4,
+        "started_games": 16,
+        "bench_points": 83.1,
+        "bench_games": 19,
+        "total_points": 252.5,
+        "total_games": 35
+      },
+      {
+        "owner": "Luis",
+        "started_points": 130.3,
+        "started_games": 9,
+        "bench_points": 66.2,
+        "bench_games": 10,
+        "total_points": 196.5,
+        "total_games": 19
+      },
+      {
+        "owner": "Najee",
+        "started_points": 14.5,
+        "started_games": 2,
+        "bench_points": 59.9,
+        "bench_games": 11,
+        "total_points": 74.4,
+        "total_games": 13
       }
     ]
   },
@@ -7878,7 +8038,7 @@
     "player": "C.J. Stroud",
     "position": "QB",
     "overall_started_points": 292.3,
-    "overall_bench_points": 482.64,
+    "overall_bench_points": 492.72,
     "overall_started_games": 18,
     "overall_bench_games": 29,
     "best_team_owner": "kevin",
@@ -7907,9 +8067,9 @@
         "owner": "Luis",
         "started_points": 35.28,
         "started_games": 2,
-        "bench_points": 247.9,
+        "bench_points": 257.98,
         "bench_games": 11,
-        "total_points": 283.18,
+        "total_points": 293.26,
         "total_games": 13
       },
       {
@@ -8014,6 +8174,55 @@
         "bench_games": 0,
         "total_points": 11.0,
         "total_games": 1
+      }
+    ]
+  },
+  {
+    "player": "Deebo Samuel Sr.",
+    "position": "WR",
+    "overall_started_points": 288.7,
+    "overall_bench_points": 77.3,
+    "overall_started_games": 22,
+    "overall_bench_games": 12,
+    "best_team_owner": "kevin",
+    "best_team_started_points": 139.0,
+    "best_team_started_games": 8,
+    "teams": [
+      {
+        "owner": "kevin",
+        "started_points": 139.0,
+        "started_games": 8,
+        "bench_points": 0.0,
+        "bench_games": 1,
+        "total_points": 139.0,
+        "total_games": 9
+      },
+      {
+        "owner": "Jose",
+        "started_points": 121.3,
+        "started_games": 11,
+        "bench_points": 41.3,
+        "bench_games": 6,
+        "total_points": 162.6,
+        "total_games": 17
+      },
+      {
+        "owner": "Luis",
+        "started_points": 28.4,
+        "started_games": 3,
+        "bench_points": 36.0,
+        "bench_games": 2,
+        "total_points": 64.4,
+        "total_games": 5
+      },
+      {
+        "owner": "Sway",
+        "started_points": 0.0,
+        "started_games": 0,
+        "bench_points": 0.0,
+        "bench_games": 3,
+        "total_points": 0.0,
+        "total_games": 3
       }
     ]
   },
@@ -8424,64 +8633,6 @@
     ]
   },
   {
-    "player": "Quinshon Judkins",
-    "position": "RB",
-    "overall_started_points": 270.9,
-    "overall_bench_points": 10.1,
-    "overall_started_games": 28,
-    "overall_bench_games": 6,
-    "best_team_owner": "kevin",
-    "best_team_started_points": 157.2,
-    "best_team_started_games": 19,
-    "teams": [
-      {
-        "owner": "kevin",
-        "started_points": 157.2,
-        "started_games": 19,
-        "bench_points": 0.0,
-        "bench_games": 4,
-        "total_points": 157.2,
-        "total_games": 23
-      },
-      {
-        "owner": "Luis",
-        "started_points": 39.5,
-        "started_games": 3,
-        "bench_points": 0.0,
-        "bench_games": 0,
-        "total_points": 39.5,
-        "total_games": 3
-      },
-      {
-        "owner": "Joseph",
-        "started_points": 38.0,
-        "started_games": 2,
-        "bench_points": 10.1,
-        "bench_games": 2,
-        "total_points": 48.1,
-        "total_games": 4
-      },
-      {
-        "owner": "Sway",
-        "started_points": 19.4,
-        "started_games": 2,
-        "bench_points": 0.0,
-        "bench_games": 0,
-        "total_points": 19.4,
-        "total_games": 2
-      },
-      {
-        "owner": "Daniel",
-        "started_points": 16.8,
-        "started_games": 2,
-        "bench_points": 0.0,
-        "bench_games": 0,
-        "total_points": 16.8,
-        "total_games": 2
-      }
-    ]
-  },
-  {
     "player": "Dalton Schultz",
     "position": "TE",
     "overall_started_points": 270.0,
@@ -8666,6 +8817,55 @@
         "bench_games": 0,
         "total_points": 3.0,
         "total_games": 1
+      }
+    ]
+  },
+  {
+    "player": "Commanders D/ST",
+    "position": "D/ST",
+    "overall_started_points": 266.0,
+    "overall_bench_points": 20.0,
+    "overall_started_games": 27,
+    "overall_bench_games": 7,
+    "best_team_owner": "Michael",
+    "best_team_started_points": 152.0,
+    "best_team_started_games": 12,
+    "teams": [
+      {
+        "owner": "Michael",
+        "started_points": 152.0,
+        "started_games": 12,
+        "bench_points": 11.0,
+        "bench_games": 3,
+        "total_points": 163.0,
+        "total_games": 15
+      },
+      {
+        "owner": "kevin",
+        "started_points": 102.0,
+        "started_games": 10,
+        "bench_points": 9.0,
+        "bench_games": 4,
+        "total_points": 111.0,
+        "total_games": 14
+      },
+      {
+        "owner": "Daniel",
+        "started_points": 9.0,
+        "started_games": 3,
+        "bench_points": 0.0,
+        "bench_games": 0,
+        "total_points": 9.0,
+        "total_games": 3
+      },
+      {
+        "owner": "Jose",
+        "started_points": 3.0,
+        "started_games": 2,
+        "bench_points": 0.0,
+        "bench_games": 0,
+        "total_points": 3.0,
+        "total_games": 2
       }
     ]
   },
@@ -8960,37 +9160,6 @@
     ]
   },
   {
-    "player": "Emeka Egbuka",
-    "position": "WR",
-    "overall_started_points": 258.7,
-    "overall_bench_points": 27.0,
-    "overall_started_games": 28,
-    "overall_bench_games": 6,
-    "best_team_owner": "Najee",
-    "best_team_started_points": 248.0,
-    "best_team_started_games": 20,
-    "teams": [
-      {
-        "owner": "Najee",
-        "started_points": 248.0,
-        "started_games": 20,
-        "bench_points": 27.0,
-        "bench_games": 5,
-        "total_points": 275.0,
-        "total_games": 25
-      },
-      {
-        "owner": "Joseph",
-        "started_points": 10.7,
-        "started_games": 8,
-        "bench_points": 0.0,
-        "bench_games": 1,
-        "total_points": 10.7,
-        "total_games": 9
-      }
-    ]
-  },
-  {
     "player": "Daniel Jones",
     "position": "QB",
     "overall_started_points": 258.02,
@@ -9036,46 +9205,6 @@
         "bench_games": 1,
         "total_points": 33.88,
         "total_games": 2
-      }
-    ]
-  },
-  {
-    "player": "Zach Charbonnet",
-    "position": "RB",
-    "overall_started_points": 254.2,
-    "overall_bench_points": 209.2,
-    "overall_started_games": 27,
-    "overall_bench_games": 40,
-    "best_team_owner": "Luis",
-    "best_team_started_points": 130.3,
-    "best_team_started_games": 9,
-    "teams": [
-      {
-        "owner": "Luis",
-        "started_points": 130.3,
-        "started_games": 9,
-        "bench_points": 66.2,
-        "bench_games": 10,
-        "total_points": 196.5,
-        "total_games": 19
-      },
-      {
-        "owner": "Joseph",
-        "started_points": 109.4,
-        "started_games": 16,
-        "bench_points": 83.1,
-        "bench_games": 19,
-        "total_points": 192.5,
-        "total_games": 35
-      },
-      {
-        "owner": "Najee",
-        "started_points": 14.5,
-        "started_games": 2,
-        "bench_points": 59.9,
-        "bench_games": 11,
-        "total_points": 74.4,
-        "total_games": 13
       }
     ]
   },
@@ -9132,7 +9261,7 @@
     "player": "Browns D/ST",
     "position": "D/ST",
     "overall_started_points": 250.0,
-    "overall_bench_points": 71.0,
+    "overall_bench_points": 125.0,
     "overall_started_games": 26,
     "overall_bench_games": 16,
     "best_team_owner": "Fabian",
@@ -9161,9 +9290,9 @@
         "owner": "Luis",
         "started_points": 43.0,
         "started_games": 6,
-        "bench_points": 18.0,
+        "bench_points": 72.0,
         "bench_games": 9,
-        "total_points": 61.0,
+        "total_points": 115.0,
         "total_games": 15
       },
       {
@@ -9271,100 +9400,6 @@
         "bench_points": 0.0,
         "bench_games": 0,
         "total_points": 14.0,
-        "total_games": 1
-      }
-    ]
-  },
-  {
-    "player": "Chargers D/ST",
-    "position": "D/ST",
-    "overall_started_points": 244.0,
-    "overall_bench_points": 56.0,
-    "overall_started_games": 34,
-    "overall_bench_games": 5,
-    "best_team_owner": "Fabian",
-    "best_team_started_points": 103.0,
-    "best_team_started_games": 10,
-    "teams": [
-      {
-        "owner": "Fabian",
-        "started_points": 103.0,
-        "started_games": 10,
-        "bench_points": 10.0,
-        "bench_games": 1,
-        "total_points": 113.0,
-        "total_games": 11
-      },
-      {
-        "owner": "Xavier",
-        "started_points": 45.0,
-        "started_games": 6,
-        "bench_points": 0.0,
-        "bench_games": 0,
-        "total_points": 45.0,
-        "total_games": 6
-      },
-      {
-        "owner": "Frankie",
-        "started_points": 36.0,
-        "started_games": 9,
-        "bench_points": 0.0,
-        "bench_games": 0,
-        "total_points": 36.0,
-        "total_games": 9
-      },
-      {
-        "owner": "Michael",
-        "started_points": 17.0,
-        "started_games": 2,
-        "bench_points": 0.0,
-        "bench_games": 0,
-        "total_points": 17.0,
-        "total_games": 2
-      },
-      {
-        "owner": "Sway",
-        "started_points": 16.0,
-        "started_games": 2,
-        "bench_points": 13.0,
-        "bench_games": 1,
-        "total_points": 29.0,
-        "total_games": 3
-      },
-      {
-        "owner": "Joseph",
-        "started_points": 14.0,
-        "started_games": 1,
-        "bench_points": 3.0,
-        "bench_games": 1,
-        "total_points": 17.0,
-        "total_games": 2
-      },
-      {
-        "owner": "Daniel",
-        "started_points": 7.0,
-        "started_games": 1,
-        "bench_points": 0.0,
-        "bench_games": 0,
-        "total_points": 7.0,
-        "total_games": 1
-      },
-      {
-        "owner": "Luis",
-        "started_points": 6.0,
-        "started_games": 2,
-        "bench_points": 30.0,
-        "bench_games": 2,
-        "total_points": 36.0,
-        "total_games": 4
-      },
-      {
-        "owner": "kevin",
-        "started_points": 0.0,
-        "started_games": 1,
-        "bench_points": 0.0,
-        "bench_games": 0,
-        "total_points": 0.0,
         "total_games": 1
       }
     ]
@@ -9609,7 +9644,7 @@
     "player": "Chase McLaughlin",
     "position": "K",
     "overall_started_points": 235.0,
-    "overall_bench_points": 34.0,
+    "overall_bench_points": 28.0,
     "overall_started_games": 28,
     "overall_bench_games": 12,
     "best_team_owner": "Frankie",
@@ -9638,9 +9673,9 @@
         "owner": "Joseph",
         "started_points": 25.0,
         "started_games": 3,
-        "bench_points": 0.0,
+        "bench_points": -6.0,
         "bench_games": 6,
-        "total_points": 25.0,
+        "total_points": 19.0,
         "total_games": 9
       },
       {
@@ -10252,6 +10287,46 @@
     ]
   },
   {
+    "player": "Harold Fannin Jr.",
+    "position": "TE",
+    "overall_started_points": 216.9,
+    "overall_bench_points": 143.7,
+    "overall_started_games": 18,
+    "overall_bench_games": 15,
+    "best_team_owner": "Luis",
+    "best_team_started_points": 108.9,
+    "best_team_started_games": 8,
+    "teams": [
+      {
+        "owner": "Luis",
+        "started_points": 108.9,
+        "started_games": 8,
+        "bench_points": 79.0,
+        "bench_games": 9,
+        "total_points": 187.9,
+        "total_games": 17
+      },
+      {
+        "owner": "Frankie",
+        "started_points": 90.8,
+        "started_games": 7,
+        "bench_points": 28.3,
+        "bench_games": 3,
+        "total_points": 119.1,
+        "total_games": 10
+      },
+      {
+        "owner": "Najee",
+        "started_points": 17.2,
+        "started_games": 3,
+        "bench_points": 36.4,
+        "bench_games": 3,
+        "total_points": 53.6,
+        "total_games": 6
+      }
+    ]
+  },
+  {
     "player": "Darnell Mooney",
     "position": "WR",
     "overall_started_points": 211.3,
@@ -10648,7 +10723,7 @@
     "player": "Buccaneers D/ST",
     "position": "D/ST",
     "overall_started_points": 196.0,
-    "overall_bench_points": 71.0,
+    "overall_bench_points": 53.0,
     "overall_started_games": 27,
     "overall_bench_games": 20,
     "best_team_owner": "kevin",
@@ -10677,9 +10752,9 @@
         "owner": "Joseph",
         "started_points": 25.0,
         "started_games": 3,
-        "bench_points": 0.0,
+        "bench_points": -18.0,
         "bench_games": 7,
-        "total_points": 25.0,
+        "total_points": 7.0,
         "total_games": 10
       },
       {
@@ -10864,6 +10939,95 @@
     ]
   },
   {
+    "player": "Mac Jones",
+    "position": "QB",
+    "overall_started_points": 191.3,
+    "overall_bench_points": 13.44,
+    "overall_started_games": 12,
+    "overall_bench_games": 3,
+    "best_team_owner": "Daniel",
+    "best_team_started_points": 191.3,
+    "best_team_started_games": 12,
+    "teams": [
+      {
+        "owner": "Daniel",
+        "started_points": 191.3,
+        "started_games": 12,
+        "bench_points": -0.3,
+        "bench_games": 2,
+        "total_points": 191.0,
+        "total_games": 14
+      },
+      {
+        "owner": "Fabian",
+        "started_points": 0.0,
+        "started_games": 0,
+        "bench_points": 13.74,
+        "bench_games": 1,
+        "total_points": 13.74,
+        "total_games": 1
+      }
+    ]
+  },
+  {
+    "player": "Deshaun Watson",
+    "position": "QB",
+    "overall_started_points": 191.24,
+    "overall_bench_points": 117.3,
+    "overall_started_games": 12,
+    "overall_bench_games": 18,
+    "best_team_owner": "Xavier",
+    "best_team_started_points": 104.4,
+    "best_team_started_games": 6,
+    "teams": [
+      {
+        "owner": "Xavier",
+        "started_points": 104.4,
+        "started_games": 6,
+        "bench_points": 0.0,
+        "bench_games": 0,
+        "total_points": 104.4,
+        "total_games": 6
+      },
+      {
+        "owner": "Frankie",
+        "started_points": 34.32,
+        "started_games": 3,
+        "bench_points": 34.66,
+        "bench_games": 8,
+        "total_points": 68.98,
+        "total_games": 11
+      },
+      {
+        "owner": "Najee",
+        "started_points": 32.26,
+        "started_games": 2,
+        "bench_points": 56.54,
+        "bench_games": 8,
+        "total_points": 88.8,
+        "total_games": 10
+      },
+      {
+        "owner": "Jose",
+        "started_points": 20.26,
+        "started_games": 1,
+        "bench_points": 0.0,
+        "bench_games": 0,
+        "total_points": 20.26,
+        "total_games": 1
+      },
+      {
+        "owner": "Michael",
+        "started_points": 0.0,
+        "started_games": 0,
+        "bench_points": 26.1,
+        "bench_games": 2,
+        "total_points": 26.1,
+        "total_games": 2
+      }
+    ]
+  },
+  {
     "player": "Parker Washington",
     "position": "WR",
     "overall_started_points": 191.1,
@@ -10908,6 +11072,100 @@
         "bench_points": 0.0,
         "bench_games": 0,
         "total_points": 17.0,
+        "total_games": 1
+      }
+    ]
+  },
+  {
+    "player": "Chargers D/ST",
+    "position": "D/ST",
+    "overall_started_points": 190.0,
+    "overall_bench_points": 56.0,
+    "overall_started_games": 34,
+    "overall_bench_games": 5,
+    "best_team_owner": "Fabian",
+    "best_team_started_points": 49.0,
+    "best_team_started_games": 10,
+    "teams": [
+      {
+        "owner": "Fabian",
+        "started_points": 49.0,
+        "started_games": 10,
+        "bench_points": 10.0,
+        "bench_games": 1,
+        "total_points": 59.0,
+        "total_games": 11
+      },
+      {
+        "owner": "Xavier",
+        "started_points": 45.0,
+        "started_games": 6,
+        "bench_points": 0.0,
+        "bench_games": 0,
+        "total_points": 45.0,
+        "total_games": 6
+      },
+      {
+        "owner": "Frankie",
+        "started_points": 36.0,
+        "started_games": 9,
+        "bench_points": 0.0,
+        "bench_games": 0,
+        "total_points": 36.0,
+        "total_games": 9
+      },
+      {
+        "owner": "Michael",
+        "started_points": 17.0,
+        "started_games": 2,
+        "bench_points": 0.0,
+        "bench_games": 0,
+        "total_points": 17.0,
+        "total_games": 2
+      },
+      {
+        "owner": "Sway",
+        "started_points": 16.0,
+        "started_games": 2,
+        "bench_points": 13.0,
+        "bench_games": 1,
+        "total_points": 29.0,
+        "total_games": 3
+      },
+      {
+        "owner": "Joseph",
+        "started_points": 14.0,
+        "started_games": 1,
+        "bench_points": 3.0,
+        "bench_games": 1,
+        "total_points": 17.0,
+        "total_games": 2
+      },
+      {
+        "owner": "Daniel",
+        "started_points": 7.0,
+        "started_games": 1,
+        "bench_points": 0.0,
+        "bench_games": 0,
+        "total_points": 7.0,
+        "total_games": 1
+      },
+      {
+        "owner": "Luis",
+        "started_points": 6.0,
+        "started_games": 2,
+        "bench_points": 30.0,
+        "bench_games": 2,
+        "total_points": 36.0,
+        "total_games": 4
+      },
+      {
+        "owner": "kevin",
+        "started_points": 0.0,
+        "started_games": 1,
+        "bench_points": 0.0,
+        "bench_games": 0,
+        "total_points": 0.0,
         "total_games": 1
       }
     ]
@@ -11034,86 +11292,6 @@
         "bench_games": 5,
         "total_points": 33.1,
         "total_games": 5
-      }
-    ]
-  },
-  {
-    "player": "Deebo Samuel Sr.",
-    "position": "WR",
-    "overall_started_points": 187.3,
-    "overall_bench_points": 77.3,
-    "overall_started_games": 22,
-    "overall_bench_games": 12,
-    "best_team_owner": "Jose",
-    "best_team_started_points": 121.3,
-    "best_team_started_games": 11,
-    "teams": [
-      {
-        "owner": "Jose",
-        "started_points": 121.3,
-        "started_games": 11,
-        "bench_points": 41.3,
-        "bench_games": 6,
-        "total_points": 162.6,
-        "total_games": 17
-      },
-      {
-        "owner": "kevin",
-        "started_points": 37.6,
-        "started_games": 8,
-        "bench_points": 0.0,
-        "bench_games": 1,
-        "total_points": 37.6,
-        "total_games": 9
-      },
-      {
-        "owner": "Luis",
-        "started_points": 28.4,
-        "started_games": 3,
-        "bench_points": 36.0,
-        "bench_games": 2,
-        "total_points": 64.4,
-        "total_games": 5
-      },
-      {
-        "owner": "Sway",
-        "started_points": 0.0,
-        "started_games": 0,
-        "bench_points": 0.0,
-        "bench_games": 3,
-        "total_points": 0.0,
-        "total_games": 3
-      }
-    ]
-  },
-  {
-    "player": "Omarion Hampton",
-    "position": "RB",
-    "overall_started_points": 186.9,
-    "overall_bench_points": 52.8,
-    "overall_started_games": 20,
-    "overall_bench_games": 14,
-    "best_team_owner": "Xavier",
-    "best_team_started_points": 127.0,
-    "best_team_started_games": 8,
-    "teams": [
-      {
-        "owner": "Xavier",
-        "started_points": 127.0,
-        "started_games": 8,
-        "bench_points": 14.7,
-        "bench_games": 9,
-        "total_points": 141.7,
-        "total_games": 17
-      },
-      {
-        "owner": "Frankie",
-        "started_points": 59.9,
-        "started_games": 12,
-        "bench_points": 38.1,
-        "bench_games": 5,
-        "total_points": 98.0,
-        "total_games": 17
       }
     ]
   },
@@ -11373,6 +11551,37 @@
         "bench_games": 16,
         "total_points": 316.6,
         "total_games": 17
+      }
+    ]
+  },
+  {
+    "player": "Ollie Gordon II",
+    "position": "RB",
+    "overall_started_points": 182.4,
+    "overall_bench_points": 35.4,
+    "overall_started_games": 12,
+    "overall_bench_games": 8,
+    "best_team_owner": "kevin",
+    "best_team_started_points": 182.4,
+    "best_team_started_games": 12,
+    "teams": [
+      {
+        "owner": "kevin",
+        "started_points": 182.4,
+        "started_games": 12,
+        "bench_points": 20.0,
+        "bench_games": 2,
+        "total_points": 202.4,
+        "total_games": 14
+      },
+      {
+        "owner": "Frankie",
+        "started_points": 0.0,
+        "started_games": 0,
+        "bench_points": 15.4,
+        "bench_games": 6,
+        "total_points": 15.4,
+        "total_games": 6
       }
     ]
   },
@@ -12736,77 +12945,6 @@
     ]
   },
   {
-    "player": "Ollie Gordon II",
-    "position": "RB",
-    "overall_started_points": 151.8,
-    "overall_bench_points": 35.4,
-    "overall_started_games": 12,
-    "overall_bench_games": 8,
-    "best_team_owner": "kevin",
-    "best_team_started_points": 151.8,
-    "best_team_started_games": 12,
-    "teams": [
-      {
-        "owner": "kevin",
-        "started_points": 151.8,
-        "started_games": 12,
-        "bench_points": 20.0,
-        "bench_games": 2,
-        "total_points": 171.8,
-        "total_games": 14
-      },
-      {
-        "owner": "Frankie",
-        "started_points": 0.0,
-        "started_games": 0,
-        "bench_points": 15.4,
-        "bench_games": 6,
-        "total_points": 15.4,
-        "total_games": 6
-      }
-    ]
-  },
-  {
-    "player": "Harold Fannin Jr.",
-    "position": "TE",
-    "overall_started_points": 151.5,
-    "overall_bench_points": 143.7,
-    "overall_started_games": 18,
-    "overall_bench_games": 15,
-    "best_team_owner": "Luis",
-    "best_team_started_points": 108.9,
-    "best_team_started_games": 8,
-    "teams": [
-      {
-        "owner": "Luis",
-        "started_points": 108.9,
-        "started_games": 8,
-        "bench_points": 79.0,
-        "bench_games": 9,
-        "total_points": 187.9,
-        "total_games": 17
-      },
-      {
-        "owner": "Frankie",
-        "started_points": 25.4,
-        "started_games": 7,
-        "bench_points": 28.3,
-        "bench_games": 3,
-        "total_points": 53.7,
-        "total_games": 10
-      },
-      {
-        "owner": "Najee",
-        "started_points": 17.2,
-        "started_games": 3,
-        "bench_points": 36.4,
-        "bench_games": 3,
-        "total_points": 53.6,
-        "total_games": 6
-      }
-    ]
-  },
-  {
     "player": "Tyler Loop",
     "position": "K",
     "overall_started_points": 150.0,
@@ -12959,55 +13097,6 @@
         "bench_games": 3,
         "total_points": 12.6,
         "total_games": 3
-      }
-    ]
-  },
-  {
-    "player": "Commanders D/ST",
-    "position": "D/ST",
-    "overall_started_points": 146.0,
-    "overall_bench_points": 20.0,
-    "overall_started_games": 27,
-    "overall_bench_games": 7,
-    "best_team_owner": "kevin",
-    "best_team_started_points": 102.0,
-    "best_team_started_games": 10,
-    "teams": [
-      {
-        "owner": "kevin",
-        "started_points": 102.0,
-        "started_games": 10,
-        "bench_points": 9.0,
-        "bench_games": 4,
-        "total_points": 111.0,
-        "total_games": 14
-      },
-      {
-        "owner": "Michael",
-        "started_points": 32.0,
-        "started_games": 12,
-        "bench_points": 11.0,
-        "bench_games": 3,
-        "total_points": 43.0,
-        "total_games": 15
-      },
-      {
-        "owner": "Daniel",
-        "started_points": 9.0,
-        "started_games": 3,
-        "bench_points": 0.0,
-        "bench_games": 0,
-        "total_points": 9.0,
-        "total_games": 3
-      },
-      {
-        "owner": "Jose",
-        "started_points": 3.0,
-        "started_games": 2,
-        "bench_points": 0.0,
-        "bench_games": 0,
-        "total_points": 3.0,
-        "total_games": 2
       }
     ]
   },
@@ -13222,6 +13311,64 @@
         "bench_games": 6,
         "total_points": 93.1,
         "total_games": 6
+      }
+    ]
+  },
+  {
+    "player": "Braelon Allen",
+    "position": "RB",
+    "overall_started_points": 137.6,
+    "overall_bench_points": 112.7,
+    "overall_started_games": 13,
+    "overall_bench_games": 23,
+    "best_team_owner": "Daniel",
+    "best_team_started_points": 59.8,
+    "best_team_started_games": 7,
+    "teams": [
+      {
+        "owner": "Daniel",
+        "started_points": 59.8,
+        "started_games": 7,
+        "bench_points": 36.3,
+        "bench_games": 3,
+        "total_points": 96.1,
+        "total_games": 10
+      },
+      {
+        "owner": "Sway",
+        "started_points": 54.4,
+        "started_games": 3,
+        "bench_points": 0.0,
+        "bench_games": 0,
+        "total_points": 54.4,
+        "total_games": 3
+      },
+      {
+        "owner": "Frankie",
+        "started_points": 14.7,
+        "started_games": 2,
+        "bench_points": 43.9,
+        "bench_games": 13,
+        "total_points": 58.6,
+        "total_games": 15
+      },
+      {
+        "owner": "kevin",
+        "started_points": 8.7,
+        "started_games": 1,
+        "bench_points": 17.2,
+        "bench_games": 3,
+        "total_points": 25.9,
+        "total_games": 4
+      },
+      {
+        "owner": "Fabian",
+        "started_points": 0.0,
+        "started_games": 0,
+        "bench_points": 15.3,
+        "bench_games": 4,
+        "total_points": 15.3,
+        "total_games": 4
       }
     ]
   },
@@ -13476,64 +13623,6 @@
     ]
   },
   {
-    "player": "Braelon Allen",
-    "position": "RB",
-    "overall_started_points": 130.4,
-    "overall_bench_points": 112.7,
-    "overall_started_games": 13,
-    "overall_bench_games": 23,
-    "best_team_owner": "Sway",
-    "best_team_started_points": 54.4,
-    "best_team_started_games": 3,
-    "teams": [
-      {
-        "owner": "Sway",
-        "started_points": 54.4,
-        "started_games": 3,
-        "bench_points": 0.0,
-        "bench_games": 0,
-        "total_points": 54.4,
-        "total_games": 3
-      },
-      {
-        "owner": "Daniel",
-        "started_points": 52.6,
-        "started_games": 7,
-        "bench_points": 36.3,
-        "bench_games": 3,
-        "total_points": 88.9,
-        "total_games": 10
-      },
-      {
-        "owner": "Frankie",
-        "started_points": 14.7,
-        "started_games": 2,
-        "bench_points": 43.9,
-        "bench_games": 13,
-        "total_points": 58.6,
-        "total_games": 15
-      },
-      {
-        "owner": "kevin",
-        "started_points": 8.7,
-        "started_games": 1,
-        "bench_points": 17.2,
-        "bench_games": 3,
-        "total_points": 25.9,
-        "total_games": 4
-      },
-      {
-        "owner": "Fabian",
-        "started_points": 0.0,
-        "started_games": 0,
-        "bench_points": 15.3,
-        "bench_games": 4,
-        "total_points": 15.3,
-        "total_games": 4
-      }
-    ]
-  },
-  {
     "player": "Kimani Vidal",
     "position": "RB",
     "overall_started_points": 130.0,
@@ -13578,6 +13667,46 @@
         "bench_points": 5.0,
         "bench_games": 1,
         "total_points": 5.0,
+        "total_games": 1
+      }
+    ]
+  },
+  {
+    "player": "Michael Mayer",
+    "position": "TE",
+    "overall_started_points": 128.9,
+    "overall_bench_points": 51.1,
+    "overall_started_games": 11,
+    "overall_bench_games": 6,
+    "best_team_owner": "Laureano",
+    "best_team_started_points": 125.7,
+    "best_team_started_games": 9,
+    "teams": [
+      {
+        "owner": "Laureano",
+        "started_points": 125.7,
+        "started_games": 9,
+        "bench_points": 37.2,
+        "bench_games": 5,
+        "total_points": 162.9,
+        "total_games": 14
+      },
+      {
+        "owner": "Sway",
+        "started_points": 3.2,
+        "started_games": 2,
+        "bench_points": 0.0,
+        "bench_games": 0,
+        "total_points": 3.2,
+        "total_games": 2
+      },
+      {
+        "owner": "Jose",
+        "started_points": 0.0,
+        "started_games": 0,
+        "bench_points": 13.9,
+        "bench_games": 1,
+        "total_points": 13.9,
         "total_games": 1
       }
     ]
@@ -14772,7 +14901,7 @@
     "player": "Darren Waller",
     "position": "TE",
     "overall_started_points": 98.7,
-    "overall_bench_points": 178.6,
+    "overall_bench_points": 193.0,
     "overall_started_games": 13,
     "overall_bench_games": 40,
     "best_team_owner": "luis",
@@ -14828,9 +14957,9 @@
         "owner": "Daniel",
         "started_points": 0.0,
         "started_games": 1,
-        "bench_points": 59.3,
+        "bench_points": 73.7,
         "bench_games": 13,
-        "total_points": 59.3,
+        "total_points": 73.7,
         "total_games": 14
       }
     ]
@@ -15103,37 +15232,6 @@
     ]
   },
   {
-    "player": "Mac Jones",
-    "position": "QB",
-    "overall_started_points": 90.5,
-    "overall_bench_points": 13.44,
-    "overall_started_games": 12,
-    "overall_bench_games": 3,
-    "best_team_owner": "Daniel",
-    "best_team_started_points": 90.5,
-    "best_team_started_games": 12,
-    "teams": [
-      {
-        "owner": "Daniel",
-        "started_points": 90.5,
-        "started_games": 12,
-        "bench_points": -0.3,
-        "bench_games": 2,
-        "total_points": 90.2,
-        "total_games": 14
-      },
-      {
-        "owner": "Fabian",
-        "started_points": 0.0,
-        "started_games": 0,
-        "bench_points": 13.74,
-        "bench_games": 1,
-        "total_points": 13.74,
-        "total_games": 1
-      }
-    ]
-  },
-  {
     "player": "Cairo Santos",
     "position": "K",
     "overall_started_points": 90.0,
@@ -15277,64 +15375,6 @@
     ]
   },
   {
-    "player": "Deshaun Watson",
-    "position": "QB",
-    "overall_started_points": 86.84,
-    "overall_bench_points": 117.3,
-    "overall_started_games": 12,
-    "overall_bench_games": 18,
-    "best_team_owner": "Frankie",
-    "best_team_started_points": 34.32,
-    "best_team_started_games": 3,
-    "teams": [
-      {
-        "owner": "Frankie",
-        "started_points": 34.32,
-        "started_games": 3,
-        "bench_points": 34.66,
-        "bench_games": 8,
-        "total_points": 68.98,
-        "total_games": 11
-      },
-      {
-        "owner": "Najee",
-        "started_points": 32.26,
-        "started_games": 2,
-        "bench_points": 56.54,
-        "bench_games": 8,
-        "total_points": 88.8,
-        "total_games": 10
-      },
-      {
-        "owner": "Jose",
-        "started_points": 20.26,
-        "started_games": 1,
-        "bench_points": 0.0,
-        "bench_games": 0,
-        "total_points": 20.26,
-        "total_games": 1
-      },
-      {
-        "owner": "Michael",
-        "started_points": 0.0,
-        "started_games": 0,
-        "bench_points": 26.1,
-        "bench_games": 2,
-        "total_points": 26.1,
-        "total_games": 2
-      },
-      {
-        "owner": "Xavier",
-        "started_points": 0.0,
-        "started_games": 6,
-        "bench_points": 0.0,
-        "bench_games": 0,
-        "total_points": 0.0,
-        "total_games": 6
-      }
-    ]
-  },
-  {
     "player": "Tyler Higbee",
     "position": "TE",
     "overall_started_points": 86.4,
@@ -15454,7 +15494,7 @@
     "player": "Jacory Croskey-Merritt",
     "position": "RB",
     "overall_started_points": 85.4,
-    "overall_bench_points": 64.8,
+    "overall_bench_points": 159.0,
     "overall_started_games": 10,
     "overall_bench_games": 20,
     "best_team_owner": "kevin",
@@ -15465,9 +15505,9 @@
         "owner": "kevin",
         "started_points": 85.4,
         "started_games": 10,
-        "bench_points": 52.2,
+        "bench_points": 146.4,
         "bench_games": 19,
-        "total_points": 137.6,
+        "total_points": 231.8,
         "total_games": 29
       },
       {
@@ -15629,6 +15669,46 @@
     ]
   },
   {
+    "player": "Antonio Williams",
+    "position": "WR",
+    "overall_started_points": 82.9,
+    "overall_bench_points": 26.6,
+    "overall_started_games": 9,
+    "overall_bench_games": 5,
+    "best_team_owner": "kevin",
+    "best_team_started_points": 66.4,
+    "best_team_started_games": 7,
+    "teams": [
+      {
+        "owner": "kevin",
+        "started_points": 66.4,
+        "started_games": 7,
+        "bench_points": 17.7,
+        "bench_games": 2,
+        "total_points": 84.1,
+        "total_games": 9
+      },
+      {
+        "owner": "Sway",
+        "started_points": 16.5,
+        "started_games": 2,
+        "bench_points": 0.0,
+        "bench_games": 1,
+        "total_points": 16.5,
+        "total_games": 3
+      },
+      {
+        "owner": "Joseph",
+        "started_points": 0.0,
+        "started_games": 0,
+        "bench_points": 8.9,
+        "bench_games": 2,
+        "total_points": 8.9,
+        "total_games": 2
+      }
+    ]
+  },
+  {
     "player": "Jeff Wilson Jr.",
     "position": "RB",
     "overall_started_points": 80.9,
@@ -15779,7 +15859,7 @@
     "player": "Tyler Allgeier",
     "position": "RB",
     "overall_started_points": 78.8,
-    "overall_bench_points": 484.5,
+    "overall_bench_points": 584.1,
     "overall_started_games": 10,
     "overall_bench_games": 67,
     "best_team_owner": "Xavier",
@@ -15790,9 +15870,9 @@
         "owner": "Xavier",
         "started_points": 20.3,
         "started_games": 3,
-        "bench_points": 80.1,
+        "bench_points": 179.7,
         "bench_games": 14,
-        "total_points": 100.4,
+        "total_points": 200.0,
         "total_games": 17
       },
       {
@@ -16224,6 +16304,37 @@
     ]
   },
   {
+    "player": "Kenny Gainwell",
+    "position": "RB",
+    "overall_started_points": 67.9,
+    "overall_bench_points": 27.4,
+    "overall_started_games": 11,
+    "overall_bench_games": 6,
+    "best_team_owner": "Joseph",
+    "best_team_started_points": 65.1,
+    "best_team_started_games": 10,
+    "teams": [
+      {
+        "owner": "Joseph",
+        "started_points": 65.1,
+        "started_games": 10,
+        "bench_points": 0.0,
+        "bench_games": 1,
+        "total_points": 65.1,
+        "total_games": 11
+      },
+      {
+        "owner": "Xavier",
+        "started_points": 2.8,
+        "started_games": 1,
+        "bench_points": 27.4,
+        "bench_games": 5,
+        "total_points": 30.2,
+        "total_games": 6
+      }
+    ]
+  },
+  {
     "player": "Elijah Moore",
     "position": "WR",
     "overall_started_points": 67.2,
@@ -16294,7 +16405,7 @@
     "player": "Bryce Young",
     "position": "QB",
     "overall_started_points": 66.38,
-    "overall_bench_points": 73.66,
+    "overall_bench_points": 190.06,
     "overall_started_games": 4,
     "overall_bench_games": 12,
     "best_team_owner": "Michael",
@@ -16305,9 +16416,9 @@
         "owner": "Michael",
         "started_points": 66.38,
         "started_games": 4,
-        "bench_points": 73.66,
+        "bench_points": 190.06,
         "bench_games": 12,
-        "total_points": 140.04,
+        "total_points": 256.44,
         "total_games": 16
       }
     ]
@@ -16512,7 +16623,7 @@
     "player": "Chig Okonkwo",
     "position": "TE",
     "overall_started_points": 63.4,
-    "overall_bench_points": 41.3,
+    "overall_bench_points": 82.1,
     "overall_started_games": 7,
     "overall_bench_games": 14,
     "best_team_owner": "Sway",
@@ -16523,9 +16634,9 @@
         "owner": "Sway",
         "started_points": 39.4,
         "started_games": 4,
-        "bench_points": 6.4,
+        "bench_points": 47.2,
         "bench_games": 8,
-        "total_points": 45.8,
+        "total_points": 86.6,
         "total_games": 12
       },
       {
@@ -17051,6 +17162,37 @@
     ]
   },
   {
+    "player": "Chad Ryland",
+    "position": "K",
+    "overall_started_points": 53.0,
+    "overall_bench_points": 0.0,
+    "overall_started_games": 11,
+    "overall_bench_games": 0,
+    "best_team_owner": "Daniel",
+    "best_team_started_points": 51.0,
+    "best_team_started_games": 10,
+    "teams": [
+      {
+        "owner": "Daniel",
+        "started_points": 51.0,
+        "started_games": 10,
+        "bench_points": 0.0,
+        "bench_games": 0,
+        "total_points": 51.0,
+        "total_games": 10
+      },
+      {
+        "owner": "Xavier",
+        "started_points": 2.0,
+        "started_games": 1,
+        "bench_points": 0.0,
+        "bench_games": 0,
+        "total_points": 2.0,
+        "total_games": 1
+      }
+    ]
+  },
+  {
     "player": "Chase Edmonds",
     "position": "RB",
     "overall_started_points": 52.1,
@@ -17076,7 +17218,7 @@
     "player": "Bam Knight",
     "position": "RB",
     "overall_started_points": 51.9,
-    "overall_bench_points": 56.6,
+    "overall_bench_points": 89.0,
     "overall_started_games": 4,
     "overall_bench_games": 17,
     "best_team_owner": "Luis",
@@ -17096,9 +17238,9 @@
         "owner": "Laureano",
         "started_points": 11.8,
         "started_games": 1,
-        "bench_points": 17.5,
+        "bench_points": 49.9,
         "bench_games": 11,
-        "total_points": 29.3,
+        "total_points": 61.7,
         "total_games": 12
       }
     ]
@@ -17205,7 +17347,7 @@
     "player": "Tre Tucker",
     "position": "WR",
     "overall_started_points": 49.1,
-    "overall_bench_points": 275.9,
+    "overall_bench_points": 296.3,
     "overall_started_games": 8,
     "overall_bench_games": 38,
     "best_team_owner": "kevin",
@@ -17225,9 +17367,9 @@
         "owner": "Joseph",
         "started_points": 11.4,
         "started_games": 3,
-        "bench_points": 7.0,
+        "bench_points": 27.4,
         "bench_games": 7,
-        "total_points": 18.4,
+        "total_points": 38.8,
         "total_games": 10
       },
       {
@@ -17318,37 +17460,6 @@
     ]
   },
   {
-    "player": "Kenny Gainwell",
-    "position": "RB",
-    "overall_started_points": 48.1,
-    "overall_bench_points": 27.4,
-    "overall_started_games": 11,
-    "overall_bench_games": 6,
-    "best_team_owner": "Joseph",
-    "best_team_started_points": 45.3,
-    "best_team_started_games": 10,
-    "teams": [
-      {
-        "owner": "Joseph",
-        "started_points": 45.3,
-        "started_games": 10,
-        "bench_points": 0.0,
-        "bench_games": 1,
-        "total_points": 45.3,
-        "total_games": 11
-      },
-      {
-        "owner": "Xavier",
-        "started_points": 2.8,
-        "started_games": 1,
-        "bench_points": 27.4,
-        "bench_games": 5,
-        "total_points": 30.2,
-        "total_games": 6
-      }
-    ]
-  },
-  {
     "player": "Gardner Minshew",
     "position": "QB",
     "overall_started_points": 48.0,
@@ -17414,7 +17525,7 @@
     "player": "Jalen Coker",
     "position": "WR",
     "overall_started_points": 46.6,
-    "overall_bench_points": 72.3,
+    "overall_bench_points": 253.5,
     "overall_started_games": 7,
     "overall_bench_games": 17,
     "best_team_owner": "Luis",
@@ -17425,9 +17536,9 @@
         "owner": "Luis",
         "started_points": 46.6,
         "started_games": 7,
-        "bench_points": 65.7,
+        "bench_points": 246.9,
         "bench_games": 12,
-        "total_points": 112.3,
+        "total_points": 293.5,
         "total_games": 19
       },
       {
@@ -17962,46 +18073,6 @@
     ]
   },
   {
-    "player": "Antonio Williams",
-    "position": "WR",
-    "overall_started_points": 39.7,
-    "overall_bench_points": 26.6,
-    "overall_started_games": 9,
-    "overall_bench_games": 5,
-    "best_team_owner": "kevin",
-    "best_team_started_points": 23.2,
-    "best_team_started_games": 7,
-    "teams": [
-      {
-        "owner": "kevin",
-        "started_points": 23.2,
-        "started_games": 7,
-        "bench_points": 17.7,
-        "bench_games": 2,
-        "total_points": 40.9,
-        "total_games": 9
-      },
-      {
-        "owner": "Sway",
-        "started_points": 16.5,
-        "started_games": 2,
-        "bench_points": 0.0,
-        "bench_games": 1,
-        "total_points": 16.5,
-        "total_games": 3
-      },
-      {
-        "owner": "Joseph",
-        "started_points": 0.0,
-        "started_games": 0,
-        "bench_points": 8.9,
-        "bench_games": 2,
-        "total_points": 8.9,
-        "total_games": 2
-      }
-    ]
-  },
-  {
     "player": "Troy Franklin",
     "position": "WR",
     "overall_started_points": 38.7,
@@ -18076,7 +18147,7 @@
     "player": "DeMario Douglas",
     "position": "WR",
     "overall_started_points": 37.9,
-    "overall_bench_points": 110.9,
+    "overall_bench_points": 134.9,
     "overall_started_games": 5,
     "overall_bench_games": 22,
     "best_team_owner": "Sway",
@@ -18087,9 +18158,9 @@
         "owner": "Sway",
         "started_points": 24.0,
         "started_games": 3,
-        "bench_points": 17.6,
+        "bench_points": 41.6,
         "bench_games": 7,
-        "total_points": 41.6,
+        "total_points": 65.6,
         "total_games": 10
       },
       {
@@ -19541,7 +19612,7 @@
     "player": "Jadarian Price",
     "position": "RB",
     "overall_started_points": 24.2,
-    "overall_bench_points": 18.7,
+    "overall_bench_points": 45.1,
     "overall_started_games": 3,
     "overall_bench_games": 13,
     "best_team_owner": "Luis",
@@ -19561,9 +19632,9 @@
         "owner": "Frankie",
         "started_points": 11.4,
         "started_games": 1,
-        "bench_points": 17.5,
+        "bench_points": 43.9,
         "bench_games": 12,
-        "total_points": 28.9,
+        "total_points": 55.3,
         "total_games": 13
       }
     ]
@@ -19723,7 +19794,7 @@
     "player": "J.J. McCarthy",
     "position": "QB",
     "overall_started_points": 23.04,
-    "overall_bench_points": 101.36,
+    "overall_bench_points": 100.76,
     "overall_started_games": 2,
     "overall_bench_games": 10,
     "best_team_owner": "Luis",
@@ -19752,9 +19823,9 @@
         "owner": "Joseph",
         "started_points": 0.0,
         "started_games": 0,
-        "bench_points": 76.32,
+        "bench_points": 75.72,
         "bench_games": 6,
-        "total_points": 76.32,
+        "total_points": 75.72,
         "total_games": 6
       }
     ]
@@ -19796,37 +19867,6 @@
         "bench_games": 3,
         "total_points": 0.0,
         "total_games": 3
-      }
-    ]
-  },
-  {
-    "player": "Chad Ryland",
-    "position": "K",
-    "overall_started_points": 23.0,
-    "overall_bench_points": 0.0,
-    "overall_started_games": 11,
-    "overall_bench_games": 0,
-    "best_team_owner": "Daniel",
-    "best_team_started_points": 21.0,
-    "best_team_started_games": 10,
-    "teams": [
-      {
-        "owner": "Daniel",
-        "started_points": 21.0,
-        "started_games": 10,
-        "bench_points": 0.0,
-        "bench_games": 0,
-        "total_points": 21.0,
-        "total_games": 10
-      },
-      {
-        "owner": "Xavier",
-        "started_points": 2.0,
-        "started_games": 1,
-        "bench_points": 0.0,
-        "bench_games": 0,
-        "total_points": 2.0,
-        "total_games": 1
       }
     ]
   },
@@ -19994,7 +20034,7 @@
     "player": "Mack Hollins",
     "position": "WR",
     "overall_started_points": 21.9,
-    "overall_bench_points": 101.0,
+    "overall_bench_points": 174.2,
     "overall_started_games": 3,
     "overall_bench_games": 26,
     "best_team_owner": "Sway",
@@ -20014,9 +20054,9 @@
         "owner": "Laureano",
         "started_points": 9.8,
         "started_games": 1,
-        "bench_points": 20.9,
+        "bench_points": 94.1,
         "bench_games": 13,
-        "total_points": 30.7,
+        "total_points": 103.9,
         "total_games": 14
       },
       {
@@ -20074,7 +20114,7 @@
     "player": "Kaelon Black",
     "position": "RB",
     "overall_started_points": 21.6,
-    "overall_bench_points": 33.2,
+    "overall_bench_points": 36.8,
     "overall_started_games": 2,
     "overall_bench_games": 15,
     "best_team_owner": "Sway",
@@ -20085,9 +20125,9 @@
         "owner": "Sway",
         "started_points": 21.6,
         "started_games": 2,
-        "bench_points": 2.5,
+        "bench_points": 6.1,
         "bench_games": 8,
-        "total_points": 24.1,
+        "total_points": 27.7,
         "total_games": 10
       },
       {
@@ -20470,46 +20510,6 @@
         "bench_games": 3,
         "total_points": 23.0,
         "total_games": 3
-      }
-    ]
-  },
-  {
-    "player": "Michael Mayer",
-    "position": "TE",
-    "overall_started_points": 19.1,
-    "overall_bench_points": 51.1,
-    "overall_started_games": 11,
-    "overall_bench_games": 6,
-    "best_team_owner": "Laureano",
-    "best_team_started_points": 15.9,
-    "best_team_started_games": 9,
-    "teams": [
-      {
-        "owner": "Laureano",
-        "started_points": 15.9,
-        "started_games": 9,
-        "bench_points": 37.2,
-        "bench_games": 5,
-        "total_points": 53.1,
-        "total_games": 14
-      },
-      {
-        "owner": "Sway",
-        "started_points": 3.2,
-        "started_games": 2,
-        "bench_points": 0.0,
-        "bench_games": 0,
-        "total_points": 3.2,
-        "total_games": 2
-      },
-      {
-        "owner": "Jose",
-        "started_points": 0.0,
-        "started_games": 0,
-        "bench_points": 13.9,
-        "bench_games": 1,
-        "total_points": 13.9,
-        "total_games": 1
       }
     ]
   },
@@ -21198,6 +21198,46 @@
     ]
   },
   {
+    "player": "Xavier Hutchinson",
+    "position": "WR",
+    "overall_started_points": 12.6,
+    "overall_bench_points": 52.4,
+    "overall_started_games": 6,
+    "overall_bench_games": 6,
+    "best_team_owner": "Sway",
+    "best_team_started_points": 12.6,
+    "best_team_started_games": 6,
+    "teams": [
+      {
+        "owner": "Sway",
+        "started_points": 12.6,
+        "started_games": 6,
+        "bench_points": 19.1,
+        "bench_games": 2,
+        "total_points": 31.7,
+        "total_games": 8
+      },
+      {
+        "owner": "Luis",
+        "started_points": 0.0,
+        "started_games": 0,
+        "bench_points": 6.7,
+        "bench_games": 1,
+        "total_points": 6.7,
+        "total_games": 1
+      },
+      {
+        "owner": "Fabian",
+        "started_points": 0.0,
+        "started_games": 0,
+        "bench_points": 26.6,
+        "bench_games": 3,
+        "total_points": 26.6,
+        "total_games": 3
+      }
+    ]
+  },
+  {
     "player": "Gavin Bartholomew",
     "position": "TE",
     "overall_started_points": 12.6,
@@ -21614,7 +21654,7 @@
     "player": "Dylan Sampson",
     "position": "RB",
     "overall_started_points": 10.9,
-    "overall_bench_points": 62.3,
+    "overall_bench_points": 98.9,
     "overall_started_games": 1,
     "overall_bench_games": 16,
     "best_team_owner": "Joseph",
@@ -21661,9 +21701,9 @@
         "owner": "Luis",
         "started_points": 0.0,
         "started_games": 0,
-        "bench_points": 39.1,
+        "bench_points": 75.7,
         "bench_games": 12,
-        "total_points": 39.1,
+        "total_points": 75.7,
         "total_games": 12
       }
     ]
@@ -25531,7 +25571,7 @@
     "player": "KC Concepcion",
     "position": "WR",
     "overall_started_points": 0.0,
-    "overall_bench_points": 106.1,
+    "overall_bench_points": 173.9,
     "overall_started_games": 0,
     "overall_bench_games": 17,
     "best_team_owner": "Frankie",
@@ -25542,9 +25582,9 @@
         "owner": "Frankie",
         "started_points": 0.0,
         "started_games": 0,
-        "bench_points": 106.1,
+        "bench_points": 173.9,
         "bench_games": 17,
-        "total_points": 106.1,
+        "total_points": 173.9,
         "total_games": 17
       }
     ]
@@ -25586,46 +25626,6 @@
         "bench_games": 2,
         "total_points": 8.0,
         "total_games": 2
-      }
-    ]
-  },
-  {
-    "player": "Xavier Hutchinson",
-    "position": "WR",
-    "overall_started_points": 0.0,
-    "overall_bench_points": 52.4,
-    "overall_started_games": 6,
-    "overall_bench_games": 6,
-    "best_team_owner": "Luis",
-    "best_team_started_points": 0.0,
-    "best_team_started_games": 0,
-    "teams": [
-      {
-        "owner": "Luis",
-        "started_points": 0.0,
-        "started_games": 0,
-        "bench_points": 6.7,
-        "bench_games": 1,
-        "total_points": 6.7,
-        "total_games": 1
-      },
-      {
-        "owner": "Fabian",
-        "started_points": 0.0,
-        "started_games": 0,
-        "bench_points": 26.6,
-        "bench_games": 3,
-        "total_points": 26.6,
-        "total_games": 3
-      },
-      {
-        "owner": "Sway",
-        "started_points": 0.0,
-        "started_games": 6,
-        "bench_points": 19.1,
-        "bench_games": 2,
-        "total_points": 19.1,
-        "total_games": 8
       }
     ]
   },
@@ -25840,7 +25840,7 @@
     "player": "Drew Stevens",
     "position": "K",
     "overall_started_points": 0.0,
-    "overall_bench_points": 25.0,
+    "overall_bench_points": 91.0,
     "overall_started_games": 0,
     "overall_bench_games": 8,
     "best_team_owner": "kevin",
@@ -25851,9 +25851,9 @@
         "owner": "kevin",
         "started_points": 0.0,
         "started_games": 0,
-        "bench_points": 25.0,
+        "bench_points": 91.0,
         "bench_games": 8,
-        "total_points": 25.0,
+        "total_points": 91.0,
         "total_games": 8
       }
     ]
@@ -26025,7 +26025,7 @@
     "player": "Jack Bech",
     "position": "WR",
     "overall_started_points": 0.0,
-    "overall_bench_points": 0.0,
+    "overall_bench_points": 7.8,
     "overall_started_games": 0,
     "overall_bench_games": 6,
     "best_team_owner": "Luis",
@@ -26036,9 +26036,9 @@
         "owner": "Luis",
         "started_points": 0.0,
         "started_games": 0,
-        "bench_points": 0.0,
+        "bench_points": 7.8,
         "bench_games": 6,
-        "total_points": 0.0,
+        "total_points": 7.8,
         "total_games": 6
       }
     ]
@@ -26047,7 +26047,7 @@
     "player": "Fernando Mendoza",
     "position": "QB",
     "overall_started_points": 0.0,
-    "overall_bench_points": 0.0,
+    "overall_bench_points": 71.76,
     "overall_started_games": 0,
     "overall_bench_games": 6,
     "best_team_owner": "Laureano",
@@ -26058,9 +26058,9 @@
         "owner": "Laureano",
         "started_points": 0.0,
         "started_games": 0,
-        "bench_points": 0.0,
+        "bench_points": 71.76,
         "bench_games": 6,
-        "total_points": 0.0,
+        "total_points": 71.76,
         "total_games": 6
       }
     ]
