@@ -186859,9 +186859,9 @@
         "owner": "kevin",
         "player": "Keenan Allen",
         "position": "WR",
-        "slot": "BE",
+        "slot": "WR",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -186892,9 +186892,9 @@
         "owner": "kevin",
         "player": "Deebo Samuel Sr.",
         "position": "WR",
-        "slot": "WR",
+        "slot": "BE",
         "points": 0,
-        "started": true
+        "started": false
       },
       {
         "year": 2026,
@@ -187453,9 +187453,9 @@
         "owner": "Jose",
         "player": "Trevor Lawrence",
         "position": "QB",
-        "slot": "QB",
+        "slot": "BE",
         "points": 0,
-        "started": true
+        "started": false
       },
       {
         "year": 2026,
@@ -187486,7 +187486,7 @@
         "owner": "Jose",
         "player": "Jordan Addison",
         "position": "WR",
-        "slot": "IR",
+        "slot": "BE",
         "points": 0,
         "started": false
       },
@@ -187497,7 +187497,7 @@
         "owner": "Jose",
         "player": "Brenton Strange",
         "position": "TE",
-        "slot": "BE",
+        "slot": "IR",
         "points": 0,
         "started": false
       },
@@ -187508,9 +187508,9 @@
         "owner": "Jose",
         "player": "Jordan Love",
         "position": "QB",
-        "slot": "BE",
+        "slot": "QB",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -187519,17 +187519,6 @@
         "owner": "Jose",
         "player": "Justice Hill",
         "position": "RB",
-        "slot": "BE",
-        "points": 0,
-        "started": false
-      },
-      {
-        "year": 2026,
-        "week": 13,
-        "team": "Kingdom Builders \ud83e\udd81",
-        "owner": "Jose",
-        "player": "Patriots D/ST",
-        "position": "D/ST",
         "slot": "BE",
         "points": 0,
         "started": false
@@ -187550,9 +187539,9 @@
         "week": 13,
         "team": "Kingdom Builders \ud83e\udd81",
         "owner": "Jose",
-        "player": "AJ Barner",
-        "position": "TE",
-        "slot": "TE",
+        "player": "Jason Myers",
+        "position": "K",
+        "slot": "K",
         "points": 0,
         "started": true
       },
@@ -187561,9 +187550,20 @@
         "week": 13,
         "team": "Kingdom Builders \ud83e\udd81",
         "owner": "Jose",
-        "player": "Jason Myers",
-        "position": "K",
-        "slot": "K",
+        "player": "Saints D/ST",
+        "position": "D/ST",
+        "slot": "BE",
+        "points": 0,
+        "started": false
+      },
+      {
+        "year": 2026,
+        "week": 13,
+        "team": "Kingdom Builders \ud83e\udd81",
+        "owner": "Jose",
+        "player": "Nate Boerkircher",
+        "position": "TE",
+        "slot": "TE",
         "points": 0,
         "started": true
       },
@@ -187935,22 +187935,22 @@
         "week": 13,
         "team": "Kangaroo Bouncers",
         "owner": "Sway",
-        "player": "RJ Harvey",
+        "player": "Tyrone Tracy Jr.",
         "position": "RB",
-        "slot": "RB/WR/TE",
+        "slot": "BE",
         "points": 0,
-        "started": true
+        "started": false
       },
       {
         "year": 2026,
         "week": 13,
         "team": "Kangaroo Bouncers",
         "owner": "Sway",
-        "player": "Tyrone Tracy Jr.",
+        "player": "Samaje Perine",
         "position": "RB",
-        "slot": "BE",
+        "slot": "RB/WR/TE",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -188751,9 +188751,9 @@
         "owner": "kevin",
         "player": "Keenan Allen",
         "position": "WR",
-        "slot": "BE",
+        "slot": "WR",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -188784,9 +188784,9 @@
         "owner": "kevin",
         "player": "Deebo Samuel Sr.",
         "position": "WR",
-        "slot": "WR",
+        "slot": "BE",
         "points": 0,
-        "started": true
+        "started": false
       },
       {
         "year": 2026,
@@ -189345,9 +189345,9 @@
         "owner": "Jose",
         "player": "Trevor Lawrence",
         "position": "QB",
-        "slot": "QB",
+        "slot": "BE",
         "points": 0,
-        "started": true
+        "started": false
       },
       {
         "year": 2026,
@@ -189378,7 +189378,7 @@
         "owner": "Jose",
         "player": "Jordan Addison",
         "position": "WR",
-        "slot": "IR",
+        "slot": "BE",
         "points": 0,
         "started": false
       },
@@ -189389,7 +189389,7 @@
         "owner": "Jose",
         "player": "Brenton Strange",
         "position": "TE",
-        "slot": "BE",
+        "slot": "IR",
         "points": 0,
         "started": false
       },
@@ -189400,9 +189400,9 @@
         "owner": "Jose",
         "player": "Jordan Love",
         "position": "QB",
-        "slot": "BE",
+        "slot": "QB",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -189411,17 +189411,6 @@
         "owner": "Jose",
         "player": "Justice Hill",
         "position": "RB",
-        "slot": "BE",
-        "points": 0,
-        "started": false
-      },
-      {
-        "year": 2026,
-        "week": 14,
-        "team": "Kingdom Builders \ud83e\udd81",
-        "owner": "Jose",
-        "player": "Patriots D/ST",
-        "position": "D/ST",
         "slot": "BE",
         "points": 0,
         "started": false
@@ -189442,9 +189431,9 @@
         "week": 14,
         "team": "Kingdom Builders \ud83e\udd81",
         "owner": "Jose",
-        "player": "AJ Barner",
-        "position": "TE",
-        "slot": "TE",
+        "player": "Jason Myers",
+        "position": "K",
+        "slot": "K",
         "points": 0,
         "started": true
       },
@@ -189453,9 +189442,20 @@
         "week": 14,
         "team": "Kingdom Builders \ud83e\udd81",
         "owner": "Jose",
-        "player": "Jason Myers",
-        "position": "K",
-        "slot": "K",
+        "player": "Saints D/ST",
+        "position": "D/ST",
+        "slot": "BE",
+        "points": 0,
+        "started": false
+      },
+      {
+        "year": 2026,
+        "week": 14,
+        "team": "Kingdom Builders \ud83e\udd81",
+        "owner": "Jose",
+        "player": "Nate Boerkircher",
+        "position": "TE",
+        "slot": "TE",
         "points": 0,
         "started": true
       },
@@ -189827,22 +189827,22 @@
         "week": 14,
         "team": "Kangaroo Bouncers",
         "owner": "Sway",
-        "player": "RJ Harvey",
+        "player": "Tyrone Tracy Jr.",
         "position": "RB",
-        "slot": "RB/WR/TE",
+        "slot": "BE",
         "points": 0,
-        "started": true
+        "started": false
       },
       {
         "year": 2026,
         "week": 14,
         "team": "Kangaroo Bouncers",
         "owner": "Sway",
-        "player": "Tyrone Tracy Jr.",
+        "player": "Samaje Perine",
         "position": "RB",
-        "slot": "BE",
+        "slot": "RB/WR/TE",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -190643,9 +190643,9 @@
         "owner": "kevin",
         "player": "Keenan Allen",
         "position": "WR",
-        "slot": "BE",
+        "slot": "WR",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -190676,9 +190676,9 @@
         "owner": "kevin",
         "player": "Deebo Samuel Sr.",
         "position": "WR",
-        "slot": "WR",
+        "slot": "BE",
         "points": 0,
-        "started": true
+        "started": false
       },
       {
         "year": 2026,
@@ -191237,9 +191237,9 @@
         "owner": "Jose",
         "player": "Trevor Lawrence",
         "position": "QB",
-        "slot": "QB",
+        "slot": "BE",
         "points": 0,
-        "started": true
+        "started": false
       },
       {
         "year": 2026,
@@ -191270,7 +191270,7 @@
         "owner": "Jose",
         "player": "Jordan Addison",
         "position": "WR",
-        "slot": "IR",
+        "slot": "BE",
         "points": 0,
         "started": false
       },
@@ -191281,7 +191281,7 @@
         "owner": "Jose",
         "player": "Brenton Strange",
         "position": "TE",
-        "slot": "BE",
+        "slot": "IR",
         "points": 0,
         "started": false
       },
@@ -191292,9 +191292,9 @@
         "owner": "Jose",
         "player": "Jordan Love",
         "position": "QB",
-        "slot": "BE",
+        "slot": "QB",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -191303,17 +191303,6 @@
         "owner": "Jose",
         "player": "Justice Hill",
         "position": "RB",
-        "slot": "BE",
-        "points": 0,
-        "started": false
-      },
-      {
-        "year": 2026,
-        "week": 15,
-        "team": "Kingdom Builders \ud83e\udd81",
-        "owner": "Jose",
-        "player": "Patriots D/ST",
-        "position": "D/ST",
         "slot": "BE",
         "points": 0,
         "started": false
@@ -191334,9 +191323,9 @@
         "week": 15,
         "team": "Kingdom Builders \ud83e\udd81",
         "owner": "Jose",
-        "player": "AJ Barner",
-        "position": "TE",
-        "slot": "TE",
+        "player": "Jason Myers",
+        "position": "K",
+        "slot": "K",
         "points": 0,
         "started": true
       },
@@ -191345,9 +191334,20 @@
         "week": 15,
         "team": "Kingdom Builders \ud83e\udd81",
         "owner": "Jose",
-        "player": "Jason Myers",
-        "position": "K",
-        "slot": "K",
+        "player": "Saints D/ST",
+        "position": "D/ST",
+        "slot": "BE",
+        "points": 0,
+        "started": false
+      },
+      {
+        "year": 2026,
+        "week": 15,
+        "team": "Kingdom Builders \ud83e\udd81",
+        "owner": "Jose",
+        "player": "Nate Boerkircher",
+        "position": "TE",
+        "slot": "TE",
         "points": 0,
         "started": true
       },
@@ -191719,22 +191719,22 @@
         "week": 15,
         "team": "Kangaroo Bouncers",
         "owner": "Sway",
-        "player": "RJ Harvey",
+        "player": "Tyrone Tracy Jr.",
         "position": "RB",
-        "slot": "RB/WR/TE",
+        "slot": "BE",
         "points": 0,
-        "started": true
+        "started": false
       },
       {
         "year": 2026,
         "week": 15,
         "team": "Kangaroo Bouncers",
         "owner": "Sway",
-        "player": "Tyrone Tracy Jr.",
+        "player": "Samaje Perine",
         "position": "RB",
-        "slot": "BE",
+        "slot": "RB/WR/TE",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -192535,9 +192535,9 @@
         "owner": "kevin",
         "player": "Keenan Allen",
         "position": "WR",
-        "slot": "BE",
+        "slot": "WR",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -192568,9 +192568,9 @@
         "owner": "kevin",
         "player": "Deebo Samuel Sr.",
         "position": "WR",
-        "slot": "WR",
+        "slot": "BE",
         "points": 0,
-        "started": true
+        "started": false
       },
       {
         "year": 2026,
@@ -193129,9 +193129,9 @@
         "owner": "Jose",
         "player": "Trevor Lawrence",
         "position": "QB",
-        "slot": "QB",
+        "slot": "BE",
         "points": 0,
-        "started": true
+        "started": false
       },
       {
         "year": 2026,
@@ -193162,7 +193162,7 @@
         "owner": "Jose",
         "player": "Jordan Addison",
         "position": "WR",
-        "slot": "IR",
+        "slot": "BE",
         "points": 0,
         "started": false
       },
@@ -193173,7 +193173,7 @@
         "owner": "Jose",
         "player": "Brenton Strange",
         "position": "TE",
-        "slot": "BE",
+        "slot": "IR",
         "points": 0,
         "started": false
       },
@@ -193184,9 +193184,9 @@
         "owner": "Jose",
         "player": "Jordan Love",
         "position": "QB",
-        "slot": "BE",
+        "slot": "QB",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -193195,17 +193195,6 @@
         "owner": "Jose",
         "player": "Justice Hill",
         "position": "RB",
-        "slot": "BE",
-        "points": 0,
-        "started": false
-      },
-      {
-        "year": 2026,
-        "week": 16,
-        "team": "Kingdom Builders \ud83e\udd81",
-        "owner": "Jose",
-        "player": "Patriots D/ST",
-        "position": "D/ST",
         "slot": "BE",
         "points": 0,
         "started": false
@@ -193226,9 +193215,9 @@
         "week": 16,
         "team": "Kingdom Builders \ud83e\udd81",
         "owner": "Jose",
-        "player": "AJ Barner",
-        "position": "TE",
-        "slot": "TE",
+        "player": "Jason Myers",
+        "position": "K",
+        "slot": "K",
         "points": 0,
         "started": true
       },
@@ -193237,9 +193226,20 @@
         "week": 16,
         "team": "Kingdom Builders \ud83e\udd81",
         "owner": "Jose",
-        "player": "Jason Myers",
-        "position": "K",
-        "slot": "K",
+        "player": "Saints D/ST",
+        "position": "D/ST",
+        "slot": "BE",
+        "points": 0,
+        "started": false
+      },
+      {
+        "year": 2026,
+        "week": 16,
+        "team": "Kingdom Builders \ud83e\udd81",
+        "owner": "Jose",
+        "player": "Nate Boerkircher",
+        "position": "TE",
+        "slot": "TE",
         "points": 0,
         "started": true
       },
@@ -193611,22 +193611,22 @@
         "week": 16,
         "team": "Kangaroo Bouncers",
         "owner": "Sway",
-        "player": "RJ Harvey",
+        "player": "Tyrone Tracy Jr.",
         "position": "RB",
-        "slot": "RB/WR/TE",
+        "slot": "BE",
         "points": 0,
-        "started": true
+        "started": false
       },
       {
         "year": 2026,
         "week": 16,
         "team": "Kangaroo Bouncers",
         "owner": "Sway",
-        "player": "Tyrone Tracy Jr.",
+        "player": "Samaje Perine",
         "position": "RB",
-        "slot": "BE",
+        "slot": "RB/WR/TE",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -194427,9 +194427,9 @@
         "owner": "kevin",
         "player": "Keenan Allen",
         "position": "WR",
-        "slot": "BE",
+        "slot": "WR",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -194460,9 +194460,9 @@
         "owner": "kevin",
         "player": "Deebo Samuel Sr.",
         "position": "WR",
-        "slot": "WR",
+        "slot": "BE",
         "points": 0,
-        "started": true
+        "started": false
       },
       {
         "year": 2026,
@@ -195021,9 +195021,9 @@
         "owner": "Jose",
         "player": "Trevor Lawrence",
         "position": "QB",
-        "slot": "QB",
+        "slot": "BE",
         "points": 0,
-        "started": true
+        "started": false
       },
       {
         "year": 2026,
@@ -195054,7 +195054,7 @@
         "owner": "Jose",
         "player": "Jordan Addison",
         "position": "WR",
-        "slot": "IR",
+        "slot": "BE",
         "points": 0,
         "started": false
       },
@@ -195065,7 +195065,7 @@
         "owner": "Jose",
         "player": "Brenton Strange",
         "position": "TE",
-        "slot": "BE",
+        "slot": "IR",
         "points": 0,
         "started": false
       },
@@ -195076,9 +195076,9 @@
         "owner": "Jose",
         "player": "Jordan Love",
         "position": "QB",
-        "slot": "BE",
+        "slot": "QB",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -195087,17 +195087,6 @@
         "owner": "Jose",
         "player": "Justice Hill",
         "position": "RB",
-        "slot": "BE",
-        "points": 0,
-        "started": false
-      },
-      {
-        "year": 2026,
-        "week": 17,
-        "team": "Kingdom Builders \ud83e\udd81",
-        "owner": "Jose",
-        "player": "Patriots D/ST",
-        "position": "D/ST",
         "slot": "BE",
         "points": 0,
         "started": false
@@ -195118,9 +195107,9 @@
         "week": 17,
         "team": "Kingdom Builders \ud83e\udd81",
         "owner": "Jose",
-        "player": "AJ Barner",
-        "position": "TE",
-        "slot": "TE",
+        "player": "Jason Myers",
+        "position": "K",
+        "slot": "K",
         "points": 0,
         "started": true
       },
@@ -195129,9 +195118,20 @@
         "week": 17,
         "team": "Kingdom Builders \ud83e\udd81",
         "owner": "Jose",
-        "player": "Jason Myers",
-        "position": "K",
-        "slot": "K",
+        "player": "Saints D/ST",
+        "position": "D/ST",
+        "slot": "BE",
+        "points": 0,
+        "started": false
+      },
+      {
+        "year": 2026,
+        "week": 17,
+        "team": "Kingdom Builders \ud83e\udd81",
+        "owner": "Jose",
+        "player": "Nate Boerkircher",
+        "position": "TE",
+        "slot": "TE",
         "points": 0,
         "started": true
       },
@@ -195503,22 +195503,22 @@
         "week": 17,
         "team": "Kangaroo Bouncers",
         "owner": "Sway",
-        "player": "RJ Harvey",
+        "player": "Tyrone Tracy Jr.",
         "position": "RB",
-        "slot": "RB/WR/TE",
+        "slot": "BE",
         "points": 0,
-        "started": true
+        "started": false
       },
       {
         "year": 2026,
         "week": 17,
         "team": "Kangaroo Bouncers",
         "owner": "Sway",
-        "player": "Tyrone Tracy Jr.",
+        "player": "Samaje Perine",
         "position": "RB",
-        "slot": "BE",
+        "slot": "RB/WR/TE",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
