@@ -483,28 +483,33 @@ year,week,matchup_type,home_team,home_score,away_team,away_score,margin
 2026,12,NONE,The Wrath of Shiva,108.52,RUMBLING,120.66,12.14
 2026,12,NONE,THE WARHOGS,97.44,Franklin's Football Turtles,188.64,91.2
 2026,12,NONE,Orlando GOONS,151.82,Kangaroo Bouncers,154.3,2.48
-2026,13,NONE,THE ALGORITHM,6.4,Project X,0.0,6.4
-2026,13,NONE,RUMBLING,23.7,Kingdom Builders 🦁,0.0,23.7
-2026,13,NONE,The Wrath of Shiva,16.6,Kangaroo Bouncers,14.0,2.6
-2026,13,NONE,THE WARHOGS,0.0,News 13 ,2.5,2.5
-2026,13,NONE,Franklin's Football Turtles,0.0,The substation,34.0,34.0
-2026,14,NONE,THE ALGORITHM,6.4,Project X,0.0,6.4
-2026,14,NONE,RUMBLING,23.7,Kingdom Builders 🦁,0.0,23.7
-2026,14,NONE,The Wrath of Shiva,16.6,Kangaroo Bouncers,14.0,2.6
-2026,14,NONE,THE WARHOGS,0.0,News 13 ,2.5,2.5
-2026,14,NONE,Franklin's Football Turtles,0.0,The substation,34.0,34.0
-2026,15,NONE,THE ALGORITHM,6.4,Project X,0.0,6.4
-2026,15,NONE,RUMBLING,23.7,Kingdom Builders 🦁,0.0,23.7
-2026,15,NONE,The Wrath of Shiva,16.6,Kangaroo Bouncers,14.0,2.6
-2026,15,NONE,THE WARHOGS,0.0,News 13 ,2.5,2.5
-2026,15,NONE,Franklin's Football Turtles,0.0,The substation,34.0,34.0
-2026,16,NONE,THE ALGORITHM,6.4,Project X,0.0,6.4
-2026,16,NONE,RUMBLING,23.7,Kingdom Builders 🦁,0.0,23.7
-2026,16,NONE,The Wrath of Shiva,16.6,Kangaroo Bouncers,14.0,2.6
-2026,16,NONE,THE WARHOGS,0.0,News 13 ,2.5,2.5
-2026,16,NONE,Franklin's Football Turtles,0.0,The substation,34.0,34.0
-2026,17,NONE,THE ALGORITHM,6.4,Project X,0.0,6.4
-2026,17,NONE,RUMBLING,23.7,Kingdom Builders 🦁,0.0,23.7
-2026,17,NONE,The Wrath of Shiva,16.6,Kangaroo Bouncers,14.0,2.6
-2026,17,NONE,THE WARHOGS,0.0,News 13 ,2.5,2.5
-2026,17,NONE,Franklin's Football Turtles,0.0,The substation,34.0,34.0
+2026,13,NONE,THE ALGORITHM,73.04,Project X,86.9,13.86
+2026,13,NONE,Rome's Five-Star Chefs,30.9,Orlando GOONS,98.26,67.36
+2026,13,NONE,RUMBLING,49.9,Kingdom Builders 🦁,81.16,31.26
+2026,13,NONE,The Wrath of Shiva,110.0,Kangaroo Bouncers,21.0,89.0
+2026,13,NONE,THE WARHOGS,41.4,News 13 ,48.22,6.82
+2026,13,NONE,Franklin's Football Turtles,67.6,The substation,103.34,35.74
+2026,14,NONE,THE ALGORITHM,73.04,Project X,86.9,13.86
+2026,14,NONE,Rome's Five-Star Chefs,30.9,Orlando GOONS,98.26,67.36
+2026,14,NONE,RUMBLING,49.9,Kingdom Builders 🦁,81.16,31.26
+2026,14,NONE,The Wrath of Shiva,110.0,Kangaroo Bouncers,21.0,89.0
+2026,14,NONE,THE WARHOGS,41.4,News 13 ,48.22,6.82
+2026,14,NONE,Franklin's Football Turtles,67.6,The substation,103.34,35.74
+2026,15,NONE,THE ALGORITHM,73.04,Project X,86.9,13.86
+2026,15,NONE,Rome's Five-Star Chefs,30.9,Orlando GOONS,98.26,67.36
+2026,15,NONE,RUMBLING,49.9,Kingdom Builders 🦁,81.16,31.26
+2026,15,NONE,The Wrath of Shiva,110.0,Kangaroo Bouncers,21.0,89.0
+2026,15,NONE,THE WARHOGS,41.4,News 13 ,48.22,6.82
+2026,15,NONE,Franklin's Football Turtles,67.6,The substation,103.34,35.74
+2026,16,NONE,THE ALGORITHM,73.04,Project X,86.9,13.86
+2026,16,NONE,Rome's Five-Star Chefs,30.9,Orlando GOONS,98.26,67.36
+2026,16,NONE,RUMBLING,49.9,Kingdom Builders 🦁,81.16,31.26
+2026,16,NONE,The Wrath of Shiva,110.0,Kangaroo Bouncers,21.0,89.0
+2026,16,NONE,THE WARHOGS,41.4,News 13 ,48.22,6.82
+2026,16,NONE,Franklin's Football Turtles,67.6,The substation,103.34,35.74
+2026,17,NONE,THE ALGORITHM,73.04,Project X,86.9,13.86
+2026,17,NONE,Rome's Five-Star Chefs,30.9,Orlando GOONS,98.26,67.36
+2026,17,NONE,RUMBLING,49.9,Kingdom Builders 🦁,81.16,31.26
+2026,17,NONE,The Wrath of Shiva,110.0,Kangaroo Bouncers,21.0,89.0
+2026,17,NONE,THE WARHOGS,41.4,News 13 ,48.22,6.82
+2026,17,NONE,Franklin's Football Turtles,67.6,The substation,103.34,35.74
