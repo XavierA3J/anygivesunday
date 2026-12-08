@@ -174885,7 +174885,7 @@
     "player": "Joe Burrow",
     "position": "QB",
     "slot": "QB",
-    "points": 14.24,
+    "points": 12.24,
     "started": true
   },
   {
@@ -174896,7 +174896,7 @@
     "player": "Ollie Gordon II",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 5.6,
     "started": true
   },
   {
@@ -174918,7 +174918,7 @@
     "player": "Chuba Hubbard",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 13.2,
     "started": true
   },
   {
@@ -174929,7 +174929,7 @@
     "player": "Quinshon Judkins",
     "position": "RB",
     "slot": "BE",
-    "points": 9.5,
+    "points": 10.4,
     "started": false
   },
   {
@@ -175050,7 +175050,7 @@
     "player": "Cardinals D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 8.0,
     "started": true
   },
   {
@@ -175072,7 +175072,7 @@
     "player": "Jeremiyah Love",
     "position": "RB",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -175105,7 +175105,7 @@
     "player": "Drake Maye",
     "position": "QB",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -175116,7 +175116,7 @@
     "player": "Rhamondre Stevenson",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 15.6,
     "started": true
   },
   {
@@ -175160,7 +175160,7 @@
     "player": "Tyler Allgeier",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 23.8,
     "started": true
   },
   {
@@ -175193,7 +175193,7 @@
     "player": "A.J. Brown",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -175215,7 +175215,7 @@
     "player": "Bo Nix",
     "position": "QB",
     "slot": "BE",
-    "points": 0,
+    "points": 22.42,
     "started": false
   },
   {
@@ -175237,7 +175237,7 @@
     "player": "Sam Darnold",
     "position": "QB",
     "slot": "QB",
-    "points": 0,
+    "points": 4.04,
     "started": true
   },
   {
@@ -175259,7 +175259,7 @@
     "player": "Caleb Williams",
     "position": "QB",
     "slot": "BE",
-    "points": 16.6,
+    "points": 23.16,
     "started": false
   },
   {
@@ -175270,7 +175270,7 @@
     "player": "Ka'imi Fairbairn",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 3.0,
     "started": true
   },
   {
@@ -175281,7 +175281,7 @@
     "player": "T.J. Hockenson",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 10.8,
     "started": true
   },
   {
@@ -175325,7 +175325,7 @@
     "player": "Josh Allen",
     "position": "QB",
     "slot": "QB",
-    "points": 0,
+    "points": 25.68,
     "started": true
   },
   {
@@ -175336,7 +175336,7 @@
     "player": "Tyler Bass",
     "position": "K",
     "slot": "BE",
-    "points": 0,
+    "points": 7.0,
     "started": false
   },
   {
@@ -175347,7 +175347,7 @@
     "player": "Bills D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 5.0,
     "started": true
   },
   {
@@ -175358,7 +175358,7 @@
     "player": "Justin Jefferson",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 47.9,
     "started": true
   },
   {
@@ -175402,7 +175402,7 @@
     "player": "Malik Washington",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -175424,7 +175424,7 @@
     "player": "Emanuel Wilson",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 5.6,
     "started": true
   },
   {
@@ -175435,7 +175435,7 @@
     "player": "James Cook III",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 14.3,
     "started": true
   },
   {
@@ -175457,7 +175457,7 @@
     "player": "DK Metcalf",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 9.9,
     "started": true
   },
   {
@@ -175490,7 +175490,7 @@
     "player": "Dalton Kincaid",
     "position": "TE",
     "slot": "BE",
-    "points": 0,
+    "points": 14.1,
     "started": false
   },
   {
@@ -175501,7 +175501,7 @@
     "player": "Seahawks D/ST",
     "position": "D/ST",
     "slot": "BE",
-    "points": 0,
+    "points": 10.0,
     "started": false
   },
   {
@@ -175512,7 +175512,7 @@
     "player": "Chris Boswell",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 7.0,
     "started": true
   },
   {
@@ -175545,7 +175545,7 @@
     "player": "Jonah Coleman",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 16.3,
     "started": true
   },
   {
@@ -175556,7 +175556,7 @@
     "player": "Courtland Sutton",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -175600,7 +175600,7 @@
     "player": "Panthers D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": -1.5,
     "started": true
   },
   {
@@ -175622,7 +175622,7 @@
     "player": "Javonte Williams",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 2.8,
     "started": true
   },
   {
@@ -175633,7 +175633,7 @@
     "player": "Trey McBride",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 13.4,
     "started": true
   },
   {
@@ -175644,7 +175644,7 @@
     "player": "DJ Moore",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 7.5,
     "started": true
   },
   {
@@ -175666,7 +175666,7 @@
     "player": "Jordan Mason",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 11.5,
     "started": true
   },
   {
@@ -175677,7 +175677,7 @@
     "player": "Jalen Coker",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 2.0,
     "started": true
   },
   {
@@ -175732,7 +175732,7 @@
     "player": "C.J. Stroud",
     "position": "QB",
     "slot": "BE",
-    "points": 0,
+    "points": 11.82,
     "started": false
   },
   {
@@ -175765,7 +175765,7 @@
     "player": "Browns D/ST",
     "position": "D/ST",
     "slot": "BE",
-    "points": 10.0,
+    "points": 11.0,
     "started": false
   },
   {
@@ -175776,7 +175776,7 @@
     "player": "Packers D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 7.0,
+    "points": 10.0,
     "started": true
   },
   {
@@ -175820,7 +175820,7 @@
     "player": "Nico Collins",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 4.5,
     "started": true
   },
   {
@@ -175853,7 +175853,7 @@
     "player": "Rome Odunze",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 19.5,
+    "points": 33.9,
     "started": true
   },
   {
@@ -175864,7 +175864,7 @@
     "player": "Jaylen Warren",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 11.7,
     "started": true
   },
   {
@@ -175875,7 +175875,7 @@
     "player": "Rico Dowdle",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 0.3,
     "started": false
   },
   {
@@ -175897,7 +175897,7 @@
     "player": "Broncos D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 11.0,
     "started": true
   },
   {
@@ -175919,7 +175919,7 @@
     "player": "Jordan Addison",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 6.1,
     "started": false
   },
   {
@@ -175974,7 +175974,7 @@
     "player": "Jason Myers",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 2.0,
     "started": true
   },
   {
@@ -175985,7 +175985,7 @@
     "player": "Saints D/ST",
     "position": "D/ST",
     "slot": "BE",
-    "points": -2.0,
+    "points": -1.0,
     "started": false
   },
   {
@@ -176040,7 +176040,7 @@
     "player": "Jaylen Waddle",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 10.6,
     "started": true
   },
   {
@@ -176073,7 +176073,7 @@
     "player": "Michael Pittman Jr.",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 4.9,
     "started": false
   },
   {
@@ -176084,7 +176084,7 @@
     "player": "Brandon Aubrey",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 4.0,
     "started": true
   },
   {
@@ -176106,7 +176106,7 @@
     "player": "Woody Marks",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 7.9,
     "started": true
   },
   {
@@ -176117,7 +176117,7 @@
     "player": "Dontayvion Wicks",
     "position": "WR",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -176139,7 +176139,7 @@
     "player": "Bryce Young",
     "position": "QB",
     "slot": "BE",
-    "points": 0,
+    "points": 20.2,
     "started": false
   },
   {
@@ -176161,7 +176161,7 @@
     "player": "Pat Freiermuth",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 12.8,
     "started": true
   },
   {
@@ -176183,7 +176183,7 @@
     "player": "Jaguars D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 3.0,
+    "points": 1.0,
     "started": true
   },
   {
@@ -176194,7 +176194,7 @@
     "player": "Vikings D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 6.0,
     "started": true
   },
   {
@@ -176216,7 +176216,7 @@
     "player": "Saquon Barkley",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 26.8,
     "started": true
   },
   {
@@ -176260,7 +176260,7 @@
     "player": "Kaelon Black",
     "position": "RB",
     "slot": "BE",
-    "points": 3.2,
+    "points": 4.1,
     "started": false
   },
   {
@@ -176304,7 +176304,7 @@
     "player": "DeVonta Smith",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 16.0,
     "started": true
   },
   {
@@ -176359,7 +176359,7 @@
     "player": "Simi Fehoko",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 1.6,
     "started": true
   },
   {
@@ -176370,7 +176370,7 @@
     "player": "Romeo Doubs",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 3.9,
     "started": true
   },
   {
@@ -176392,7 +176392,7 @@
     "player": "Jaxon Smith-Njigba",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 1.8,
     "started": true
   },
   {
@@ -176414,7 +176414,7 @@
     "player": "David Montgomery",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 7.9,
     "started": true
   },
   {
@@ -176436,7 +176436,7 @@
     "player": "Will Reichard",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 12.0,
     "started": true
   },
   {
@@ -176447,7 +176447,7 @@
     "player": "Mack Hollins",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 9.2,
     "started": false
   },
   {
@@ -176458,7 +176458,7 @@
     "player": "Aaron Jones Sr.",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 16.8,
     "started": true
   },
   {
@@ -176469,7 +176469,7 @@
     "player": "Kirk Cousins",
     "position": "QB",
     "slot": "QB",
-    "points": 0,
+    "points": 27.68,
     "started": true
   },
   {
@@ -176480,7 +176480,7 @@
     "player": "Keon Coleman",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -176491,7 +176491,7 @@
     "player": "Khalil Shakir",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 24.0,
     "started": true
   },
   {
@@ -176502,7 +176502,7 @@
     "player": "Josh Jacobs",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 10.8,
+    "points": 10.7,
     "started": true
   },
   {
@@ -176513,7 +176513,7 @@
     "player": "Ryan Flournoy",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 1.4,
     "started": false
   },
   {
@@ -176535,7 +176535,7 @@
     "player": "Texans D/ST",
     "position": "D/ST",
     "slot": "BE",
-    "points": 0,
+    "points": 4.0,
     "started": false
   },
   {
@@ -176546,7 +176546,7 @@
     "player": "Hunter Henry",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 11.3,
     "started": true
   },
   {
@@ -176590,7 +176590,7 @@
     "player": "Makai Lemon",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 5.1,
     "started": true
   },
   {
@@ -176623,7 +176623,7 @@
     "player": "Zach Charbonnet",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 24.5,
     "started": true
   },
   {
@@ -176700,7 +176700,7 @@
     "player": "Joe Milton III",
     "position": "QB",
     "slot": "BE",
-    "points": 0,
+    "points": 9.8,
     "started": false
   },
   {
@@ -176711,7 +176711,7 @@
     "player": "Greg Dulcich",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 4.0,
     "started": true
   },
   {
@@ -176722,7 +176722,7 @@
     "player": "Cooper Kupp",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 2.2,
     "started": true
   },
   {
@@ -176733,7 +176733,7 @@
     "player": "Will Shipley",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 3.1,
     "started": false
   },
   {
@@ -176744,7 +176744,7 @@
     "player": "CeeDee Lamb",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 23.4,
     "started": true
   },
   {
@@ -176766,7 +176766,7 @@
     "player": "Tetairoa McMillan",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 22.4,
     "started": true
   },
   {
@@ -176810,7 +176810,7 @@
     "player": "Kyle Monangai",
     "position": "RB",
     "slot": "BE",
-    "points": 7.2,
+    "points": 7.8,
     "started": false
   },
   {
@@ -176843,7 +176843,7 @@
     "player": "Dak Prescott",
     "position": "QB",
     "slot": "QB",
-    "points": 0,
+    "points": 10.66,
     "started": true
   },
   {
@@ -176887,7 +176887,7 @@
     "player": "Steelers D/ST",
     "position": "D/ST",
     "slot": "BE",
-    "points": 0,
+    "points": 8.0,
     "started": false
   },
   {
@@ -176898,7 +176898,7 @@
     "player": "Eagles D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 8.5,
     "started": true
   },
   {
@@ -176931,7 +176931,7 @@
     "player": "George Pickens",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 1.6,
     "started": true
   },
   {
@@ -176964,7 +176964,7 @@
     "player": "Michael Wilson",
     "position": "WR",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -176975,7 +176975,7 @@
     "player": "Tank Dell",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 6.5,
     "started": false
   },
   {
@@ -176986,7 +176986,7 @@
     "player": "Caleb Douglas",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 11.0,
     "started": true
   },
   {
@@ -177030,7 +177030,7 @@
     "player": "Darren Waller",
     "position": "TE",
     "slot": "BE",
-    "points": 0,
+    "points": 12.1,
     "started": false
   },
   {
@@ -177041,7 +177041,7 @@
     "player": "Brock Purdy",
     "position": "QB",
     "slot": "QB",
-    "points": 28.84,
+    "points": 31.32,
     "started": true
   },
   {
@@ -177074,7 +177074,7 @@
     "player": "Chad Ryland",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 16.0,
     "started": true
   },
   {
@@ -177085,7 +177085,7 @@
     "player": "Bears D/ST",
     "position": "D/ST",
     "slot": "BE",
-    "points": 14.0,
+    "points": 15.0,
     "started": false
   },
   {
@@ -177129,7 +177129,7 @@
     "player": "Joe Burrow",
     "position": "QB",
     "slot": "QB",
-    "points": 14.24,
+    "points": 12.24,
     "started": true
   },
   {
@@ -177140,7 +177140,7 @@
     "player": "Ollie Gordon II",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 5.6,
     "started": true
   },
   {
@@ -177162,7 +177162,7 @@
     "player": "Chuba Hubbard",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 13.2,
     "started": true
   },
   {
@@ -177173,7 +177173,7 @@
     "player": "Quinshon Judkins",
     "position": "RB",
     "slot": "BE",
-    "points": 9.5,
+    "points": 10.4,
     "started": false
   },
   {
@@ -177294,7 +177294,7 @@
     "player": "Cardinals D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 8.0,
     "started": true
   },
   {
@@ -177316,7 +177316,7 @@
     "player": "Jeremiyah Love",
     "position": "RB",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -177349,7 +177349,7 @@
     "player": "Drake Maye",
     "position": "QB",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -177360,7 +177360,7 @@
     "player": "Rhamondre Stevenson",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 15.6,
     "started": true
   },
   {
@@ -177404,7 +177404,7 @@
     "player": "Tyler Allgeier",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 23.8,
     "started": true
   },
   {
@@ -177437,7 +177437,7 @@
     "player": "A.J. Brown",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -177459,7 +177459,7 @@
     "player": "Bo Nix",
     "position": "QB",
     "slot": "BE",
-    "points": 0,
+    "points": 22.42,
     "started": false
   },
   {
@@ -177481,7 +177481,7 @@
     "player": "Sam Darnold",
     "position": "QB",
     "slot": "QB",
-    "points": 0,
+    "points": 4.04,
     "started": true
   },
   {
@@ -177503,7 +177503,7 @@
     "player": "Caleb Williams",
     "position": "QB",
     "slot": "BE",
-    "points": 16.6,
+    "points": 23.16,
     "started": false
   },
   {
@@ -177514,7 +177514,7 @@
     "player": "Ka'imi Fairbairn",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 3.0,
     "started": true
   },
   {
@@ -177525,7 +177525,7 @@
     "player": "T.J. Hockenson",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 10.8,
     "started": true
   },
   {
@@ -177569,7 +177569,7 @@
     "player": "Josh Allen",
     "position": "QB",
     "slot": "QB",
-    "points": 0,
+    "points": 25.68,
     "started": true
   },
   {
@@ -177580,7 +177580,7 @@
     "player": "Tyler Bass",
     "position": "K",
     "slot": "BE",
-    "points": 0,
+    "points": 7.0,
     "started": false
   },
   {
@@ -177591,7 +177591,7 @@
     "player": "Bills D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 5.0,
     "started": true
   },
   {
@@ -177602,7 +177602,7 @@
     "player": "Justin Jefferson",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 47.9,
     "started": true
   },
   {
@@ -177646,7 +177646,7 @@
     "player": "Malik Washington",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -177668,7 +177668,7 @@
     "player": "Emanuel Wilson",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 5.6,
     "started": true
   },
   {
@@ -177679,7 +177679,7 @@
     "player": "James Cook III",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 14.3,
     "started": true
   },
   {
@@ -177701,7 +177701,7 @@
     "player": "DK Metcalf",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 9.9,
     "started": true
   },
   {
@@ -177734,7 +177734,7 @@
     "player": "Dalton Kincaid",
     "position": "TE",
     "slot": "BE",
-    "points": 0,
+    "points": 14.1,
     "started": false
   },
   {
@@ -177745,7 +177745,7 @@
     "player": "Seahawks D/ST",
     "position": "D/ST",
     "slot": "BE",
-    "points": 0,
+    "points": 10.0,
     "started": false
   },
   {
@@ -177756,7 +177756,7 @@
     "player": "Chris Boswell",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 7.0,
     "started": true
   },
   {
@@ -177789,7 +177789,7 @@
     "player": "Jonah Coleman",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 16.3,
     "started": true
   },
   {
@@ -177800,7 +177800,7 @@
     "player": "Courtland Sutton",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -177844,7 +177844,7 @@
     "player": "Panthers D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": -1.5,
     "started": true
   },
   {
@@ -177866,7 +177866,7 @@
     "player": "Javonte Williams",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 2.8,
     "started": true
   },
   {
@@ -177877,7 +177877,7 @@
     "player": "Trey McBride",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 13.4,
     "started": true
   },
   {
@@ -177888,7 +177888,7 @@
     "player": "DJ Moore",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 7.5,
     "started": true
   },
   {
@@ -177910,7 +177910,7 @@
     "player": "Jordan Mason",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 11.5,
     "started": true
   },
   {
@@ -177921,7 +177921,7 @@
     "player": "Jalen Coker",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 2.0,
     "started": true
   },
   {
@@ -177976,7 +177976,7 @@
     "player": "C.J. Stroud",
     "position": "QB",
     "slot": "BE",
-    "points": 0,
+    "points": 11.82,
     "started": false
   },
   {
@@ -178009,7 +178009,7 @@
     "player": "Browns D/ST",
     "position": "D/ST",
     "slot": "BE",
-    "points": 10.0,
+    "points": 11.0,
     "started": false
   },
   {
@@ -178020,7 +178020,7 @@
     "player": "Packers D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 7.0,
+    "points": 10.0,
     "started": true
   },
   {
@@ -178064,7 +178064,7 @@
     "player": "Nico Collins",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 4.5,
     "started": true
   },
   {
@@ -178097,7 +178097,7 @@
     "player": "Rome Odunze",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 19.5,
+    "points": 33.9,
     "started": true
   },
   {
@@ -178108,7 +178108,7 @@
     "player": "Jaylen Warren",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 11.7,
     "started": true
   },
   {
@@ -178119,7 +178119,7 @@
     "player": "Rico Dowdle",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 0.3,
     "started": false
   },
   {
@@ -178141,7 +178141,7 @@
     "player": "Broncos D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 11.0,
     "started": true
   },
   {
@@ -178163,7 +178163,7 @@
     "player": "Jordan Addison",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 6.1,
     "started": false
   },
   {
@@ -178218,7 +178218,7 @@
     "player": "Jason Myers",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 2.0,
     "started": true
   },
   {
@@ -178229,7 +178229,7 @@
     "player": "Saints D/ST",
     "position": "D/ST",
     "slot": "BE",
-    "points": -2.0,
+    "points": -1.0,
     "started": false
   },
   {
@@ -178284,7 +178284,7 @@
     "player": "Jaylen Waddle",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 10.6,
     "started": true
   },
   {
@@ -178317,7 +178317,7 @@
     "player": "Michael Pittman Jr.",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 4.9,
     "started": false
   },
   {
@@ -178328,7 +178328,7 @@
     "player": "Brandon Aubrey",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 4.0,
     "started": true
   },
   {
@@ -178350,7 +178350,7 @@
     "player": "Woody Marks",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 7.9,
     "started": true
   },
   {
@@ -178361,7 +178361,7 @@
     "player": "Dontayvion Wicks",
     "position": "WR",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -178383,7 +178383,7 @@
     "player": "Bryce Young",
     "position": "QB",
     "slot": "BE",
-    "points": 0,
+    "points": 20.2,
     "started": false
   },
   {
@@ -178405,7 +178405,7 @@
     "player": "Pat Freiermuth",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 12.8,
     "started": true
   },
   {
@@ -178427,7 +178427,7 @@
     "player": "Jaguars D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 3.0,
+    "points": 1.0,
     "started": true
   },
   {
@@ -178438,7 +178438,7 @@
     "player": "Vikings D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 6.0,
     "started": true
   },
   {
@@ -178460,7 +178460,7 @@
     "player": "Saquon Barkley",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 26.8,
     "started": true
   },
   {
@@ -178504,7 +178504,7 @@
     "player": "Kaelon Black",
     "position": "RB",
     "slot": "BE",
-    "points": 3.2,
+    "points": 4.1,
     "started": false
   },
   {
@@ -178548,7 +178548,7 @@
     "player": "DeVonta Smith",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 16.0,
     "started": true
   },
   {
@@ -178603,7 +178603,7 @@
     "player": "Simi Fehoko",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 1.6,
     "started": true
   },
   {
@@ -178614,7 +178614,7 @@
     "player": "Romeo Doubs",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 3.9,
     "started": true
   },
   {
@@ -178636,7 +178636,7 @@
     "player": "Jaxon Smith-Njigba",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 1.8,
     "started": true
   },
   {
@@ -178658,7 +178658,7 @@
     "player": "David Montgomery",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 7.9,
     "started": true
   },
   {
@@ -178680,7 +178680,7 @@
     "player": "Will Reichard",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 12.0,
     "started": true
   },
   {
@@ -178691,7 +178691,7 @@
     "player": "Mack Hollins",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 9.2,
     "started": false
   },
   {
@@ -178702,7 +178702,7 @@
     "player": "Aaron Jones Sr.",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 16.8,
     "started": true
   },
   {
@@ -178713,7 +178713,7 @@
     "player": "Kirk Cousins",
     "position": "QB",
     "slot": "QB",
-    "points": 0,
+    "points": 27.68,
     "started": true
   },
   {
@@ -178724,7 +178724,7 @@
     "player": "Keon Coleman",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -178735,7 +178735,7 @@
     "player": "Khalil Shakir",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 24.0,
     "started": true
   },
   {
@@ -178746,7 +178746,7 @@
     "player": "Josh Jacobs",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 10.8,
+    "points": 10.7,
     "started": true
   },
   {
@@ -178757,7 +178757,7 @@
     "player": "Ryan Flournoy",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 1.4,
     "started": false
   },
   {
@@ -178779,7 +178779,7 @@
     "player": "Texans D/ST",
     "position": "D/ST",
     "slot": "BE",
-    "points": 0,
+    "points": 4.0,
     "started": false
   },
   {
@@ -178790,7 +178790,7 @@
     "player": "Hunter Henry",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 11.3,
     "started": true
   },
   {
@@ -178834,7 +178834,7 @@
     "player": "Makai Lemon",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 5.1,
     "started": true
   },
   {
@@ -178867,7 +178867,7 @@
     "player": "Zach Charbonnet",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 24.5,
     "started": true
   },
   {
@@ -178944,7 +178944,7 @@
     "player": "Joe Milton III",
     "position": "QB",
     "slot": "BE",
-    "points": 0,
+    "points": 9.8,
     "started": false
   },
   {
@@ -178955,7 +178955,7 @@
     "player": "Greg Dulcich",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 4.0,
     "started": true
   },
   {
@@ -178966,7 +178966,7 @@
     "player": "Cooper Kupp",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 2.2,
     "started": true
   },
   {
@@ -178977,7 +178977,7 @@
     "player": "Will Shipley",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 3.1,
     "started": false
   },
   {
@@ -178988,7 +178988,7 @@
     "player": "CeeDee Lamb",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 23.4,
     "started": true
   },
   {
@@ -179010,7 +179010,7 @@
     "player": "Tetairoa McMillan",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 22.4,
     "started": true
   },
   {
@@ -179054,7 +179054,7 @@
     "player": "Kyle Monangai",
     "position": "RB",
     "slot": "BE",
-    "points": 7.2,
+    "points": 7.8,
     "started": false
   },
   {
@@ -179087,7 +179087,7 @@
     "player": "Dak Prescott",
     "position": "QB",
     "slot": "QB",
-    "points": 0,
+    "points": 10.66,
     "started": true
   },
   {
@@ -179131,7 +179131,7 @@
     "player": "Steelers D/ST",
     "position": "D/ST",
     "slot": "BE",
-    "points": 0,
+    "points": 8.0,
     "started": false
   },
   {
@@ -179142,7 +179142,7 @@
     "player": "Eagles D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 8.5,
     "started": true
   },
   {
@@ -179175,7 +179175,7 @@
     "player": "George Pickens",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 1.6,
     "started": true
   },
   {
@@ -179208,7 +179208,7 @@
     "player": "Michael Wilson",
     "position": "WR",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -179219,7 +179219,7 @@
     "player": "Tank Dell",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 6.5,
     "started": false
   },
   {
@@ -179230,7 +179230,7 @@
     "player": "Caleb Douglas",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 11.0,
     "started": true
   },
   {
@@ -179274,7 +179274,7 @@
     "player": "Darren Waller",
     "position": "TE",
     "slot": "BE",
-    "points": 0,
+    "points": 12.1,
     "started": false
   },
   {
@@ -179285,7 +179285,7 @@
     "player": "Brock Purdy",
     "position": "QB",
     "slot": "QB",
-    "points": 28.84,
+    "points": 31.32,
     "started": true
   },
   {
@@ -179318,7 +179318,7 @@
     "player": "Chad Ryland",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 16.0,
     "started": true
   },
   {
@@ -179329,7 +179329,7 @@
     "player": "Bears D/ST",
     "position": "D/ST",
     "slot": "BE",
-    "points": 14.0,
+    "points": 15.0,
     "started": false
   },
   {
@@ -179373,7 +179373,7 @@
     "player": "Joe Burrow",
     "position": "QB",
     "slot": "QB",
-    "points": 14.24,
+    "points": 12.24,
     "started": true
   },
   {
@@ -179384,7 +179384,7 @@
     "player": "Ollie Gordon II",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 5.6,
     "started": true
   },
   {
@@ -179406,7 +179406,7 @@
     "player": "Chuba Hubbard",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 13.2,
     "started": true
   },
   {
@@ -179417,7 +179417,7 @@
     "player": "Quinshon Judkins",
     "position": "RB",
     "slot": "BE",
-    "points": 9.5,
+    "points": 10.4,
     "started": false
   },
   {
@@ -179538,7 +179538,7 @@
     "player": "Cardinals D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 8.0,
     "started": true
   },
   {
@@ -179560,7 +179560,7 @@
     "player": "Jeremiyah Love",
     "position": "RB",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -179593,7 +179593,7 @@
     "player": "Drake Maye",
     "position": "QB",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -179604,7 +179604,7 @@
     "player": "Rhamondre Stevenson",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 15.6,
     "started": true
   },
   {
@@ -179648,7 +179648,7 @@
     "player": "Tyler Allgeier",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 23.8,
     "started": true
   },
   {
@@ -179681,7 +179681,7 @@
     "player": "A.J. Brown",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -179703,7 +179703,7 @@
     "player": "Bo Nix",
     "position": "QB",
     "slot": "BE",
-    "points": 0,
+    "points": 22.42,
     "started": false
   },
   {
@@ -179725,7 +179725,7 @@
     "player": "Sam Darnold",
     "position": "QB",
     "slot": "QB",
-    "points": 0,
+    "points": 4.04,
     "started": true
   },
   {
@@ -179747,7 +179747,7 @@
     "player": "Caleb Williams",
     "position": "QB",
     "slot": "BE",
-    "points": 16.6,
+    "points": 23.16,
     "started": false
   },
   {
@@ -179758,7 +179758,7 @@
     "player": "Ka'imi Fairbairn",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 3.0,
     "started": true
   },
   {
@@ -179769,7 +179769,7 @@
     "player": "T.J. Hockenson",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 10.8,
     "started": true
   },
   {
@@ -179813,7 +179813,7 @@
     "player": "Josh Allen",
     "position": "QB",
     "slot": "QB",
-    "points": 0,
+    "points": 25.68,
     "started": true
   },
   {
@@ -179824,7 +179824,7 @@
     "player": "Tyler Bass",
     "position": "K",
     "slot": "BE",
-    "points": 0,
+    "points": 7.0,
     "started": false
   },
   {
@@ -179835,7 +179835,7 @@
     "player": "Bills D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 5.0,
     "started": true
   },
   {
@@ -179846,7 +179846,7 @@
     "player": "Justin Jefferson",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 47.9,
     "started": true
   },
   {
@@ -179890,7 +179890,7 @@
     "player": "Malik Washington",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -179912,7 +179912,7 @@
     "player": "Emanuel Wilson",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 5.6,
     "started": true
   },
   {
@@ -179923,7 +179923,7 @@
     "player": "James Cook III",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 14.3,
     "started": true
   },
   {
@@ -179945,7 +179945,7 @@
     "player": "DK Metcalf",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 9.9,
     "started": true
   },
   {
@@ -179978,7 +179978,7 @@
     "player": "Dalton Kincaid",
     "position": "TE",
     "slot": "BE",
-    "points": 0,
+    "points": 14.1,
     "started": false
   },
   {
@@ -179989,7 +179989,7 @@
     "player": "Seahawks D/ST",
     "position": "D/ST",
     "slot": "BE",
-    "points": 0,
+    "points": 10.0,
     "started": false
   },
   {
@@ -180000,7 +180000,7 @@
     "player": "Chris Boswell",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 7.0,
     "started": true
   },
   {
@@ -180033,7 +180033,7 @@
     "player": "Jonah Coleman",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 16.3,
     "started": true
   },
   {
@@ -180044,7 +180044,7 @@
     "player": "Courtland Sutton",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -180088,7 +180088,7 @@
     "player": "Panthers D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": -1.5,
     "started": true
   },
   {
@@ -180110,7 +180110,7 @@
     "player": "Javonte Williams",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 2.8,
     "started": true
   },
   {
@@ -180121,7 +180121,7 @@
     "player": "Trey McBride",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 13.4,
     "started": true
   },
   {
@@ -180132,7 +180132,7 @@
     "player": "DJ Moore",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 7.5,
     "started": true
   },
   {
@@ -180154,7 +180154,7 @@
     "player": "Jordan Mason",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 11.5,
     "started": true
   },
   {
@@ -180165,7 +180165,7 @@
     "player": "Jalen Coker",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 2.0,
     "started": true
   },
   {
@@ -180220,7 +180220,7 @@
     "player": "C.J. Stroud",
     "position": "QB",
     "slot": "BE",
-    "points": 0,
+    "points": 11.82,
     "started": false
   },
   {
@@ -180253,7 +180253,7 @@
     "player": "Browns D/ST",
     "position": "D/ST",
     "slot": "BE",
-    "points": 10.0,
+    "points": 11.0,
     "started": false
   },
   {
@@ -180264,7 +180264,7 @@
     "player": "Packers D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 7.0,
+    "points": 10.0,
     "started": true
   },
   {
@@ -180308,7 +180308,7 @@
     "player": "Nico Collins",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 4.5,
     "started": true
   },
   {
@@ -180341,7 +180341,7 @@
     "player": "Rome Odunze",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 19.5,
+    "points": 33.9,
     "started": true
   },
   {
@@ -180352,7 +180352,7 @@
     "player": "Jaylen Warren",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 11.7,
     "started": true
   },
   {
@@ -180363,7 +180363,7 @@
     "player": "Rico Dowdle",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 0.3,
     "started": false
   },
   {
@@ -180385,7 +180385,7 @@
     "player": "Broncos D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 11.0,
     "started": true
   },
   {
@@ -180407,7 +180407,7 @@
     "player": "Jordan Addison",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 6.1,
     "started": false
   },
   {
@@ -180462,7 +180462,7 @@
     "player": "Jason Myers",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 2.0,
     "started": true
   },
   {
@@ -180473,7 +180473,7 @@
     "player": "Saints D/ST",
     "position": "D/ST",
     "slot": "BE",
-    "points": -2.0,
+    "points": -1.0,
     "started": false
   },
   {
@@ -180528,7 +180528,7 @@
     "player": "Jaylen Waddle",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 10.6,
     "started": true
   },
   {
@@ -180561,7 +180561,7 @@
     "player": "Michael Pittman Jr.",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 4.9,
     "started": false
   },
   {
@@ -180572,7 +180572,7 @@
     "player": "Brandon Aubrey",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 4.0,
     "started": true
   },
   {
@@ -180594,7 +180594,7 @@
     "player": "Woody Marks",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 7.9,
     "started": true
   },
   {
@@ -180605,7 +180605,7 @@
     "player": "Dontayvion Wicks",
     "position": "WR",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -180627,7 +180627,7 @@
     "player": "Bryce Young",
     "position": "QB",
     "slot": "BE",
-    "points": 0,
+    "points": 20.2,
     "started": false
   },
   {
@@ -180649,7 +180649,7 @@
     "player": "Pat Freiermuth",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 12.8,
     "started": true
   },
   {
@@ -180671,7 +180671,7 @@
     "player": "Jaguars D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 3.0,
+    "points": 1.0,
     "started": true
   },
   {
@@ -180682,7 +180682,7 @@
     "player": "Vikings D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 6.0,
     "started": true
   },
   {
@@ -180704,7 +180704,7 @@
     "player": "Saquon Barkley",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 26.8,
     "started": true
   },
   {
@@ -180748,7 +180748,7 @@
     "player": "Kaelon Black",
     "position": "RB",
     "slot": "BE",
-    "points": 3.2,
+    "points": 4.1,
     "started": false
   },
   {
@@ -180792,7 +180792,7 @@
     "player": "DeVonta Smith",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 16.0,
     "started": true
   },
   {
@@ -180847,7 +180847,7 @@
     "player": "Simi Fehoko",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 1.6,
     "started": true
   },
   {
@@ -180858,7 +180858,7 @@
     "player": "Romeo Doubs",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 3.9,
     "started": true
   },
   {
@@ -180880,7 +180880,7 @@
     "player": "Jaxon Smith-Njigba",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 1.8,
     "started": true
   },
   {
@@ -180902,7 +180902,7 @@
     "player": "David Montgomery",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 7.9,
     "started": true
   },
   {
@@ -180924,7 +180924,7 @@
     "player": "Will Reichard",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 12.0,
     "started": true
   },
   {
@@ -180935,7 +180935,7 @@
     "player": "Mack Hollins",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 9.2,
     "started": false
   },
   {
@@ -180946,7 +180946,7 @@
     "player": "Aaron Jones Sr.",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 16.8,
     "started": true
   },
   {
@@ -180957,7 +180957,7 @@
     "player": "Kirk Cousins",
     "position": "QB",
     "slot": "QB",
-    "points": 0,
+    "points": 27.68,
     "started": true
   },
   {
@@ -180968,7 +180968,7 @@
     "player": "Keon Coleman",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -180979,7 +180979,7 @@
     "player": "Khalil Shakir",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 24.0,
     "started": true
   },
   {
@@ -180990,7 +180990,7 @@
     "player": "Josh Jacobs",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 10.8,
+    "points": 10.7,
     "started": true
   },
   {
@@ -181001,7 +181001,7 @@
     "player": "Ryan Flournoy",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 1.4,
     "started": false
   },
   {
@@ -181023,7 +181023,7 @@
     "player": "Texans D/ST",
     "position": "D/ST",
     "slot": "BE",
-    "points": 0,
+    "points": 4.0,
     "started": false
   },
   {
@@ -181034,7 +181034,7 @@
     "player": "Hunter Henry",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 11.3,
     "started": true
   },
   {
@@ -181078,7 +181078,7 @@
     "player": "Makai Lemon",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 5.1,
     "started": true
   },
   {
@@ -181111,7 +181111,7 @@
     "player": "Zach Charbonnet",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 24.5,
     "started": true
   },
   {
@@ -181188,7 +181188,7 @@
     "player": "Joe Milton III",
     "position": "QB",
     "slot": "BE",
-    "points": 0,
+    "points": 9.8,
     "started": false
   },
   {
@@ -181199,7 +181199,7 @@
     "player": "Greg Dulcich",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 4.0,
     "started": true
   },
   {
@@ -181210,7 +181210,7 @@
     "player": "Cooper Kupp",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 2.2,
     "started": true
   },
   {
@@ -181221,7 +181221,7 @@
     "player": "Will Shipley",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 3.1,
     "started": false
   },
   {
@@ -181232,7 +181232,7 @@
     "player": "CeeDee Lamb",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 23.4,
     "started": true
   },
   {
@@ -181254,7 +181254,7 @@
     "player": "Tetairoa McMillan",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 22.4,
     "started": true
   },
   {
@@ -181298,7 +181298,7 @@
     "player": "Kyle Monangai",
     "position": "RB",
     "slot": "BE",
-    "points": 7.2,
+    "points": 7.8,
     "started": false
   },
   {
@@ -181331,7 +181331,7 @@
     "player": "Dak Prescott",
     "position": "QB",
     "slot": "QB",
-    "points": 0,
+    "points": 10.66,
     "started": true
   },
   {
@@ -181375,7 +181375,7 @@
     "player": "Steelers D/ST",
     "position": "D/ST",
     "slot": "BE",
-    "points": 0,
+    "points": 8.0,
     "started": false
   },
   {
@@ -181386,7 +181386,7 @@
     "player": "Eagles D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 8.5,
     "started": true
   },
   {
@@ -181419,7 +181419,7 @@
     "player": "George Pickens",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 1.6,
     "started": true
   },
   {
@@ -181452,7 +181452,7 @@
     "player": "Michael Wilson",
     "position": "WR",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -181463,7 +181463,7 @@
     "player": "Tank Dell",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 6.5,
     "started": false
   },
   {
@@ -181474,7 +181474,7 @@
     "player": "Caleb Douglas",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 11.0,
     "started": true
   },
   {
@@ -181518,7 +181518,7 @@
     "player": "Darren Waller",
     "position": "TE",
     "slot": "BE",
-    "points": 0,
+    "points": 12.1,
     "started": false
   },
   {
@@ -181529,7 +181529,7 @@
     "player": "Brock Purdy",
     "position": "QB",
     "slot": "QB",
-    "points": 28.84,
+    "points": 31.32,
     "started": true
   },
   {
@@ -181562,7 +181562,7 @@
     "player": "Chad Ryland",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 16.0,
     "started": true
   },
   {
@@ -181573,7 +181573,7 @@
     "player": "Bears D/ST",
     "position": "D/ST",
     "slot": "BE",
-    "points": 14.0,
+    "points": 15.0,
     "started": false
   },
   {
@@ -181617,7 +181617,7 @@
     "player": "Joe Burrow",
     "position": "QB",
     "slot": "QB",
-    "points": 14.24,
+    "points": 12.24,
     "started": true
   },
   {
@@ -181628,7 +181628,7 @@
     "player": "Ollie Gordon II",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 5.6,
     "started": true
   },
   {
@@ -181650,7 +181650,7 @@
     "player": "Chuba Hubbard",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 13.2,
     "started": true
   },
   {
@@ -181661,7 +181661,7 @@
     "player": "Quinshon Judkins",
     "position": "RB",
     "slot": "BE",
-    "points": 9.5,
+    "points": 10.4,
     "started": false
   },
   {
@@ -181782,7 +181782,7 @@
     "player": "Cardinals D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 8.0,
     "started": true
   },
   {
@@ -181804,7 +181804,7 @@
     "player": "Jeremiyah Love",
     "position": "RB",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -181837,7 +181837,7 @@
     "player": "Drake Maye",
     "position": "QB",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -181848,7 +181848,7 @@
     "player": "Rhamondre Stevenson",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 15.6,
     "started": true
   },
   {
@@ -181892,7 +181892,7 @@
     "player": "Tyler Allgeier",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 23.8,
     "started": true
   },
   {
@@ -181925,7 +181925,7 @@
     "player": "A.J. Brown",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -181947,7 +181947,7 @@
     "player": "Bo Nix",
     "position": "QB",
     "slot": "BE",
-    "points": 0,
+    "points": 22.42,
     "started": false
   },
   {
@@ -181969,7 +181969,7 @@
     "player": "Sam Darnold",
     "position": "QB",
     "slot": "QB",
-    "points": 0,
+    "points": 4.04,
     "started": true
   },
   {
@@ -181991,7 +181991,7 @@
     "player": "Caleb Williams",
     "position": "QB",
     "slot": "BE",
-    "points": 16.6,
+    "points": 23.16,
     "started": false
   },
   {
@@ -182002,7 +182002,7 @@
     "player": "Ka'imi Fairbairn",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 3.0,
     "started": true
   },
   {
@@ -182013,7 +182013,7 @@
     "player": "T.J. Hockenson",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 10.8,
     "started": true
   },
   {
@@ -182057,7 +182057,7 @@
     "player": "Josh Allen",
     "position": "QB",
     "slot": "QB",
-    "points": 0,
+    "points": 25.68,
     "started": true
   },
   {
@@ -182068,7 +182068,7 @@
     "player": "Tyler Bass",
     "position": "K",
     "slot": "BE",
-    "points": 0,
+    "points": 7.0,
     "started": false
   },
   {
@@ -182079,7 +182079,7 @@
     "player": "Bills D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 5.0,
     "started": true
   },
   {
@@ -182090,7 +182090,7 @@
     "player": "Justin Jefferson",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 47.9,
     "started": true
   },
   {
@@ -182134,7 +182134,7 @@
     "player": "Malik Washington",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -182156,7 +182156,7 @@
     "player": "Emanuel Wilson",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 5.6,
     "started": true
   },
   {
@@ -182167,7 +182167,7 @@
     "player": "James Cook III",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 14.3,
     "started": true
   },
   {
@@ -182189,7 +182189,7 @@
     "player": "DK Metcalf",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 9.9,
     "started": true
   },
   {
@@ -182222,7 +182222,7 @@
     "player": "Dalton Kincaid",
     "position": "TE",
     "slot": "BE",
-    "points": 0,
+    "points": 14.1,
     "started": false
   },
   {
@@ -182233,7 +182233,7 @@
     "player": "Seahawks D/ST",
     "position": "D/ST",
     "slot": "BE",
-    "points": 0,
+    "points": 10.0,
     "started": false
   },
   {
@@ -182244,7 +182244,7 @@
     "player": "Chris Boswell",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 7.0,
     "started": true
   },
   {
@@ -182277,7 +182277,7 @@
     "player": "Jonah Coleman",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 16.3,
     "started": true
   },
   {
@@ -182288,7 +182288,7 @@
     "player": "Courtland Sutton",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -182332,7 +182332,7 @@
     "player": "Panthers D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": -1.5,
     "started": true
   },
   {
@@ -182354,7 +182354,7 @@
     "player": "Javonte Williams",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 2.8,
     "started": true
   },
   {
@@ -182365,7 +182365,7 @@
     "player": "Trey McBride",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 13.4,
     "started": true
   },
   {
@@ -182376,7 +182376,7 @@
     "player": "DJ Moore",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 7.5,
     "started": true
   },
   {
@@ -182398,7 +182398,7 @@
     "player": "Jordan Mason",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 11.5,
     "started": true
   },
   {
@@ -182409,7 +182409,7 @@
     "player": "Jalen Coker",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 2.0,
     "started": true
   },
   {
@@ -182464,7 +182464,7 @@
     "player": "C.J. Stroud",
     "position": "QB",
     "slot": "BE",
-    "points": 0,
+    "points": 11.82,
     "started": false
   },
   {
@@ -182497,7 +182497,7 @@
     "player": "Browns D/ST",
     "position": "D/ST",
     "slot": "BE",
-    "points": 10.0,
+    "points": 11.0,
     "started": false
   },
   {
@@ -182508,7 +182508,7 @@
     "player": "Packers D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 7.0,
+    "points": 10.0,
     "started": true
   },
   {
@@ -182552,7 +182552,7 @@
     "player": "Nico Collins",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 4.5,
     "started": true
   },
   {
@@ -182585,7 +182585,7 @@
     "player": "Rome Odunze",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 19.5,
+    "points": 33.9,
     "started": true
   },
   {
@@ -182596,7 +182596,7 @@
     "player": "Jaylen Warren",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 11.7,
     "started": true
   },
   {
@@ -182607,7 +182607,7 @@
     "player": "Rico Dowdle",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 0.3,
     "started": false
   },
   {
@@ -182629,7 +182629,7 @@
     "player": "Broncos D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 11.0,
     "started": true
   },
   {
@@ -182651,7 +182651,7 @@
     "player": "Jordan Addison",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 6.1,
     "started": false
   },
   {
@@ -182706,7 +182706,7 @@
     "player": "Jason Myers",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 2.0,
     "started": true
   },
   {
@@ -182717,7 +182717,7 @@
     "player": "Saints D/ST",
     "position": "D/ST",
     "slot": "BE",
-    "points": -2.0,
+    "points": -1.0,
     "started": false
   },
   {
@@ -182772,7 +182772,7 @@
     "player": "Jaylen Waddle",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 10.6,
     "started": true
   },
   {
@@ -182805,7 +182805,7 @@
     "player": "Michael Pittman Jr.",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 4.9,
     "started": false
   },
   {
@@ -182816,7 +182816,7 @@
     "player": "Brandon Aubrey",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 4.0,
     "started": true
   },
   {
@@ -182838,7 +182838,7 @@
     "player": "Woody Marks",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 7.9,
     "started": true
   },
   {
@@ -182849,7 +182849,7 @@
     "player": "Dontayvion Wicks",
     "position": "WR",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -182871,7 +182871,7 @@
     "player": "Bryce Young",
     "position": "QB",
     "slot": "BE",
-    "points": 0,
+    "points": 20.2,
     "started": false
   },
   {
@@ -182893,7 +182893,7 @@
     "player": "Pat Freiermuth",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 12.8,
     "started": true
   },
   {
@@ -182915,7 +182915,7 @@
     "player": "Jaguars D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 3.0,
+    "points": 1.0,
     "started": true
   },
   {
@@ -182926,7 +182926,7 @@
     "player": "Vikings D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 6.0,
     "started": true
   },
   {
@@ -182948,7 +182948,7 @@
     "player": "Saquon Barkley",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 26.8,
     "started": true
   },
   {
@@ -182992,7 +182992,7 @@
     "player": "Kaelon Black",
     "position": "RB",
     "slot": "BE",
-    "points": 3.2,
+    "points": 4.1,
     "started": false
   },
   {
@@ -183036,7 +183036,7 @@
     "player": "DeVonta Smith",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 16.0,
     "started": true
   },
   {
@@ -183091,7 +183091,7 @@
     "player": "Simi Fehoko",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 1.6,
     "started": true
   },
   {
@@ -183102,7 +183102,7 @@
     "player": "Romeo Doubs",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 3.9,
     "started": true
   },
   {
@@ -183124,7 +183124,7 @@
     "player": "Jaxon Smith-Njigba",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 1.8,
     "started": true
   },
   {
@@ -183146,7 +183146,7 @@
     "player": "David Montgomery",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 7.9,
     "started": true
   },
   {
@@ -183168,7 +183168,7 @@
     "player": "Will Reichard",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 12.0,
     "started": true
   },
   {
@@ -183179,7 +183179,7 @@
     "player": "Mack Hollins",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 9.2,
     "started": false
   },
   {
@@ -183190,7 +183190,7 @@
     "player": "Aaron Jones Sr.",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 16.8,
     "started": true
   },
   {
@@ -183201,7 +183201,7 @@
     "player": "Kirk Cousins",
     "position": "QB",
     "slot": "QB",
-    "points": 0,
+    "points": 27.68,
     "started": true
   },
   {
@@ -183212,7 +183212,7 @@
     "player": "Keon Coleman",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -183223,7 +183223,7 @@
     "player": "Khalil Shakir",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 24.0,
     "started": true
   },
   {
@@ -183234,7 +183234,7 @@
     "player": "Josh Jacobs",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 10.8,
+    "points": 10.7,
     "started": true
   },
   {
@@ -183245,7 +183245,7 @@
     "player": "Ryan Flournoy",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 1.4,
     "started": false
   },
   {
@@ -183267,7 +183267,7 @@
     "player": "Texans D/ST",
     "position": "D/ST",
     "slot": "BE",
-    "points": 0,
+    "points": 4.0,
     "started": false
   },
   {
@@ -183278,7 +183278,7 @@
     "player": "Hunter Henry",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 11.3,
     "started": true
   },
   {
@@ -183322,7 +183322,7 @@
     "player": "Makai Lemon",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 5.1,
     "started": true
   },
   {
@@ -183355,7 +183355,7 @@
     "player": "Zach Charbonnet",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 24.5,
     "started": true
   },
   {
@@ -183432,7 +183432,7 @@
     "player": "Joe Milton III",
     "position": "QB",
     "slot": "BE",
-    "points": 0,
+    "points": 9.8,
     "started": false
   },
   {
@@ -183443,7 +183443,7 @@
     "player": "Greg Dulcich",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 4.0,
     "started": true
   },
   {
@@ -183454,7 +183454,7 @@
     "player": "Cooper Kupp",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 2.2,
     "started": true
   },
   {
@@ -183465,7 +183465,7 @@
     "player": "Will Shipley",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 3.1,
     "started": false
   },
   {
@@ -183476,7 +183476,7 @@
     "player": "CeeDee Lamb",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 23.4,
     "started": true
   },
   {
@@ -183498,7 +183498,7 @@
     "player": "Tetairoa McMillan",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 22.4,
     "started": true
   },
   {
@@ -183542,7 +183542,7 @@
     "player": "Kyle Monangai",
     "position": "RB",
     "slot": "BE",
-    "points": 7.2,
+    "points": 7.8,
     "started": false
   },
   {
@@ -183575,7 +183575,7 @@
     "player": "Dak Prescott",
     "position": "QB",
     "slot": "QB",
-    "points": 0,
+    "points": 10.66,
     "started": true
   },
   {
@@ -183619,7 +183619,7 @@
     "player": "Steelers D/ST",
     "position": "D/ST",
     "slot": "BE",
-    "points": 0,
+    "points": 8.0,
     "started": false
   },
   {
@@ -183630,7 +183630,7 @@
     "player": "Eagles D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 8.5,
     "started": true
   },
   {
@@ -183663,7 +183663,7 @@
     "player": "George Pickens",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 1.6,
     "started": true
   },
   {
@@ -183696,7 +183696,7 @@
     "player": "Michael Wilson",
     "position": "WR",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -183707,7 +183707,7 @@
     "player": "Tank Dell",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 6.5,
     "started": false
   },
   {
@@ -183718,7 +183718,7 @@
     "player": "Caleb Douglas",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 11.0,
     "started": true
   },
   {
@@ -183762,7 +183762,7 @@
     "player": "Darren Waller",
     "position": "TE",
     "slot": "BE",
-    "points": 0,
+    "points": 12.1,
     "started": false
   },
   {
@@ -183773,7 +183773,7 @@
     "player": "Brock Purdy",
     "position": "QB",
     "slot": "QB",
-    "points": 28.84,
+    "points": 31.32,
     "started": true
   },
   {
@@ -183806,7 +183806,7 @@
     "player": "Chad Ryland",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 16.0,
     "started": true
   },
   {
@@ -183817,7 +183817,7 @@
     "player": "Bears D/ST",
     "position": "D/ST",
     "slot": "BE",
-    "points": 14.0,
+    "points": 15.0,
     "started": false
   },
   {
@@ -183861,7 +183861,7 @@
     "player": "Joe Burrow",
     "position": "QB",
     "slot": "QB",
-    "points": 14.24,
+    "points": 12.24,
     "started": true
   },
   {
@@ -183872,7 +183872,7 @@
     "player": "Ollie Gordon II",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 5.6,
     "started": true
   },
   {
@@ -183894,7 +183894,7 @@
     "player": "Chuba Hubbard",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 13.2,
     "started": true
   },
   {
@@ -183905,7 +183905,7 @@
     "player": "Quinshon Judkins",
     "position": "RB",
     "slot": "BE",
-    "points": 9.5,
+    "points": 10.4,
     "started": false
   },
   {
@@ -184026,7 +184026,7 @@
     "player": "Cardinals D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 8.0,
     "started": true
   },
   {
@@ -184048,7 +184048,7 @@
     "player": "Jeremiyah Love",
     "position": "RB",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -184081,7 +184081,7 @@
     "player": "Drake Maye",
     "position": "QB",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -184092,7 +184092,7 @@
     "player": "Rhamondre Stevenson",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 15.6,
     "started": true
   },
   {
@@ -184136,7 +184136,7 @@
     "player": "Tyler Allgeier",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 23.8,
     "started": true
   },
   {
@@ -184169,7 +184169,7 @@
     "player": "A.J. Brown",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -184191,7 +184191,7 @@
     "player": "Bo Nix",
     "position": "QB",
     "slot": "BE",
-    "points": 0,
+    "points": 22.42,
     "started": false
   },
   {
@@ -184213,7 +184213,7 @@
     "player": "Sam Darnold",
     "position": "QB",
     "slot": "QB",
-    "points": 0,
+    "points": 4.04,
     "started": true
   },
   {
@@ -184235,7 +184235,7 @@
     "player": "Caleb Williams",
     "position": "QB",
     "slot": "BE",
-    "points": 16.6,
+    "points": 23.16,
     "started": false
   },
   {
@@ -184246,7 +184246,7 @@
     "player": "Ka'imi Fairbairn",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 3.0,
     "started": true
   },
   {
@@ -184257,7 +184257,7 @@
     "player": "T.J. Hockenson",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 10.8,
     "started": true
   },
   {
@@ -184301,7 +184301,7 @@
     "player": "Josh Allen",
     "position": "QB",
     "slot": "QB",
-    "points": 0,
+    "points": 25.68,
     "started": true
   },
   {
@@ -184312,7 +184312,7 @@
     "player": "Tyler Bass",
     "position": "K",
     "slot": "BE",
-    "points": 0,
+    "points": 7.0,
     "started": false
   },
   {
@@ -184323,7 +184323,7 @@
     "player": "Bills D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 5.0,
     "started": true
   },
   {
@@ -184334,7 +184334,7 @@
     "player": "Justin Jefferson",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 47.9,
     "started": true
   },
   {
@@ -184378,7 +184378,7 @@
     "player": "Malik Washington",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -184400,7 +184400,7 @@
     "player": "Emanuel Wilson",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 5.6,
     "started": true
   },
   {
@@ -184411,7 +184411,7 @@
     "player": "James Cook III",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 14.3,
     "started": true
   },
   {
@@ -184433,7 +184433,7 @@
     "player": "DK Metcalf",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 9.9,
     "started": true
   },
   {
@@ -184466,7 +184466,7 @@
     "player": "Dalton Kincaid",
     "position": "TE",
     "slot": "BE",
-    "points": 0,
+    "points": 14.1,
     "started": false
   },
   {
@@ -184477,7 +184477,7 @@
     "player": "Seahawks D/ST",
     "position": "D/ST",
     "slot": "BE",
-    "points": 0,
+    "points": 10.0,
     "started": false
   },
   {
@@ -184488,7 +184488,7 @@
     "player": "Chris Boswell",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 7.0,
     "started": true
   },
   {
@@ -184521,7 +184521,7 @@
     "player": "Jonah Coleman",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 16.3,
     "started": true
   },
   {
@@ -184532,7 +184532,7 @@
     "player": "Courtland Sutton",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -184576,7 +184576,7 @@
     "player": "Panthers D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": -1.5,
     "started": true
   },
   {
@@ -184598,7 +184598,7 @@
     "player": "Javonte Williams",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 2.8,
     "started": true
   },
   {
@@ -184609,7 +184609,7 @@
     "player": "Trey McBride",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 13.4,
     "started": true
   },
   {
@@ -184620,7 +184620,7 @@
     "player": "DJ Moore",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 7.5,
     "started": true
   },
   {
@@ -184642,7 +184642,7 @@
     "player": "Jordan Mason",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 11.5,
     "started": true
   },
   {
@@ -184653,7 +184653,7 @@
     "player": "Jalen Coker",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 2.0,
     "started": true
   },
   {
@@ -184708,7 +184708,7 @@
     "player": "C.J. Stroud",
     "position": "QB",
     "slot": "BE",
-    "points": 0,
+    "points": 11.82,
     "started": false
   },
   {
@@ -184741,7 +184741,7 @@
     "player": "Browns D/ST",
     "position": "D/ST",
     "slot": "BE",
-    "points": 10.0,
+    "points": 11.0,
     "started": false
   },
   {
@@ -184752,7 +184752,7 @@
     "player": "Packers D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 7.0,
+    "points": 10.0,
     "started": true
   },
   {
@@ -184796,7 +184796,7 @@
     "player": "Nico Collins",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 4.5,
     "started": true
   },
   {
@@ -184829,7 +184829,7 @@
     "player": "Rome Odunze",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 19.5,
+    "points": 33.9,
     "started": true
   },
   {
@@ -184840,7 +184840,7 @@
     "player": "Jaylen Warren",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 11.7,
     "started": true
   },
   {
@@ -184851,7 +184851,7 @@
     "player": "Rico Dowdle",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 0.3,
     "started": false
   },
   {
@@ -184873,7 +184873,7 @@
     "player": "Broncos D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 11.0,
     "started": true
   },
   {
@@ -184895,7 +184895,7 @@
     "player": "Jordan Addison",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 6.1,
     "started": false
   },
   {
@@ -184950,7 +184950,7 @@
     "player": "Jason Myers",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 2.0,
     "started": true
   },
   {
@@ -184961,7 +184961,7 @@
     "player": "Saints D/ST",
     "position": "D/ST",
     "slot": "BE",
-    "points": -2.0,
+    "points": -1.0,
     "started": false
   },
   {
@@ -185016,7 +185016,7 @@
     "player": "Jaylen Waddle",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 10.6,
     "started": true
   },
   {
@@ -185049,7 +185049,7 @@
     "player": "Michael Pittman Jr.",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 4.9,
     "started": false
   },
   {
@@ -185060,7 +185060,7 @@
     "player": "Brandon Aubrey",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 4.0,
     "started": true
   },
   {
@@ -185082,7 +185082,7 @@
     "player": "Woody Marks",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 7.9,
     "started": true
   },
   {
@@ -185093,7 +185093,7 @@
     "player": "Dontayvion Wicks",
     "position": "WR",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -185115,7 +185115,7 @@
     "player": "Bryce Young",
     "position": "QB",
     "slot": "BE",
-    "points": 0,
+    "points": 20.2,
     "started": false
   },
   {
@@ -185137,7 +185137,7 @@
     "player": "Pat Freiermuth",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 12.8,
     "started": true
   },
   {
@@ -185159,7 +185159,7 @@
     "player": "Jaguars D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 3.0,
+    "points": 1.0,
     "started": true
   },
   {
@@ -185170,7 +185170,7 @@
     "player": "Vikings D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 6.0,
     "started": true
   },
   {
@@ -185192,7 +185192,7 @@
     "player": "Saquon Barkley",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 26.8,
     "started": true
   },
   {
@@ -185236,7 +185236,7 @@
     "player": "Kaelon Black",
     "position": "RB",
     "slot": "BE",
-    "points": 3.2,
+    "points": 4.1,
     "started": false
   },
   {
@@ -185280,7 +185280,7 @@
     "player": "DeVonta Smith",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 16.0,
     "started": true
   },
   {
@@ -185335,7 +185335,7 @@
     "player": "Simi Fehoko",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 1.6,
     "started": true
   },
   {
@@ -185346,7 +185346,7 @@
     "player": "Romeo Doubs",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 3.9,
     "started": true
   },
   {
@@ -185368,7 +185368,7 @@
     "player": "Jaxon Smith-Njigba",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 1.8,
     "started": true
   },
   {
@@ -185390,7 +185390,7 @@
     "player": "David Montgomery",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 7.9,
     "started": true
   },
   {
@@ -185412,7 +185412,7 @@
     "player": "Will Reichard",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 12.0,
     "started": true
   },
   {
@@ -185423,7 +185423,7 @@
     "player": "Mack Hollins",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 9.2,
     "started": false
   },
   {
@@ -185434,7 +185434,7 @@
     "player": "Aaron Jones Sr.",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 16.8,
     "started": true
   },
   {
@@ -185445,7 +185445,7 @@
     "player": "Kirk Cousins",
     "position": "QB",
     "slot": "QB",
-    "points": 0,
+    "points": 27.68,
     "started": true
   },
   {
@@ -185456,7 +185456,7 @@
     "player": "Keon Coleman",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -185467,7 +185467,7 @@
     "player": "Khalil Shakir",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 24.0,
     "started": true
   },
   {
@@ -185478,7 +185478,7 @@
     "player": "Josh Jacobs",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 10.8,
+    "points": 10.7,
     "started": true
   },
   {
@@ -185489,7 +185489,7 @@
     "player": "Ryan Flournoy",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 1.4,
     "started": false
   },
   {
@@ -185511,7 +185511,7 @@
     "player": "Texans D/ST",
     "position": "D/ST",
     "slot": "BE",
-    "points": 0,
+    "points": 4.0,
     "started": false
   },
   {
@@ -185522,7 +185522,7 @@
     "player": "Hunter Henry",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 11.3,
     "started": true
   },
   {
@@ -185566,7 +185566,7 @@
     "player": "Makai Lemon",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 5.1,
     "started": true
   },
   {
@@ -185599,7 +185599,7 @@
     "player": "Zach Charbonnet",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 24.5,
     "started": true
   },
   {
@@ -185676,7 +185676,7 @@
     "player": "Joe Milton III",
     "position": "QB",
     "slot": "BE",
-    "points": 0,
+    "points": 9.8,
     "started": false
   },
   {
@@ -185687,7 +185687,7 @@
     "player": "Greg Dulcich",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 4.0,
     "started": true
   },
   {
@@ -185698,7 +185698,7 @@
     "player": "Cooper Kupp",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 2.2,
     "started": true
   },
   {
@@ -185709,7 +185709,7 @@
     "player": "Will Shipley",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 3.1,
     "started": false
   },
   {
@@ -185720,7 +185720,7 @@
     "player": "CeeDee Lamb",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 23.4,
     "started": true
   },
   {
@@ -185742,7 +185742,7 @@
     "player": "Tetairoa McMillan",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 22.4,
     "started": true
   },
   {
@@ -185786,7 +185786,7 @@
     "player": "Kyle Monangai",
     "position": "RB",
     "slot": "BE",
-    "points": 7.2,
+    "points": 7.8,
     "started": false
   },
   {
@@ -185819,7 +185819,7 @@
     "player": "Dak Prescott",
     "position": "QB",
     "slot": "QB",
-    "points": 0,
+    "points": 10.66,
     "started": true
   },
   {
@@ -185863,7 +185863,7 @@
     "player": "Steelers D/ST",
     "position": "D/ST",
     "slot": "BE",
-    "points": 0,
+    "points": 8.0,
     "started": false
   },
   {
@@ -185874,7 +185874,7 @@
     "player": "Eagles D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 8.5,
     "started": true
   },
   {
@@ -185907,7 +185907,7 @@
     "player": "George Pickens",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 1.6,
     "started": true
   },
   {
@@ -185940,7 +185940,7 @@
     "player": "Michael Wilson",
     "position": "WR",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -185951,7 +185951,7 @@
     "player": "Tank Dell",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 6.5,
     "started": false
   },
   {
@@ -185962,7 +185962,7 @@
     "player": "Caleb Douglas",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 11.0,
     "started": true
   },
   {
@@ -186006,7 +186006,7 @@
     "player": "Darren Waller",
     "position": "TE",
     "slot": "BE",
-    "points": 0,
+    "points": 12.1,
     "started": false
   },
   {
@@ -186017,7 +186017,7 @@
     "player": "Brock Purdy",
     "position": "QB",
     "slot": "QB",
-    "points": 28.84,
+    "points": 31.32,
     "started": true
   },
   {
@@ -186050,7 +186050,7 @@
     "player": "Chad Ryland",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 16.0,
     "started": true
   },
   {
@@ -186061,7 +186061,7 @@
     "player": "Bears D/ST",
     "position": "D/ST",
     "slot": "BE",
-    "points": 14.0,
+    "points": 15.0,
     "started": false
   },
   {
