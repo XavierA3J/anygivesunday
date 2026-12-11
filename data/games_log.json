@@ -4898,5 +4898,165 @@
     "away_team": "The substation",
     "away_score": 138.12,
     "margin": 2.9
+  },
+  {
+    "year": 2026,
+    "week": 14,
+    "matchup_type": "NONE",
+    "home_team": "Kingdom Builders \ud83e\udd81",
+    "home_score": 0.0,
+    "away_team": "Kangaroo Bouncers",
+    "away_score": 14.0,
+    "margin": 14.0
+  },
+  {
+    "year": 2026,
+    "week": 14,
+    "matchup_type": "NONE",
+    "home_team": "THE WARHOGS",
+    "home_score": 23.64,
+    "away_team": "THE ALGORITHM",
+    "away_score": 0.0,
+    "margin": 23.64
+  },
+  {
+    "year": 2026,
+    "week": 14,
+    "matchup_type": "NONE",
+    "home_team": "The Wrath of Shiva",
+    "home_score": 0.0,
+    "away_team": "Rome's Five-Star Chefs",
+    "away_score": 25.1,
+    "margin": 25.1
+  },
+  {
+    "year": 2026,
+    "week": 14,
+    "matchup_type": "NONE",
+    "home_team": "Project X",
+    "home_score": 7.5,
+    "away_team": "Franklin's Football Turtles",
+    "away_score": 0.0,
+    "margin": 7.5
+  },
+  {
+    "year": 2026,
+    "week": 15,
+    "matchup_type": "NONE",
+    "home_team": "Kingdom Builders \ud83e\udd81",
+    "home_score": 0.0,
+    "away_team": "Kangaroo Bouncers",
+    "away_score": 14.0,
+    "margin": 14.0
+  },
+  {
+    "year": 2026,
+    "week": 15,
+    "matchup_type": "NONE",
+    "home_team": "THE WARHOGS",
+    "home_score": 23.64,
+    "away_team": "THE ALGORITHM",
+    "away_score": 0.0,
+    "margin": 23.64
+  },
+  {
+    "year": 2026,
+    "week": 15,
+    "matchup_type": "NONE",
+    "home_team": "The Wrath of Shiva",
+    "home_score": 0.0,
+    "away_team": "Rome's Five-Star Chefs",
+    "away_score": 25.1,
+    "margin": 25.1
+  },
+  {
+    "year": 2026,
+    "week": 15,
+    "matchup_type": "NONE",
+    "home_team": "Project X",
+    "home_score": 7.5,
+    "away_team": "Franklin's Football Turtles",
+    "away_score": 0.0,
+    "margin": 7.5
+  },
+  {
+    "year": 2026,
+    "week": 16,
+    "matchup_type": "NONE",
+    "home_team": "Kingdom Builders \ud83e\udd81",
+    "home_score": 0.0,
+    "away_team": "Kangaroo Bouncers",
+    "away_score": 14.0,
+    "margin": 14.0
+  },
+  {
+    "year": 2026,
+    "week": 16,
+    "matchup_type": "NONE",
+    "home_team": "THE WARHOGS",
+    "home_score": 23.64,
+    "away_team": "THE ALGORITHM",
+    "away_score": 0.0,
+    "margin": 23.64
+  },
+  {
+    "year": 2026,
+    "week": 16,
+    "matchup_type": "NONE",
+    "home_team": "The Wrath of Shiva",
+    "home_score": 0.0,
+    "away_team": "Rome's Five-Star Chefs",
+    "away_score": 25.1,
+    "margin": 25.1
+  },
+  {
+    "year": 2026,
+    "week": 16,
+    "matchup_type": "NONE",
+    "home_team": "Project X",
+    "home_score": 7.5,
+    "away_team": "Franklin's Football Turtles",
+    "away_score": 0.0,
+    "margin": 7.5
+  },
+  {
+    "year": 2026,
+    "week": 17,
+    "matchup_type": "NONE",
+    "home_team": "Kingdom Builders \ud83e\udd81",
+    "home_score": 0.0,
+    "away_team": "Kangaroo Bouncers",
+    "away_score": 14.0,
+    "margin": 14.0
+  },
+  {
+    "year": 2026,
+    "week": 17,
+    "matchup_type": "NONE",
+    "home_team": "THE WARHOGS",
+    "home_score": 23.64,
+    "away_team": "THE ALGORITHM",
+    "away_score": 0.0,
+    "margin": 23.64
+  },
+  {
+    "year": 2026,
+    "week": 17,
+    "matchup_type": "NONE",
+    "home_team": "The Wrath of Shiva",
+    "home_score": 0.0,
+    "away_team": "Rome's Five-Star Chefs",
+    "away_score": 25.1,
+    "margin": 25.1
+  },
+  {
+    "year": 2026,
+    "week": 17,
+    "matchup_type": "NONE",
+    "home_team": "Project X",
+    "home_score": 7.5,
+    "away_team": "Franklin's Football Turtles",
+    "away_score": 0.0,
+    "margin": 7.5
   }
 ]
