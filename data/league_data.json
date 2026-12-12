@@ -189018,9 +189018,9 @@
         "owner": "Jose",
         "player": "Nico Collins",
         "position": "WR",
-        "slot": "BE",
+        "slot": "WR",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -189051,9 +189051,9 @@
         "owner": "Jose",
         "player": "Rome Odunze",
         "position": "WR",
-        "slot": "BE",
+        "slot": "WR",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -189073,9 +189073,9 @@
         "owner": "Jose",
         "player": "Rico Dowdle",
         "position": "RB",
-        "slot": "BE",
+        "slot": "RB",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -189084,9 +189084,9 @@
         "owner": "Jose",
         "player": "Trevor Lawrence",
         "position": "QB",
-        "slot": "BE",
+        "slot": "QB",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -189106,9 +189106,9 @@
         "owner": "Jose",
         "player": "Cam Little",
         "position": "K",
-        "slot": "BE",
+        "slot": "K",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -189128,9 +189128,9 @@
         "owner": "Jose",
         "player": "Brenton Strange",
         "position": "TE",
-        "slot": "BE",
+        "slot": "TE",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -189150,9 +189150,9 @@
         "owner": "Jose",
         "player": "Justice Hill",
         "position": "RB",
-        "slot": "BE",
+        "slot": "RB/WR/TE",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -189161,9 +189161,9 @@
         "owner": "Jose",
         "player": "Saints D/ST",
         "position": "D/ST",
-        "slot": "BE",
+        "slot": "D/ST",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -189172,9 +189172,9 @@
         "owner": "Jose",
         "player": "J.K. Dobbins",
         "position": "RB",
-        "slot": "BE",
+        "slot": "RB/WR/TE",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -189183,9 +189183,9 @@
         "owner": "Jose",
         "player": "Sione Vaki",
         "position": "RB",
-        "slot": "BE",
+        "slot": "RB",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -189315,9 +189315,9 @@
         "owner": "Sway",
         "player": "Tucker Kraft",
         "position": "TE",
-        "slot": "BE",
+        "slot": "TE",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -189370,9 +189370,9 @@
         "owner": "Sway",
         "player": "Dallas Goedert",
         "position": "TE",
-        "slot": "TE",
+        "slot": "BE",
         "points": 0,
-        "started": true
+        "started": false
       },
       {
         "year": 2026,
@@ -189547,6 +189547,17 @@
         "player": "Isiah Pacheco",
         "position": "RB",
         "slot": "IR",
+        "points": 0,
+        "started": false
+      },
+      {
+        "year": 2026,
+        "week": 14,
+        "team": "THE WARHOGS",
+        "owner": "Laureano",
+        "player": "Chris Rodriguez Jr.",
+        "position": "RB",
+        "slot": "BE",
         "points": 0,
         "started": false
       },
@@ -190063,9 +190074,9 @@
         "owner": "Najee",
         "player": "Austin Ekeler",
         "position": "RB",
-        "slot": "RB",
+        "slot": "BE",
         "points": 0,
-        "started": true
+        "started": false
       },
       {
         "year": 2026,
@@ -190094,11 +190105,11 @@
         "week": 14,
         "team": "Rome's Five-Star Chefs",
         "owner": "Najee",
-        "player": "Emanuel Wilson",
+        "player": "Jaylen Wright",
         "position": "RB",
-        "slot": "BE",
+        "slot": "RB",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -190448,9 +190459,9 @@
         "owner": "Frankie",
         "player": "Steelers D/ST",
         "position": "D/ST",
-        "slot": "BE",
+        "slot": "D/ST",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -190468,11 +190479,11 @@
         "week": 14,
         "team": "Franklin's Football Turtles",
         "owner": "Frankie",
-        "player": "Ravens D/ST",
-        "position": "D/ST",
-        "slot": "D/ST",
+        "player": "Keaton Mitchell",
+        "position": "RB",
+        "slot": "BE",
         "points": 0,
-        "started": true
+        "started": false
       },
       {
         "year": 2026,
@@ -190492,9 +190503,9 @@
         "owner": "Jose",
         "player": "Nico Collins",
         "position": "WR",
-        "slot": "BE",
+        "slot": "WR",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -190525,9 +190536,9 @@
         "owner": "Jose",
         "player": "Rome Odunze",
         "position": "WR",
-        "slot": "BE",
+        "slot": "WR",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -190547,9 +190558,9 @@
         "owner": "Jose",
         "player": "Rico Dowdle",
         "position": "RB",
-        "slot": "BE",
+        "slot": "RB",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -190558,9 +190569,9 @@
         "owner": "Jose",
         "player": "Trevor Lawrence",
         "position": "QB",
-        "slot": "BE",
+        "slot": "QB",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -190580,9 +190591,9 @@
         "owner": "Jose",
         "player": "Cam Little",
         "position": "K",
-        "slot": "BE",
+        "slot": "K",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -190602,9 +190613,9 @@
         "owner": "Jose",
         "player": "Brenton Strange",
         "position": "TE",
-        "slot": "BE",
+        "slot": "TE",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -190624,9 +190635,9 @@
         "owner": "Jose",
         "player": "Justice Hill",
         "position": "RB",
-        "slot": "BE",
+        "slot": "RB/WR/TE",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -190635,9 +190646,9 @@
         "owner": "Jose",
         "player": "Saints D/ST",
         "position": "D/ST",
-        "slot": "BE",
+        "slot": "D/ST",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -190646,9 +190657,9 @@
         "owner": "Jose",
         "player": "J.K. Dobbins",
         "position": "RB",
-        "slot": "BE",
+        "slot": "RB/WR/TE",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -190657,9 +190668,9 @@
         "owner": "Jose",
         "player": "Sione Vaki",
         "position": "RB",
-        "slot": "BE",
+        "slot": "RB",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -190789,9 +190800,9 @@
         "owner": "Sway",
         "player": "Tucker Kraft",
         "position": "TE",
-        "slot": "BE",
+        "slot": "TE",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -190844,9 +190855,9 @@
         "owner": "Sway",
         "player": "Dallas Goedert",
         "position": "TE",
-        "slot": "TE",
+        "slot": "BE",
         "points": 0,
-        "started": true
+        "started": false
       },
       {
         "year": 2026,
@@ -191021,6 +191032,17 @@
         "player": "Isiah Pacheco",
         "position": "RB",
         "slot": "IR",
+        "points": 0,
+        "started": false
+      },
+      {
+        "year": 2026,
+        "week": 15,
+        "team": "THE WARHOGS",
+        "owner": "Laureano",
+        "player": "Chris Rodriguez Jr.",
+        "position": "RB",
+        "slot": "BE",
         "points": 0,
         "started": false
       },
@@ -191537,9 +191559,9 @@
         "owner": "Najee",
         "player": "Austin Ekeler",
         "position": "RB",
-        "slot": "RB",
+        "slot": "BE",
         "points": 0,
-        "started": true
+        "started": false
       },
       {
         "year": 2026,
@@ -191568,11 +191590,11 @@
         "week": 15,
         "team": "Rome's Five-Star Chefs",
         "owner": "Najee",
-        "player": "Emanuel Wilson",
+        "player": "Jaylen Wright",
         "position": "RB",
-        "slot": "BE",
+        "slot": "RB",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -191922,9 +191944,9 @@
         "owner": "Frankie",
         "player": "Steelers D/ST",
         "position": "D/ST",
-        "slot": "BE",
+        "slot": "D/ST",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -191942,11 +191964,11 @@
         "week": 15,
         "team": "Franklin's Football Turtles",
         "owner": "Frankie",
-        "player": "Ravens D/ST",
-        "position": "D/ST",
-        "slot": "D/ST",
+        "player": "Keaton Mitchell",
+        "position": "RB",
+        "slot": "BE",
         "points": 0,
-        "started": true
+        "started": false
       },
       {
         "year": 2026,
@@ -191966,9 +191988,9 @@
         "owner": "Jose",
         "player": "Nico Collins",
         "position": "WR",
-        "slot": "BE",
+        "slot": "WR",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -191999,9 +192021,9 @@
         "owner": "Jose",
         "player": "Rome Odunze",
         "position": "WR",
-        "slot": "BE",
+        "slot": "WR",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -192021,9 +192043,9 @@
         "owner": "Jose",
         "player": "Rico Dowdle",
         "position": "RB",
-        "slot": "BE",
+        "slot": "RB",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -192032,9 +192054,9 @@
         "owner": "Jose",
         "player": "Trevor Lawrence",
         "position": "QB",
-        "slot": "BE",
+        "slot": "QB",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -192054,9 +192076,9 @@
         "owner": "Jose",
         "player": "Cam Little",
         "position": "K",
-        "slot": "BE",
+        "slot": "K",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -192076,9 +192098,9 @@
         "owner": "Jose",
         "player": "Brenton Strange",
         "position": "TE",
-        "slot": "BE",
+        "slot": "TE",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -192098,9 +192120,9 @@
         "owner": "Jose",
         "player": "Justice Hill",
         "position": "RB",
-        "slot": "BE",
+        "slot": "RB/WR/TE",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -192109,9 +192131,9 @@
         "owner": "Jose",
         "player": "Saints D/ST",
         "position": "D/ST",
-        "slot": "BE",
+        "slot": "D/ST",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -192120,9 +192142,9 @@
         "owner": "Jose",
         "player": "J.K. Dobbins",
         "position": "RB",
-        "slot": "BE",
+        "slot": "RB/WR/TE",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -192131,9 +192153,9 @@
         "owner": "Jose",
         "player": "Sione Vaki",
         "position": "RB",
-        "slot": "BE",
+        "slot": "RB",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -192263,9 +192285,9 @@
         "owner": "Sway",
         "player": "Tucker Kraft",
         "position": "TE",
-        "slot": "BE",
+        "slot": "TE",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -192318,9 +192340,9 @@
         "owner": "Sway",
         "player": "Dallas Goedert",
         "position": "TE",
-        "slot": "TE",
+        "slot": "BE",
         "points": 0,
-        "started": true
+        "started": false
       },
       {
         "year": 2026,
@@ -192495,6 +192517,17 @@
         "player": "Isiah Pacheco",
         "position": "RB",
         "slot": "IR",
+        "points": 0,
+        "started": false
+      },
+      {
+        "year": 2026,
+        "week": 16,
+        "team": "THE WARHOGS",
+        "owner": "Laureano",
+        "player": "Chris Rodriguez Jr.",
+        "position": "RB",
+        "slot": "BE",
         "points": 0,
         "started": false
       },
@@ -193011,9 +193044,9 @@
         "owner": "Najee",
         "player": "Austin Ekeler",
         "position": "RB",
-        "slot": "RB",
+        "slot": "BE",
         "points": 0,
-        "started": true
+        "started": false
       },
       {
         "year": 2026,
@@ -193042,11 +193075,11 @@
         "week": 16,
         "team": "Rome's Five-Star Chefs",
         "owner": "Najee",
-        "player": "Emanuel Wilson",
+        "player": "Jaylen Wright",
         "position": "RB",
-        "slot": "BE",
+        "slot": "RB",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -193396,9 +193429,9 @@
         "owner": "Frankie",
         "player": "Steelers D/ST",
         "position": "D/ST",
-        "slot": "BE",
+        "slot": "D/ST",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -193416,11 +193449,11 @@
         "week": 16,
         "team": "Franklin's Football Turtles",
         "owner": "Frankie",
-        "player": "Ravens D/ST",
-        "position": "D/ST",
-        "slot": "D/ST",
+        "player": "Keaton Mitchell",
+        "position": "RB",
+        "slot": "BE",
         "points": 0,
-        "started": true
+        "started": false
       },
       {
         "year": 2026,
@@ -193440,9 +193473,9 @@
         "owner": "Jose",
         "player": "Nico Collins",
         "position": "WR",
-        "slot": "BE",
+        "slot": "WR",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -193473,9 +193506,9 @@
         "owner": "Jose",
         "player": "Rome Odunze",
         "position": "WR",
-        "slot": "BE",
+        "slot": "WR",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -193495,9 +193528,9 @@
         "owner": "Jose",
         "player": "Rico Dowdle",
         "position": "RB",
-        "slot": "BE",
+        "slot": "RB",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -193506,9 +193539,9 @@
         "owner": "Jose",
         "player": "Trevor Lawrence",
         "position": "QB",
-        "slot": "BE",
+        "slot": "QB",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -193528,9 +193561,9 @@
         "owner": "Jose",
         "player": "Cam Little",
         "position": "K",
-        "slot": "BE",
+        "slot": "K",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -193550,9 +193583,9 @@
         "owner": "Jose",
         "player": "Brenton Strange",
         "position": "TE",
-        "slot": "BE",
+        "slot": "TE",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -193572,9 +193605,9 @@
         "owner": "Jose",
         "player": "Justice Hill",
         "position": "RB",
-        "slot": "BE",
+        "slot": "RB/WR/TE",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -193583,9 +193616,9 @@
         "owner": "Jose",
         "player": "Saints D/ST",
         "position": "D/ST",
-        "slot": "BE",
+        "slot": "D/ST",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -193594,9 +193627,9 @@
         "owner": "Jose",
         "player": "J.K. Dobbins",
         "position": "RB",
-        "slot": "BE",
+        "slot": "RB/WR/TE",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -193605,9 +193638,9 @@
         "owner": "Jose",
         "player": "Sione Vaki",
         "position": "RB",
-        "slot": "BE",
+        "slot": "RB",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -193737,9 +193770,9 @@
         "owner": "Sway",
         "player": "Tucker Kraft",
         "position": "TE",
-        "slot": "BE",
+        "slot": "TE",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -193792,9 +193825,9 @@
         "owner": "Sway",
         "player": "Dallas Goedert",
         "position": "TE",
-        "slot": "TE",
+        "slot": "BE",
         "points": 0,
-        "started": true
+        "started": false
       },
       {
         "year": 2026,
@@ -193969,6 +194002,17 @@
         "player": "Isiah Pacheco",
         "position": "RB",
         "slot": "IR",
+        "points": 0,
+        "started": false
+      },
+      {
+        "year": 2026,
+        "week": 17,
+        "team": "THE WARHOGS",
+        "owner": "Laureano",
+        "player": "Chris Rodriguez Jr.",
+        "position": "RB",
+        "slot": "BE",
         "points": 0,
         "started": false
       },
@@ -194485,9 +194529,9 @@
         "owner": "Najee",
         "player": "Austin Ekeler",
         "position": "RB",
-        "slot": "RB",
+        "slot": "BE",
         "points": 0,
-        "started": true
+        "started": false
       },
       {
         "year": 2026,
@@ -194516,11 +194560,11 @@
         "week": 17,
         "team": "Rome's Five-Star Chefs",
         "owner": "Najee",
-        "player": "Emanuel Wilson",
+        "player": "Jaylen Wright",
         "position": "RB",
-        "slot": "BE",
+        "slot": "RB",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -194870,9 +194914,9 @@
         "owner": "Frankie",
         "player": "Steelers D/ST",
         "position": "D/ST",
-        "slot": "BE",
+        "slot": "D/ST",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -194890,11 +194934,11 @@
         "week": 17,
         "team": "Franklin's Football Turtles",
         "owner": "Frankie",
-        "player": "Ravens D/ST",
-        "position": "D/ST",
-        "slot": "D/ST",
+        "player": "Keaton Mitchell",
+        "position": "RB",
+        "slot": "BE",
         "points": 0,
-        "started": true
+        "started": false
       }
     ],
     "draft": [
