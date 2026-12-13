@@ -177139,9 +177139,9 @@
     "owner": "Jose",
     "player": "Chris Olave",
     "position": "WR",
-    "slot": "BE",
+    "slot": "WR",
     "points": 0,
-    "started": false
+    "started": true
   },
   {
     "year": 2026,
@@ -177161,7 +177161,7 @@
     "owner": "Jose",
     "player": "Rome Odunze",
     "position": "WR",
-    "slot": "WR",
+    "slot": "RB/WR/TE",
     "points": 0,
     "started": true
   },
@@ -177172,9 +177172,9 @@
     "owner": "Jose",
     "player": "Jaylen Warren",
     "position": "RB",
-    "slot": "BE",
+    "slot": "RB",
     "points": 0,
-    "started": false
+    "started": true
   },
   {
     "year": 2026,
@@ -177183,9 +177183,9 @@
     "owner": "Jose",
     "player": "Rico Dowdle",
     "position": "RB",
-    "slot": "RB",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -177205,9 +177205,9 @@
     "owner": "Jose",
     "player": "Broncos D/ST",
     "position": "D/ST",
-    "slot": "BE",
+    "slot": "D/ST",
     "points": 0,
-    "started": false
+    "started": true
   },
   {
     "year": 2026,
@@ -177271,9 +177271,9 @@
     "owner": "Jose",
     "player": "Saints D/ST",
     "position": "D/ST",
-    "slot": "D/ST",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -177282,9 +177282,9 @@
     "owner": "Jose",
     "player": "J.K. Dobbins",
     "position": "RB",
-    "slot": "RB/WR/TE",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -177414,9 +177414,9 @@
     "owner": "Sway",
     "player": "Parker Washington",
     "position": "WR",
-    "slot": "RB/WR/TE",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -177458,9 +177458,9 @@
     "owner": "Sway",
     "player": "Marvin Harrison Jr.",
     "position": "WR",
-    "slot": "BE",
+    "slot": "RB/WR/TE",
     "points": 0,
-    "started": false
+    "started": true
   },
   {
     "year": 2026,
@@ -178261,9 +178261,9 @@
     "owner": "Xavier",
     "player": "Breece Hall",
     "position": "RB",
-    "slot": "BE",
+    "slot": "RB/WR/TE",
     "points": 0,
-    "started": false
+    "started": true
   },
   {
     "year": 2026,
@@ -178316,9 +178316,9 @@
     "owner": "Xavier",
     "player": "Jordyn Tyson",
     "position": "WR",
-    "slot": "RB/WR/TE",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -178624,9 +178624,9 @@
     "owner": "Jose",
     "player": "Chris Olave",
     "position": "WR",
-    "slot": "BE",
+    "slot": "WR",
     "points": 0,
-    "started": false
+    "started": true
   },
   {
     "year": 2026,
@@ -178646,7 +178646,7 @@
     "owner": "Jose",
     "player": "Rome Odunze",
     "position": "WR",
-    "slot": "WR",
+    "slot": "RB/WR/TE",
     "points": 0,
     "started": true
   },
@@ -178657,9 +178657,9 @@
     "owner": "Jose",
     "player": "Jaylen Warren",
     "position": "RB",
-    "slot": "BE",
+    "slot": "RB",
     "points": 0,
-    "started": false
+    "started": true
   },
   {
     "year": 2026,
@@ -178668,9 +178668,9 @@
     "owner": "Jose",
     "player": "Rico Dowdle",
     "position": "RB",
-    "slot": "RB",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -178690,9 +178690,9 @@
     "owner": "Jose",
     "player": "Broncos D/ST",
     "position": "D/ST",
-    "slot": "BE",
+    "slot": "D/ST",
     "points": 0,
-    "started": false
+    "started": true
   },
   {
     "year": 2026,
@@ -178756,9 +178756,9 @@
     "owner": "Jose",
     "player": "Saints D/ST",
     "position": "D/ST",
-    "slot": "D/ST",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -178767,9 +178767,9 @@
     "owner": "Jose",
     "player": "J.K. Dobbins",
     "position": "RB",
-    "slot": "RB/WR/TE",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -178899,9 +178899,9 @@
     "owner": "Sway",
     "player": "Parker Washington",
     "position": "WR",
-    "slot": "RB/WR/TE",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -178943,9 +178943,9 @@
     "owner": "Sway",
     "player": "Marvin Harrison Jr.",
     "position": "WR",
-    "slot": "BE",
+    "slot": "RB/WR/TE",
     "points": 0,
-    "started": false
+    "started": true
   },
   {
     "year": 2026,
@@ -179746,9 +179746,9 @@
     "owner": "Xavier",
     "player": "Breece Hall",
     "position": "RB",
-    "slot": "BE",
+    "slot": "RB/WR/TE",
     "points": 0,
-    "started": false
+    "started": true
   },
   {
     "year": 2026,
@@ -179801,9 +179801,9 @@
     "owner": "Xavier",
     "player": "Jordyn Tyson",
     "position": "WR",
-    "slot": "RB/WR/TE",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -180109,9 +180109,9 @@
     "owner": "Jose",
     "player": "Chris Olave",
     "position": "WR",
-    "slot": "BE",
+    "slot": "WR",
     "points": 0,
-    "started": false
+    "started": true
   },
   {
     "year": 2026,
@@ -180131,7 +180131,7 @@
     "owner": "Jose",
     "player": "Rome Odunze",
     "position": "WR",
-    "slot": "WR",
+    "slot": "RB/WR/TE",
     "points": 0,
     "started": true
   },
@@ -180142,9 +180142,9 @@
     "owner": "Jose",
     "player": "Jaylen Warren",
     "position": "RB",
-    "slot": "BE",
+    "slot": "RB",
     "points": 0,
-    "started": false
+    "started": true
   },
   {
     "year": 2026,
@@ -180153,9 +180153,9 @@
     "owner": "Jose",
     "player": "Rico Dowdle",
     "position": "RB",
-    "slot": "RB",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -180175,9 +180175,9 @@
     "owner": "Jose",
     "player": "Broncos D/ST",
     "position": "D/ST",
-    "slot": "BE",
+    "slot": "D/ST",
     "points": 0,
-    "started": false
+    "started": true
   },
   {
     "year": 2026,
@@ -180241,9 +180241,9 @@
     "owner": "Jose",
     "player": "Saints D/ST",
     "position": "D/ST",
-    "slot": "D/ST",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -180252,9 +180252,9 @@
     "owner": "Jose",
     "player": "J.K. Dobbins",
     "position": "RB",
-    "slot": "RB/WR/TE",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -180384,9 +180384,9 @@
     "owner": "Sway",
     "player": "Parker Washington",
     "position": "WR",
-    "slot": "RB/WR/TE",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -180428,9 +180428,9 @@
     "owner": "Sway",
     "player": "Marvin Harrison Jr.",
     "position": "WR",
-    "slot": "BE",
+    "slot": "RB/WR/TE",
     "points": 0,
-    "started": false
+    "started": true
   },
   {
     "year": 2026,
@@ -181231,9 +181231,9 @@
     "owner": "Xavier",
     "player": "Breece Hall",
     "position": "RB",
-    "slot": "BE",
+    "slot": "RB/WR/TE",
     "points": 0,
-    "started": false
+    "started": true
   },
   {
     "year": 2026,
@@ -181286,9 +181286,9 @@
     "owner": "Xavier",
     "player": "Jordyn Tyson",
     "position": "WR",
-    "slot": "RB/WR/TE",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -181594,9 +181594,9 @@
     "owner": "Jose",
     "player": "Chris Olave",
     "position": "WR",
-    "slot": "BE",
+    "slot": "WR",
     "points": 0,
-    "started": false
+    "started": true
   },
   {
     "year": 2026,
@@ -181616,7 +181616,7 @@
     "owner": "Jose",
     "player": "Rome Odunze",
     "position": "WR",
-    "slot": "WR",
+    "slot": "RB/WR/TE",
     "points": 0,
     "started": true
   },
@@ -181627,9 +181627,9 @@
     "owner": "Jose",
     "player": "Jaylen Warren",
     "position": "RB",
-    "slot": "BE",
+    "slot": "RB",
     "points": 0,
-    "started": false
+    "started": true
   },
   {
     "year": 2026,
@@ -181638,9 +181638,9 @@
     "owner": "Jose",
     "player": "Rico Dowdle",
     "position": "RB",
-    "slot": "RB",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -181660,9 +181660,9 @@
     "owner": "Jose",
     "player": "Broncos D/ST",
     "position": "D/ST",
-    "slot": "BE",
+    "slot": "D/ST",
     "points": 0,
-    "started": false
+    "started": true
   },
   {
     "year": 2026,
@@ -181726,9 +181726,9 @@
     "owner": "Jose",
     "player": "Saints D/ST",
     "position": "D/ST",
-    "slot": "D/ST",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -181737,9 +181737,9 @@
     "owner": "Jose",
     "player": "J.K. Dobbins",
     "position": "RB",
-    "slot": "RB/WR/TE",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -181869,9 +181869,9 @@
     "owner": "Sway",
     "player": "Parker Washington",
     "position": "WR",
-    "slot": "RB/WR/TE",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -181913,9 +181913,9 @@
     "owner": "Sway",
     "player": "Marvin Harrison Jr.",
     "position": "WR",
-    "slot": "BE",
+    "slot": "RB/WR/TE",
     "points": 0,
-    "started": false
+    "started": true
   },
   {
     "year": 2026,
@@ -182716,9 +182716,9 @@
     "owner": "Xavier",
     "player": "Breece Hall",
     "position": "RB",
-    "slot": "BE",
+    "slot": "RB/WR/TE",
     "points": 0,
-    "started": false
+    "started": true
   },
   {
     "year": 2026,
@@ -182771,9 +182771,9 @@
     "owner": "Xavier",
     "player": "Jordyn Tyson",
     "position": "WR",
-    "slot": "RB/WR/TE",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
