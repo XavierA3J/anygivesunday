@@ -179559,9 +179559,9 @@
     "owner": "Sway",
     "player": "Saquon Barkley",
     "position": "RB",
-    "slot": "BE",
+    "slot": "RB",
     "points": 0,
-    "started": false
+    "started": true
   },
   {
     "year": 2026,
@@ -179614,7 +179614,7 @@
     "owner": "Sway",
     "player": "Zay Flowers",
     "position": "WR",
-    "slot": "RB/WR/TE",
+    "slot": "WR",
     "points": 0,
     "started": true
   },
@@ -179647,9 +179647,9 @@
     "owner": "Sway",
     "player": "Parker Washington",
     "position": "WR",
-    "slot": "WR",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -179658,7 +179658,7 @@
     "owner": "Sway",
     "player": "RJ Harvey",
     "position": "RB",
-    "slot": "RB",
+    "slot": "RB/WR/TE",
     "points": 0,
     "started": true
   },
@@ -181594,9 +181594,9 @@
     "owner": "Sway",
     "player": "Saquon Barkley",
     "position": "RB",
-    "slot": "BE",
+    "slot": "RB",
     "points": 0,
-    "started": false
+    "started": true
   },
   {
     "year": 2026,
@@ -181649,7 +181649,7 @@
     "owner": "Sway",
     "player": "Zay Flowers",
     "position": "WR",
-    "slot": "RB/WR/TE",
+    "slot": "WR",
     "points": 0,
     "started": true
   },
@@ -181682,9 +181682,9 @@
     "owner": "Sway",
     "player": "Parker Washington",
     "position": "WR",
-    "slot": "WR",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -181693,7 +181693,7 @@
     "owner": "Sway",
     "player": "RJ Harvey",
     "position": "RB",
-    "slot": "RB",
+    "slot": "RB/WR/TE",
     "points": 0,
     "started": true
   },
@@ -183629,9 +183629,9 @@
     "owner": "Sway",
     "player": "Saquon Barkley",
     "position": "RB",
-    "slot": "BE",
+    "slot": "RB",
     "points": 0,
-    "started": false
+    "started": true
   },
   {
     "year": 2026,
@@ -183684,7 +183684,7 @@
     "owner": "Sway",
     "player": "Zay Flowers",
     "position": "WR",
-    "slot": "RB/WR/TE",
+    "slot": "WR",
     "points": 0,
     "started": true
   },
@@ -183717,9 +183717,9 @@
     "owner": "Sway",
     "player": "Parker Washington",
     "position": "WR",
-    "slot": "WR",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -183728,7 +183728,7 @@
     "owner": "Sway",
     "player": "RJ Harvey",
     "position": "RB",
-    "slot": "RB",
+    "slot": "RB/WR/TE",
     "points": 0,
     "started": true
   },
