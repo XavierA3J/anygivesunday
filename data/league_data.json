@@ -158570,9 +158570,9 @@
   {
     "year": 2026,
     "champion": "Kingdom Builders \ud83e\udd81",
-    "champion_score": 10.8,
+    "champion_score": 42.1,
     "runner_up": "Kangaroo Bouncers",
-    "runner_up_score": 0.0,
+    "runner_up_score": 31.5,
     "weekly_high": {
       "team": "Franklin's Football Turtles",
       "points": 200.52,
@@ -159544,27 +159544,27 @@
         "week": 15,
         "matchup_type": "WINNERS_BRACKET",
         "home_team": "RUMBLING",
-        "home_score": 10.8,
+        "home_score": 42.1,
         "away_team": "Kangaroo Bouncers",
-        "away_score": 0.0,
-        "margin": 10.8
+        "away_score": 31.5,
+        "margin": 10.6
       },
       {
         "year": 2026,
         "week": 15,
         "matchup_type": "WINNERS_BRACKET",
         "home_team": "THE WARHOGS",
-        "home_score": 12.2,
+        "home_score": 56.7,
         "away_team": "The Wrath of Shiva",
         "away_score": 0.0,
-        "margin": 12.2
+        "margin": 56.7
       },
       {
         "year": 2026,
         "week": 15,
         "matchup_type": "WINNERS_BRACKET",
         "home_team": "Franklin's Football Turtles",
-        "home_score": 22.4,
+        "home_score": 38.9,
         "away_team": null,
         "away_score": 0,
         "margin": null
@@ -159574,57 +159574,57 @@
         "week": 15,
         "matchup_type": "LOSERS_CONSOLATION_LADDER",
         "home_team": "The substation",
-        "home_score": 70.78,
+        "home_score": 73.78,
         "away_team": "THE ALGORITHM",
         "away_score": 12.8,
-        "margin": 57.98
+        "margin": 60.98
       },
       {
         "year": 2026,
         "week": 15,
         "matchup_type": "LOSERS_CONSOLATION_LADDER",
         "home_team": "Orlando GOONS",
-        "home_score": 4.3,
+        "home_score": 25.4,
         "away_team": "Project X",
-        "away_score": 0.0,
-        "margin": 4.3
+        "away_score": 21.2,
+        "margin": 4.2
       },
       {
         "year": 2026,
         "week": 15,
         "matchup_type": "LOSERS_CONSOLATION_LADDER",
         "home_team": "News 13 ",
-        "home_score": 0.0,
+        "home_score": 26.1,
         "away_team": "Rome's Five-Star Chefs",
-        "away_score": 17.6,
-        "margin": 17.6
+        "away_score": 49.64,
+        "margin": 23.54
       },
       {
         "year": 2026,
         "week": 16,
         "matchup_type": "WINNERS_BRACKET",
         "home_team": "RUMBLING",
-        "home_score": 10.8,
+        "home_score": 42.1,
         "away_team": "Kangaroo Bouncers",
-        "away_score": 0.0,
-        "margin": 10.8
+        "away_score": 31.5,
+        "margin": 10.6
       },
       {
         "year": 2026,
         "week": 16,
         "matchup_type": "WINNERS_BRACKET",
         "home_team": "THE WARHOGS",
-        "home_score": 12.2,
+        "home_score": 56.7,
         "away_team": "The Wrath of Shiva",
         "away_score": 0.0,
-        "margin": 12.2
+        "margin": 56.7
       },
       {
         "year": 2026,
         "week": 16,
         "matchup_type": "WINNERS_BRACKET",
         "home_team": "Franklin's Football Turtles",
-        "home_score": 22.4,
+        "home_score": 38.9,
         "away_team": null,
         "away_score": 0,
         "margin": null
@@ -159634,57 +159634,57 @@
         "week": 16,
         "matchup_type": "LOSERS_CONSOLATION_LADDER",
         "home_team": "The substation",
-        "home_score": 70.78,
+        "home_score": 73.78,
         "away_team": "THE ALGORITHM",
         "away_score": 12.8,
-        "margin": 57.98
+        "margin": 60.98
       },
       {
         "year": 2026,
         "week": 16,
         "matchup_type": "LOSERS_CONSOLATION_LADDER",
         "home_team": "Orlando GOONS",
-        "home_score": 4.3,
+        "home_score": 25.4,
         "away_team": "Project X",
-        "away_score": 0.0,
-        "margin": 4.3
+        "away_score": 21.2,
+        "margin": 4.2
       },
       {
         "year": 2026,
         "week": 16,
         "matchup_type": "LOSERS_CONSOLATION_LADDER",
         "home_team": "News 13 ",
-        "home_score": 0.0,
+        "home_score": 26.1,
         "away_team": "Rome's Five-Star Chefs",
-        "away_score": 17.6,
-        "margin": 17.6
+        "away_score": 49.64,
+        "margin": 23.54
       },
       {
         "year": 2026,
         "week": 17,
         "matchup_type": "WINNERS_BRACKET",
         "home_team": "RUMBLING",
-        "home_score": 10.8,
+        "home_score": 42.1,
         "away_team": "Kangaroo Bouncers",
-        "away_score": 0.0,
-        "margin": 10.8
+        "away_score": 31.5,
+        "margin": 10.6
       },
       {
         "year": 2026,
         "week": 17,
         "matchup_type": "WINNERS_BRACKET",
         "home_team": "THE WARHOGS",
-        "home_score": 12.2,
+        "home_score": 56.7,
         "away_team": "The Wrath of Shiva",
         "away_score": 0.0,
-        "margin": 12.2
+        "margin": 56.7
       },
       {
         "year": 2026,
         "week": 17,
         "matchup_type": "WINNERS_BRACKET",
         "home_team": "Franklin's Football Turtles",
-        "home_score": 22.4,
+        "home_score": 38.9,
         "away_team": null,
         "away_score": 0,
         "margin": null
@@ -159694,30 +159694,30 @@
         "week": 17,
         "matchup_type": "LOSERS_CONSOLATION_LADDER",
         "home_team": "The substation",
-        "home_score": 70.78,
+        "home_score": 73.78,
         "away_team": "THE ALGORITHM",
         "away_score": 12.8,
-        "margin": 57.98
+        "margin": 60.98
       },
       {
         "year": 2026,
         "week": 17,
         "matchup_type": "LOSERS_CONSOLATION_LADDER",
         "home_team": "Orlando GOONS",
-        "home_score": 4.3,
+        "home_score": 25.4,
         "away_team": "Project X",
-        "away_score": 0.0,
-        "margin": 4.3
+        "away_score": 21.2,
+        "margin": 4.2
       },
       {
         "year": 2026,
         "week": 17,
         "matchup_type": "LOSERS_CONSOLATION_LADDER",
         "home_team": "News 13 ",
-        "home_score": 0.0,
+        "home_score": 26.1,
         "away_team": "Rome's Five-Star Chefs",
-        "away_score": 17.6,
-        "margin": 17.6
+        "away_score": 49.64,
+        "margin": 23.54
       }
     ],
     "player_appearances": [
@@ -191354,7 +191354,7 @@
         "player": "DJ Moore",
         "position": "WR",
         "slot": "WR",
-        "points": 0,
+        "points": 31.3,
         "started": true
       },
       {
@@ -191420,7 +191420,7 @@
         "player": "Colston Loveland",
         "position": "TE",
         "slot": "IR",
-        "points": 0,
+        "points": 0.0,
         "started": false
       },
       {
@@ -191529,8 +191529,8 @@
         "owner": "Sway",
         "player": "Saquon Barkley",
         "position": "RB",
-        "slot": "RB",
-        "points": 0,
+        "slot": "RB/WR/TE",
+        "points": 7.6,
         "started": true
       },
       {
@@ -191595,9 +191595,9 @@
         "owner": "Sway",
         "player": "Garrett Wilson",
         "position": "WR",
-        "slot": "RB/WR/TE",
+        "slot": "BE",
         "points": 0,
-        "started": true
+        "started": false
       },
       {
         "year": 2026,
@@ -191607,7 +191607,7 @@
         "player": "DeVonta Smith",
         "position": "WR",
         "slot": "WR",
-        "points": 0,
+        "points": 23.9,
         "started": true
       },
       {
@@ -191628,7 +191628,7 @@
         "owner": "Sway",
         "player": "RJ Harvey",
         "position": "RB",
-        "slot": "RB/WR/TE",
+        "slot": "RB",
         "points": 0,
         "started": true
       },
@@ -191639,9 +191639,9 @@
         "owner": "Sway",
         "player": "Pat Bryant",
         "position": "WR",
-        "slot": "BE",
+        "slot": "RB/WR/TE",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -191706,7 +191706,7 @@
         "player": "Jaxon Smith-Njigba",
         "position": "WR",
         "slot": "WR",
-        "points": 0,
+        "points": 17.5,
         "started": true
       },
       {
@@ -191783,7 +191783,7 @@
         "player": "Khalil Shakir",
         "position": "WR",
         "slot": "RB/WR/TE",
-        "points": 0,
+        "points": 27.0,
         "started": true
       },
       {
@@ -191970,7 +191970,7 @@
         "player": "Dontayvion Wicks",
         "position": "WR",
         "slot": "IR",
-        "points": 0,
+        "points": 0.0,
         "started": false
       },
       {
@@ -192033,17 +192033,6 @@
         "week": 15,
         "team": "The Wrath of Shiva",
         "owner": "Michael",
-        "player": "Jaguars D/ST",
-        "position": "D/ST",
-        "slot": "D/ST",
-        "points": 0,
-        "started": true
-      },
-      {
-        "year": 2026,
-        "week": 15,
-        "team": "The Wrath of Shiva",
-        "owner": "Michael",
         "player": "Jason Sanders",
         "position": "K",
         "slot": "K",
@@ -192058,8 +192047,19 @@
         "player": "Emanuel Wilson",
         "position": "RB",
         "slot": "BE",
-        "points": 0,
+        "points": 11.6,
         "started": false
+      },
+      {
+        "year": 2026,
+        "week": 15,
+        "team": "The Wrath of Shiva",
+        "owner": "Michael",
+        "player": "Commanders D/ST",
+        "position": "D/ST",
+        "slot": "D/ST",
+        "points": 0,
+        "started": true
       },
       {
         "year": 2026,
@@ -192102,7 +192102,7 @@
         "player": "D'Andre Swift",
         "position": "RB",
         "slot": "RB",
-        "points": 0,
+        "points": 16.5,
         "started": true
       },
       {
@@ -192135,7 +192135,7 @@
         "player": "Kyle Monangai",
         "position": "RB",
         "slot": "BE",
-        "points": 0,
+        "points": 12.9,
         "started": false
       },
       {
@@ -192190,7 +192190,7 @@
         "player": "Roschon Johnson",
         "position": "RB",
         "slot": "BE",
-        "points": 0,
+        "points": 0.0,
         "started": false
       },
       {
@@ -192410,7 +192410,7 @@
         "player": "Bears D/ST",
         "position": "D/ST",
         "slot": "BE",
-        "points": 0,
+        "points": 0.0,
         "started": false
       },
       {
@@ -192432,7 +192432,7 @@
         "player": "Cairo Santos",
         "position": "K",
         "slot": "K",
-        "points": 0,
+        "points": 3.0,
         "started": true
       },
       {
@@ -192630,7 +192630,7 @@
         "player": "James Cook III",
         "position": "RB",
         "slot": "RB",
-        "points": 0,
+        "points": 13.5,
         "started": true
       },
       {
@@ -192685,7 +192685,7 @@
         "player": "Dalton Kincaid",
         "position": "TE",
         "slot": "TE",
-        "points": 0,
+        "points": 1.6,
         "started": true
       },
       {
@@ -192696,7 +192696,7 @@
         "player": "Seahawks D/ST",
         "position": "D/ST",
         "slot": "D/ST",
-        "points": 0,
+        "points": 6.0,
         "started": true
       },
       {
@@ -192916,7 +192916,7 @@
         "player": "Luther Burden III",
         "position": "WR",
         "slot": "RB/WR/TE",
-        "points": 0,
+        "points": 21.2,
         "started": true
       },
       {
@@ -193026,7 +193026,7 @@
         "player": "Makai Lemon",
         "position": "WR",
         "slot": "RB/WR/TE",
-        "points": 0,
+        "points": 10.4,
         "started": true
       },
       {
@@ -193059,7 +193059,7 @@
         "player": "Zach Charbonnet",
         "position": "RB",
         "slot": "RB",
-        "points": 0,
+        "points": 7.7,
         "started": true
       },
       {
@@ -193125,7 +193125,7 @@
         "player": "AJ Barner",
         "position": "TE",
         "slot": "TE",
-        "points": 0,
+        "points": 8.0,
         "started": true
       },
       {
@@ -193180,7 +193180,7 @@
         "player": "Caleb Williams",
         "position": "QB",
         "slot": "BE",
-        "points": 0,
+        "points": 34.54,
         "started": false
       },
       {
@@ -193246,7 +193246,7 @@
         "player": "Josh Allen",
         "position": "QB",
         "slot": "QB",
-        "points": 0,
+        "points": 32.54,
         "started": true
       },
       {
@@ -193257,7 +193257,7 @@
         "player": "Tyler Bass",
         "position": "K",
         "slot": "BE",
-        "points": 0,
+        "points": 8.0,
         "started": false
       },
       {
@@ -193268,7 +193268,7 @@
         "player": "Bills D/ST",
         "position": "D/ST",
         "slot": "D/ST",
-        "points": 0,
+        "points": -0.5,
         "started": true
       },
       {
@@ -193389,7 +193389,7 @@
         "player": "DJ Moore",
         "position": "WR",
         "slot": "WR",
-        "points": 0,
+        "points": 31.3,
         "started": true
       },
       {
@@ -193455,7 +193455,7 @@
         "player": "Colston Loveland",
         "position": "TE",
         "slot": "IR",
-        "points": 0,
+        "points": 0.0,
         "started": false
       },
       {
@@ -193564,8 +193564,8 @@
         "owner": "Sway",
         "player": "Saquon Barkley",
         "position": "RB",
-        "slot": "RB",
-        "points": 0,
+        "slot": "RB/WR/TE",
+        "points": 7.6,
         "started": true
       },
       {
@@ -193630,9 +193630,9 @@
         "owner": "Sway",
         "player": "Garrett Wilson",
         "position": "WR",
-        "slot": "RB/WR/TE",
+        "slot": "BE",
         "points": 0,
-        "started": true
+        "started": false
       },
       {
         "year": 2026,
@@ -193642,7 +193642,7 @@
         "player": "DeVonta Smith",
         "position": "WR",
         "slot": "WR",
-        "points": 0,
+        "points": 23.9,
         "started": true
       },
       {
@@ -193663,7 +193663,7 @@
         "owner": "Sway",
         "player": "RJ Harvey",
         "position": "RB",
-        "slot": "RB/WR/TE",
+        "slot": "RB",
         "points": 0,
         "started": true
       },
@@ -193674,9 +193674,9 @@
         "owner": "Sway",
         "player": "Pat Bryant",
         "position": "WR",
-        "slot": "BE",
+        "slot": "RB/WR/TE",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -193741,7 +193741,7 @@
         "player": "Jaxon Smith-Njigba",
         "position": "WR",
         "slot": "WR",
-        "points": 0,
+        "points": 17.5,
         "started": true
       },
       {
@@ -193818,7 +193818,7 @@
         "player": "Khalil Shakir",
         "position": "WR",
         "slot": "RB/WR/TE",
-        "points": 0,
+        "points": 27.0,
         "started": true
       },
       {
@@ -194005,7 +194005,7 @@
         "player": "Dontayvion Wicks",
         "position": "WR",
         "slot": "IR",
-        "points": 0,
+        "points": 0.0,
         "started": false
       },
       {
@@ -194068,17 +194068,6 @@
         "week": 16,
         "team": "The Wrath of Shiva",
         "owner": "Michael",
-        "player": "Jaguars D/ST",
-        "position": "D/ST",
-        "slot": "D/ST",
-        "points": 0,
-        "started": true
-      },
-      {
-        "year": 2026,
-        "week": 16,
-        "team": "The Wrath of Shiva",
-        "owner": "Michael",
         "player": "Jason Sanders",
         "position": "K",
         "slot": "K",
@@ -194093,8 +194082,19 @@
         "player": "Emanuel Wilson",
         "position": "RB",
         "slot": "BE",
-        "points": 0,
+        "points": 11.6,
         "started": false
+      },
+      {
+        "year": 2026,
+        "week": 16,
+        "team": "The Wrath of Shiva",
+        "owner": "Michael",
+        "player": "Commanders D/ST",
+        "position": "D/ST",
+        "slot": "D/ST",
+        "points": 0,
+        "started": true
       },
       {
         "year": 2026,
@@ -194137,7 +194137,7 @@
         "player": "D'Andre Swift",
         "position": "RB",
         "slot": "RB",
-        "points": 0,
+        "points": 16.5,
         "started": true
       },
       {
@@ -194170,7 +194170,7 @@
         "player": "Kyle Monangai",
         "position": "RB",
         "slot": "BE",
-        "points": 0,
+        "points": 12.9,
         "started": false
       },
       {
@@ -194225,7 +194225,7 @@
         "player": "Roschon Johnson",
         "position": "RB",
         "slot": "BE",
-        "points": 0,
+        "points": 0.0,
         "started": false
       },
       {
@@ -194445,7 +194445,7 @@
         "player": "Bears D/ST",
         "position": "D/ST",
         "slot": "BE",
-        "points": 0,
+        "points": 0.0,
         "started": false
       },
       {
@@ -194467,7 +194467,7 @@
         "player": "Cairo Santos",
         "position": "K",
         "slot": "K",
-        "points": 0,
+        "points": 3.0,
         "started": true
       },
       {
@@ -194665,7 +194665,7 @@
         "player": "James Cook III",
         "position": "RB",
         "slot": "RB",
-        "points": 0,
+        "points": 13.5,
         "started": true
       },
       {
@@ -194720,7 +194720,7 @@
         "player": "Dalton Kincaid",
         "position": "TE",
         "slot": "TE",
-        "points": 0,
+        "points": 1.6,
         "started": true
       },
       {
@@ -194731,7 +194731,7 @@
         "player": "Seahawks D/ST",
         "position": "D/ST",
         "slot": "D/ST",
-        "points": 0,
+        "points": 6.0,
         "started": true
       },
       {
@@ -194951,7 +194951,7 @@
         "player": "Luther Burden III",
         "position": "WR",
         "slot": "RB/WR/TE",
-        "points": 0,
+        "points": 21.2,
         "started": true
       },
       {
@@ -195061,7 +195061,7 @@
         "player": "Makai Lemon",
         "position": "WR",
         "slot": "RB/WR/TE",
-        "points": 0,
+        "points": 10.4,
         "started": true
       },
       {
@@ -195094,7 +195094,7 @@
         "player": "Zach Charbonnet",
         "position": "RB",
         "slot": "RB",
-        "points": 0,
+        "points": 7.7,
         "started": true
       },
       {
@@ -195160,7 +195160,7 @@
         "player": "AJ Barner",
         "position": "TE",
         "slot": "TE",
-        "points": 0,
+        "points": 8.0,
         "started": true
       },
       {
@@ -195215,7 +195215,7 @@
         "player": "Caleb Williams",
         "position": "QB",
         "slot": "BE",
-        "points": 0,
+        "points": 34.54,
         "started": false
       },
       {
@@ -195281,7 +195281,7 @@
         "player": "Josh Allen",
         "position": "QB",
         "slot": "QB",
-        "points": 0,
+        "points": 32.54,
         "started": true
       },
       {
@@ -195292,7 +195292,7 @@
         "player": "Tyler Bass",
         "position": "K",
         "slot": "BE",
-        "points": 0,
+        "points": 8.0,
         "started": false
       },
       {
@@ -195303,7 +195303,7 @@
         "player": "Bills D/ST",
         "position": "D/ST",
         "slot": "D/ST",
-        "points": 0,
+        "points": -0.5,
         "started": true
       },
       {
@@ -195424,7 +195424,7 @@
         "player": "DJ Moore",
         "position": "WR",
         "slot": "WR",
-        "points": 0,
+        "points": 31.3,
         "started": true
       },
       {
@@ -195490,7 +195490,7 @@
         "player": "Colston Loveland",
         "position": "TE",
         "slot": "IR",
-        "points": 0,
+        "points": 0.0,
         "started": false
       },
       {
@@ -195599,8 +195599,8 @@
         "owner": "Sway",
         "player": "Saquon Barkley",
         "position": "RB",
-        "slot": "RB",
-        "points": 0,
+        "slot": "RB/WR/TE",
+        "points": 7.6,
         "started": true
       },
       {
@@ -195665,9 +195665,9 @@
         "owner": "Sway",
         "player": "Garrett Wilson",
         "position": "WR",
-        "slot": "RB/WR/TE",
+        "slot": "BE",
         "points": 0,
-        "started": true
+        "started": false
       },
       {
         "year": 2026,
@@ -195677,7 +195677,7 @@
         "player": "DeVonta Smith",
         "position": "WR",
         "slot": "WR",
-        "points": 0,
+        "points": 23.9,
         "started": true
       },
       {
@@ -195698,7 +195698,7 @@
         "owner": "Sway",
         "player": "RJ Harvey",
         "position": "RB",
-        "slot": "RB/WR/TE",
+        "slot": "RB",
         "points": 0,
         "started": true
       },
@@ -195709,9 +195709,9 @@
         "owner": "Sway",
         "player": "Pat Bryant",
         "position": "WR",
-        "slot": "BE",
+        "slot": "RB/WR/TE",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -195776,7 +195776,7 @@
         "player": "Jaxon Smith-Njigba",
         "position": "WR",
         "slot": "WR",
-        "points": 0,
+        "points": 17.5,
         "started": true
       },
       {
@@ -195853,7 +195853,7 @@
         "player": "Khalil Shakir",
         "position": "WR",
         "slot": "RB/WR/TE",
-        "points": 0,
+        "points": 27.0,
         "started": true
       },
       {
@@ -196040,7 +196040,7 @@
         "player": "Dontayvion Wicks",
         "position": "WR",
         "slot": "IR",
-        "points": 0,
+        "points": 0.0,
         "started": false
       },
       {
@@ -196103,17 +196103,6 @@
         "week": 17,
         "team": "The Wrath of Shiva",
         "owner": "Michael",
-        "player": "Jaguars D/ST",
-        "position": "D/ST",
-        "slot": "D/ST",
-        "points": 0,
-        "started": true
-      },
-      {
-        "year": 2026,
-        "week": 17,
-        "team": "The Wrath of Shiva",
-        "owner": "Michael",
         "player": "Jason Sanders",
         "position": "K",
         "slot": "K",
@@ -196128,8 +196117,19 @@
         "player": "Emanuel Wilson",
         "position": "RB",
         "slot": "BE",
-        "points": 0,
+        "points": 11.6,
         "started": false
+      },
+      {
+        "year": 2026,
+        "week": 17,
+        "team": "The Wrath of Shiva",
+        "owner": "Michael",
+        "player": "Commanders D/ST",
+        "position": "D/ST",
+        "slot": "D/ST",
+        "points": 0,
+        "started": true
       },
       {
         "year": 2026,
@@ -196172,7 +196172,7 @@
         "player": "D'Andre Swift",
         "position": "RB",
         "slot": "RB",
-        "points": 0,
+        "points": 16.5,
         "started": true
       },
       {
@@ -196205,7 +196205,7 @@
         "player": "Kyle Monangai",
         "position": "RB",
         "slot": "BE",
-        "points": 0,
+        "points": 12.9,
         "started": false
       },
       {
@@ -196260,7 +196260,7 @@
         "player": "Roschon Johnson",
         "position": "RB",
         "slot": "BE",
-        "points": 0,
+        "points": 0.0,
         "started": false
       },
       {
@@ -196480,7 +196480,7 @@
         "player": "Bears D/ST",
         "position": "D/ST",
         "slot": "BE",
-        "points": 0,
+        "points": 0.0,
         "started": false
       },
       {
@@ -196502,7 +196502,7 @@
         "player": "Cairo Santos",
         "position": "K",
         "slot": "K",
-        "points": 0,
+        "points": 3.0,
         "started": true
       },
       {
@@ -196700,7 +196700,7 @@
         "player": "James Cook III",
         "position": "RB",
         "slot": "RB",
-        "points": 0,
+        "points": 13.5,
         "started": true
       },
       {
@@ -196755,7 +196755,7 @@
         "player": "Dalton Kincaid",
         "position": "TE",
         "slot": "TE",
-        "points": 0,
+        "points": 1.6,
         "started": true
       },
       {
@@ -196766,7 +196766,7 @@
         "player": "Seahawks D/ST",
         "position": "D/ST",
         "slot": "D/ST",
-        "points": 0,
+        "points": 6.0,
         "started": true
       },
       {
@@ -196986,7 +196986,7 @@
         "player": "Luther Burden III",
         "position": "WR",
         "slot": "RB/WR/TE",
-        "points": 0,
+        "points": 21.2,
         "started": true
       },
       {
@@ -197096,7 +197096,7 @@
         "player": "Makai Lemon",
         "position": "WR",
         "slot": "RB/WR/TE",
-        "points": 0,
+        "points": 10.4,
         "started": true
       },
       {
@@ -197129,7 +197129,7 @@
         "player": "Zach Charbonnet",
         "position": "RB",
         "slot": "RB",
-        "points": 0,
+        "points": 7.7,
         "started": true
       },
       {
@@ -197195,7 +197195,7 @@
         "player": "AJ Barner",
         "position": "TE",
         "slot": "TE",
-        "points": 0,
+        "points": 8.0,
         "started": true
       },
       {
@@ -197250,7 +197250,7 @@
         "player": "Caleb Williams",
         "position": "QB",
         "slot": "BE",
-        "points": 0,
+        "points": 34.54,
         "started": false
       },
       {
@@ -197316,7 +197316,7 @@
         "player": "Josh Allen",
         "position": "QB",
         "slot": "QB",
-        "points": 0,
+        "points": 32.54,
         "started": true
       },
       {
@@ -197327,7 +197327,7 @@
         "player": "Tyler Bass",
         "position": "K",
         "slot": "BE",
-        "points": 0,
+        "points": 8.0,
         "started": false
       },
       {
@@ -197338,7 +197338,7 @@
         "player": "Bills D/ST",
         "position": "D/ST",
         "slot": "D/ST",
-        "points": 0,
+        "points": -0.5,
         "started": true
       },
       {

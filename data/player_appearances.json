@@ -179384,7 +179384,7 @@
     "player": "DJ Moore",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 31.3,
     "started": true
   },
   {
@@ -179450,7 +179450,7 @@
     "player": "Colston Loveland",
     "position": "TE",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -179559,8 +179559,8 @@
     "owner": "Sway",
     "player": "Saquon Barkley",
     "position": "RB",
-    "slot": "RB",
-    "points": 0,
+    "slot": "RB/WR/TE",
+    "points": 7.6,
     "started": true
   },
   {
@@ -179625,9 +179625,9 @@
     "owner": "Sway",
     "player": "Garrett Wilson",
     "position": "WR",
-    "slot": "RB/WR/TE",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -179637,7 +179637,7 @@
     "player": "DeVonta Smith",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 23.9,
     "started": true
   },
   {
@@ -179658,7 +179658,7 @@
     "owner": "Sway",
     "player": "RJ Harvey",
     "position": "RB",
-    "slot": "RB/WR/TE",
+    "slot": "RB",
     "points": 0,
     "started": true
   },
@@ -179669,9 +179669,9 @@
     "owner": "Sway",
     "player": "Pat Bryant",
     "position": "WR",
-    "slot": "BE",
+    "slot": "RB/WR/TE",
     "points": 0,
-    "started": false
+    "started": true
   },
   {
     "year": 2026,
@@ -179736,7 +179736,7 @@
     "player": "Jaxon Smith-Njigba",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 17.5,
     "started": true
   },
   {
@@ -179813,7 +179813,7 @@
     "player": "Khalil Shakir",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 27.0,
     "started": true
   },
   {
@@ -180000,7 +180000,7 @@
     "player": "Dontayvion Wicks",
     "position": "WR",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -180063,17 +180063,6 @@
     "week": 15,
     "team": "The Wrath of Shiva",
     "owner": "Michael",
-    "player": "Jaguars D/ST",
-    "position": "D/ST",
-    "slot": "D/ST",
-    "points": 0,
-    "started": true
-  },
-  {
-    "year": 2026,
-    "week": 15,
-    "team": "The Wrath of Shiva",
-    "owner": "Michael",
     "player": "Jason Sanders",
     "position": "K",
     "slot": "K",
@@ -180088,8 +180077,19 @@
     "player": "Emanuel Wilson",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 11.6,
     "started": false
+  },
+  {
+    "year": 2026,
+    "week": 15,
+    "team": "The Wrath of Shiva",
+    "owner": "Michael",
+    "player": "Commanders D/ST",
+    "position": "D/ST",
+    "slot": "D/ST",
+    "points": 0,
+    "started": true
   },
   {
     "year": 2026,
@@ -180132,7 +180132,7 @@
     "player": "D'Andre Swift",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 16.5,
     "started": true
   },
   {
@@ -180165,7 +180165,7 @@
     "player": "Kyle Monangai",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 12.9,
     "started": false
   },
   {
@@ -180220,7 +180220,7 @@
     "player": "Roschon Johnson",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -180440,7 +180440,7 @@
     "player": "Bears D/ST",
     "position": "D/ST",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -180462,7 +180462,7 @@
     "player": "Cairo Santos",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 3.0,
     "started": true
   },
   {
@@ -180660,7 +180660,7 @@
     "player": "James Cook III",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 13.5,
     "started": true
   },
   {
@@ -180715,7 +180715,7 @@
     "player": "Dalton Kincaid",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 1.6,
     "started": true
   },
   {
@@ -180726,7 +180726,7 @@
     "player": "Seahawks D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 6.0,
     "started": true
   },
   {
@@ -180946,7 +180946,7 @@
     "player": "Luther Burden III",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 21.2,
     "started": true
   },
   {
@@ -181056,7 +181056,7 @@
     "player": "Makai Lemon",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 10.4,
     "started": true
   },
   {
@@ -181089,7 +181089,7 @@
     "player": "Zach Charbonnet",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 7.7,
     "started": true
   },
   {
@@ -181155,7 +181155,7 @@
     "player": "AJ Barner",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 8.0,
     "started": true
   },
   {
@@ -181210,7 +181210,7 @@
     "player": "Caleb Williams",
     "position": "QB",
     "slot": "BE",
-    "points": 0,
+    "points": 34.54,
     "started": false
   },
   {
@@ -181276,7 +181276,7 @@
     "player": "Josh Allen",
     "position": "QB",
     "slot": "QB",
-    "points": 0,
+    "points": 32.54,
     "started": true
   },
   {
@@ -181287,7 +181287,7 @@
     "player": "Tyler Bass",
     "position": "K",
     "slot": "BE",
-    "points": 0,
+    "points": 8.0,
     "started": false
   },
   {
@@ -181298,7 +181298,7 @@
     "player": "Bills D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": -0.5,
     "started": true
   },
   {
@@ -181419,7 +181419,7 @@
     "player": "DJ Moore",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 31.3,
     "started": true
   },
   {
@@ -181485,7 +181485,7 @@
     "player": "Colston Loveland",
     "position": "TE",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -181594,8 +181594,8 @@
     "owner": "Sway",
     "player": "Saquon Barkley",
     "position": "RB",
-    "slot": "RB",
-    "points": 0,
+    "slot": "RB/WR/TE",
+    "points": 7.6,
     "started": true
   },
   {
@@ -181660,9 +181660,9 @@
     "owner": "Sway",
     "player": "Garrett Wilson",
     "position": "WR",
-    "slot": "RB/WR/TE",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -181672,7 +181672,7 @@
     "player": "DeVonta Smith",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 23.9,
     "started": true
   },
   {
@@ -181693,7 +181693,7 @@
     "owner": "Sway",
     "player": "RJ Harvey",
     "position": "RB",
-    "slot": "RB/WR/TE",
+    "slot": "RB",
     "points": 0,
     "started": true
   },
@@ -181704,9 +181704,9 @@
     "owner": "Sway",
     "player": "Pat Bryant",
     "position": "WR",
-    "slot": "BE",
+    "slot": "RB/WR/TE",
     "points": 0,
-    "started": false
+    "started": true
   },
   {
     "year": 2026,
@@ -181771,7 +181771,7 @@
     "player": "Jaxon Smith-Njigba",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 17.5,
     "started": true
   },
   {
@@ -181848,7 +181848,7 @@
     "player": "Khalil Shakir",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 27.0,
     "started": true
   },
   {
@@ -182035,7 +182035,7 @@
     "player": "Dontayvion Wicks",
     "position": "WR",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -182098,17 +182098,6 @@
     "week": 16,
     "team": "The Wrath of Shiva",
     "owner": "Michael",
-    "player": "Jaguars D/ST",
-    "position": "D/ST",
-    "slot": "D/ST",
-    "points": 0,
-    "started": true
-  },
-  {
-    "year": 2026,
-    "week": 16,
-    "team": "The Wrath of Shiva",
-    "owner": "Michael",
     "player": "Jason Sanders",
     "position": "K",
     "slot": "K",
@@ -182123,8 +182112,19 @@
     "player": "Emanuel Wilson",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 11.6,
     "started": false
+  },
+  {
+    "year": 2026,
+    "week": 16,
+    "team": "The Wrath of Shiva",
+    "owner": "Michael",
+    "player": "Commanders D/ST",
+    "position": "D/ST",
+    "slot": "D/ST",
+    "points": 0,
+    "started": true
   },
   {
     "year": 2026,
@@ -182167,7 +182167,7 @@
     "player": "D'Andre Swift",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 16.5,
     "started": true
   },
   {
@@ -182200,7 +182200,7 @@
     "player": "Kyle Monangai",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 12.9,
     "started": false
   },
   {
@@ -182255,7 +182255,7 @@
     "player": "Roschon Johnson",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -182475,7 +182475,7 @@
     "player": "Bears D/ST",
     "position": "D/ST",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -182497,7 +182497,7 @@
     "player": "Cairo Santos",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 3.0,
     "started": true
   },
   {
@@ -182695,7 +182695,7 @@
     "player": "James Cook III",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 13.5,
     "started": true
   },
   {
@@ -182750,7 +182750,7 @@
     "player": "Dalton Kincaid",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 1.6,
     "started": true
   },
   {
@@ -182761,7 +182761,7 @@
     "player": "Seahawks D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 6.0,
     "started": true
   },
   {
@@ -182981,7 +182981,7 @@
     "player": "Luther Burden III",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 21.2,
     "started": true
   },
   {
@@ -183091,7 +183091,7 @@
     "player": "Makai Lemon",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 10.4,
     "started": true
   },
   {
@@ -183124,7 +183124,7 @@
     "player": "Zach Charbonnet",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 7.7,
     "started": true
   },
   {
@@ -183190,7 +183190,7 @@
     "player": "AJ Barner",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 8.0,
     "started": true
   },
   {
@@ -183245,7 +183245,7 @@
     "player": "Caleb Williams",
     "position": "QB",
     "slot": "BE",
-    "points": 0,
+    "points": 34.54,
     "started": false
   },
   {
@@ -183311,7 +183311,7 @@
     "player": "Josh Allen",
     "position": "QB",
     "slot": "QB",
-    "points": 0,
+    "points": 32.54,
     "started": true
   },
   {
@@ -183322,7 +183322,7 @@
     "player": "Tyler Bass",
     "position": "K",
     "slot": "BE",
-    "points": 0,
+    "points": 8.0,
     "started": false
   },
   {
@@ -183333,7 +183333,7 @@
     "player": "Bills D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": -0.5,
     "started": true
   },
   {
@@ -183454,7 +183454,7 @@
     "player": "DJ Moore",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 31.3,
     "started": true
   },
   {
@@ -183520,7 +183520,7 @@
     "player": "Colston Loveland",
     "position": "TE",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -183629,8 +183629,8 @@
     "owner": "Sway",
     "player": "Saquon Barkley",
     "position": "RB",
-    "slot": "RB",
-    "points": 0,
+    "slot": "RB/WR/TE",
+    "points": 7.6,
     "started": true
   },
   {
@@ -183695,9 +183695,9 @@
     "owner": "Sway",
     "player": "Garrett Wilson",
     "position": "WR",
-    "slot": "RB/WR/TE",
+    "slot": "BE",
     "points": 0,
-    "started": true
+    "started": false
   },
   {
     "year": 2026,
@@ -183707,7 +183707,7 @@
     "player": "DeVonta Smith",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 23.9,
     "started": true
   },
   {
@@ -183728,7 +183728,7 @@
     "owner": "Sway",
     "player": "RJ Harvey",
     "position": "RB",
-    "slot": "RB/WR/TE",
+    "slot": "RB",
     "points": 0,
     "started": true
   },
@@ -183739,9 +183739,9 @@
     "owner": "Sway",
     "player": "Pat Bryant",
     "position": "WR",
-    "slot": "BE",
+    "slot": "RB/WR/TE",
     "points": 0,
-    "started": false
+    "started": true
   },
   {
     "year": 2026,
@@ -183806,7 +183806,7 @@
     "player": "Jaxon Smith-Njigba",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 17.5,
     "started": true
   },
   {
@@ -183883,7 +183883,7 @@
     "player": "Khalil Shakir",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 27.0,
     "started": true
   },
   {
@@ -184070,7 +184070,7 @@
     "player": "Dontayvion Wicks",
     "position": "WR",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -184133,17 +184133,6 @@
     "week": 17,
     "team": "The Wrath of Shiva",
     "owner": "Michael",
-    "player": "Jaguars D/ST",
-    "position": "D/ST",
-    "slot": "D/ST",
-    "points": 0,
-    "started": true
-  },
-  {
-    "year": 2026,
-    "week": 17,
-    "team": "The Wrath of Shiva",
-    "owner": "Michael",
     "player": "Jason Sanders",
     "position": "K",
     "slot": "K",
@@ -184158,8 +184147,19 @@
     "player": "Emanuel Wilson",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 11.6,
     "started": false
+  },
+  {
+    "year": 2026,
+    "week": 17,
+    "team": "The Wrath of Shiva",
+    "owner": "Michael",
+    "player": "Commanders D/ST",
+    "position": "D/ST",
+    "slot": "D/ST",
+    "points": 0,
+    "started": true
   },
   {
     "year": 2026,
@@ -184202,7 +184202,7 @@
     "player": "D'Andre Swift",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 16.5,
     "started": true
   },
   {
@@ -184235,7 +184235,7 @@
     "player": "Kyle Monangai",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 12.9,
     "started": false
   },
   {
@@ -184290,7 +184290,7 @@
     "player": "Roschon Johnson",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -184510,7 +184510,7 @@
     "player": "Bears D/ST",
     "position": "D/ST",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -184532,7 +184532,7 @@
     "player": "Cairo Santos",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 3.0,
     "started": true
   },
   {
@@ -184730,7 +184730,7 @@
     "player": "James Cook III",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 13.5,
     "started": true
   },
   {
@@ -184785,7 +184785,7 @@
     "player": "Dalton Kincaid",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 1.6,
     "started": true
   },
   {
@@ -184796,7 +184796,7 @@
     "player": "Seahawks D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 6.0,
     "started": true
   },
   {
@@ -185016,7 +185016,7 @@
     "player": "Luther Burden III",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 21.2,
     "started": true
   },
   {
@@ -185126,7 +185126,7 @@
     "player": "Makai Lemon",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 10.4,
     "started": true
   },
   {
@@ -185159,7 +185159,7 @@
     "player": "Zach Charbonnet",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 7.7,
     "started": true
   },
   {
@@ -185225,7 +185225,7 @@
     "player": "AJ Barner",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 8.0,
     "started": true
   },
   {
@@ -185280,7 +185280,7 @@
     "player": "Caleb Williams",
     "position": "QB",
     "slot": "BE",
-    "points": 0,
+    "points": 34.54,
     "started": false
   },
   {
@@ -185346,7 +185346,7 @@
     "player": "Josh Allen",
     "position": "QB",
     "slot": "QB",
-    "points": 0,
+    "points": 32.54,
     "started": true
   },
   {
@@ -185357,7 +185357,7 @@
     "player": "Tyler Bass",
     "position": "K",
     "slot": "BE",
-    "points": 0,
+    "points": 8.0,
     "started": false
   },
   {
@@ -185368,7 +185368,7 @@
     "player": "Bills D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": -0.5,
     "started": true
   },
   {
