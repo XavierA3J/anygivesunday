@@ -407,6 +407,19 @@ def enrich_games_for_frontend(seasons, games_log):
     return enriched
 
 
+CONSOLATION_TYPES = {"WINNERS_CONSOLATION_LADDER", "LOSERS_CONSOLATION_LADDER"}
+
+
+def filter_game_log(enriched_games):
+    """Games for the "Every matchup" section (log, counts, head-to-head):
+    regular season and winners bracket only. Consolation-ladder games and
+    byes (no opponent) are left out."""
+    return [
+        g for g in enriched_games
+        if g["type"] not in CONSOLATION_TYPES and g["away_team"]
+    ]
+
+
 def build_manager_analytics(owner_rows, enriched_games):
     """Points for/against, PPG, and a luck metric (actual wins vs. an
     'all-play' expected win total) — regular season only, so it lines up
@@ -1202,7 +1215,8 @@ def main():
     title_labels, title_data, title_colors, win_labels, win_data = build_charts_js(owner_rows)
 
     enriched_games = enrich_games_for_frontend(seasons, games_log)
-    games_json = json.dumps(enriched_games, ensure_ascii=False)
+    game_log_games = filter_game_log(enriched_games)
+    games_json = json.dumps(game_log_games, ensure_ascii=False)
     player_success_json = json.dumps(player_success, ensure_ascii=False)
 
     analytics = build_manager_analytics(owner_rows, enriched_games)
@@ -1228,7 +1242,7 @@ def main():
     power_rankings_section, power_rankings_script = build_power_rankings_section(power_rankings_data)
 
     total_players = len(player_success)
-    total_games = len(games_log)
+    total_games = len(game_log_games)
 
     html = f"""<!DOCTYPE html>
 <html lang="en">
@@ -1445,7 +1459,7 @@ def main():
     <div class="gg-section-head">
       <div class="gg-eyebrow">Game Log</div>
       <h2>Every matchup, all {hero['num_seasons']} seasons</h2>
-      <p>{total_games} games, filterable by season and manager. Playoff and consolation-ladder games are marked and highlighted.</p>
+      <p>{total_games} games, filterable by season and manager. Playoff games are marked and highlighted; consolation games are not included.</p>
     </div>
 
     <div class="gg-h2h">
@@ -1468,8 +1482,6 @@ def main():
         <option value="all">All game types</option>
         <option value="NONE">Regular season</option>
         <option value="WINNERS_BRACKET">Winners bracket</option>
-        <option value="WINNERS_CONSOLATION_LADDER">Winners consolation</option>
-        <option value="LOSERS_CONSOLATION_LADDER">Losers consolation</option>
       </select>
     </div>
     <div class="gg-log-count" id="logCount"></div>

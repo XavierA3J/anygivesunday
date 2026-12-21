@@ -32,8 +32,6 @@ if (OWNERS.length > 1) { h2hA.selectedIndex = 0; h2hB.selectedIndex = 1; }
 const TYPE_LABELS = {
   'NONE': 'Regular',
   'WINNERS_BRACKET': 'Playoff',
-  'WINNERS_CONSOLATION_LADDER': 'Win. Consol.',
-  'LOSERS_CONSOLATION_LADDER': 'Lose Consol.',
 };
 function isPlayoff(type) { return type !== 'NONE'; }
 
