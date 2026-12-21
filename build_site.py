@@ -349,11 +349,13 @@ def build_hero(seasons, owner_rows, games_log):
 
     # Prefer counting from games_log.json (always present); fall back to
     # per-season "games" arrays if that file is somehow missing/empty.
-    games_logged = sum(1 for g in games_log if g.get("away_team"))
+    # Byes and consolation-ladder games don't count, same as the game log.
+    def counts(g):
+        return g.get("away_team") and g.get("matchup_type") not in CONSOLATION_TYPES
+
+    games_logged = sum(1 for g in games_log if counts(g))
     if games_logged == 0:
-        games_logged = sum(
-            1 for s in seasons for g in s.get("games", []) if g.get("away_team")
-        )
+        games_logged = sum(1 for s in seasons for g in s.get("games", []) if counts(g))
 
     if len(unique_champs) == num_seasons:
         headline_sub = "No repeat champs yet."
