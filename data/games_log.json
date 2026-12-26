@@ -5024,40 +5024,40 @@
     "week": 16,
     "matchup_type": "WINNERS_BRACKET",
     "home_team": "Kingdom Builders \ud83e\udd81",
-    "home_score": 11.4,
+    "home_score": 13.9,
     "away_team": "Kangaroo Bouncers",
-    "away_score": 7.4,
-    "margin": 4.0
+    "away_score": 49.7,
+    "margin": 35.8
   },
   {
     "year": 2026,
     "week": 16,
     "matchup_type": "WINNERS_BRACKET",
     "home_team": "Franklin's Football Turtles",
-    "home_score": 11.1,
+    "home_score": 33.06,
     "away_team": "The Wrath of Shiva",
-    "away_score": 0.0,
-    "margin": 11.1
+    "away_score": 25.8,
+    "margin": 7.26
   },
   {
     "year": 2026,
     "week": 16,
     "matchup_type": "WINNERS_CONSOLATION_LADDER",
     "home_team": "THE WARHOGS",
-    "home_score": 22.4,
+    "home_score": 86.6,
     "away_team": "RUMBLING",
-    "away_score": 0.0,
-    "margin": 22.4
+    "away_score": 15.0,
+    "margin": 71.6
   },
   {
     "year": 2026,
     "week": 16,
     "matchup_type": "LOSERS_CONSOLATION_LADDER",
     "home_team": "The substation",
-    "home_score": 1.0,
+    "home_score": 18.5,
     "away_team": "Project X",
-    "away_score": 0.0,
-    "margin": 1.0
+    "away_score": 25.64,
+    "margin": 7.14
   },
   {
     "year": 2026,
@@ -5066,58 +5066,58 @@
     "home_team": "THE ALGORITHM",
     "home_score": 0.0,
     "away_team": "Rome's Five-Star Chefs",
-    "away_score": 4.0,
-    "margin": 4.0
+    "away_score": 32.14,
+    "margin": 32.14
   },
   {
     "year": 2026,
     "week": 16,
     "matchup_type": "LOSERS_CONSOLATION_LADDER",
     "home_team": "Orlando GOONS",
-    "home_score": 0.0,
+    "home_score": 48.9,
     "away_team": "News 13 ",
-    "away_score": 7.4,
-    "margin": 7.4
+    "away_score": 28.3,
+    "margin": 20.6
   },
   {
     "year": 2026,
     "week": 17,
     "matchup_type": "WINNERS_BRACKET",
     "home_team": "Kingdom Builders \ud83e\udd81",
-    "home_score": 11.4,
+    "home_score": 13.9,
     "away_team": "Kangaroo Bouncers",
-    "away_score": 7.4,
-    "margin": 4.0
+    "away_score": 49.7,
+    "margin": 35.8
   },
   {
     "year": 2026,
     "week": 17,
     "matchup_type": "WINNERS_BRACKET",
     "home_team": "Franklin's Football Turtles",
-    "home_score": 11.1,
+    "home_score": 33.06,
     "away_team": "The Wrath of Shiva",
-    "away_score": 0.0,
-    "margin": 11.1
+    "away_score": 25.8,
+    "margin": 7.26
   },
   {
     "year": 2026,
     "week": 17,
     "matchup_type": "WINNERS_CONSOLATION_LADDER",
     "home_team": "THE WARHOGS",
-    "home_score": 22.4,
+    "home_score": 86.6,
     "away_team": "RUMBLING",
-    "away_score": 0.0,
-    "margin": 22.4
+    "away_score": 15.0,
+    "margin": 71.6
   },
   {
     "year": 2026,
     "week": 17,
     "matchup_type": "LOSERS_CONSOLATION_LADDER",
     "home_team": "The substation",
-    "home_score": 1.0,
+    "home_score": 18.5,
     "away_team": "Project X",
-    "away_score": 0.0,
-    "margin": 1.0
+    "away_score": 25.64,
+    "margin": 7.14
   },
   {
     "year": 2026,
@@ -5126,17 +5126,17 @@
     "home_team": "THE ALGORITHM",
     "home_score": 0.0,
     "away_team": "Rome's Five-Star Chefs",
-    "away_score": 4.0,
-    "margin": 4.0
+    "away_score": 32.14,
+    "margin": 32.14
   },
   {
     "year": 2026,
     "week": 17,
     "matchup_type": "LOSERS_CONSOLATION_LADDER",
     "home_team": "Orlando GOONS",
-    "home_score": 0.0,
+    "home_score": 48.9,
     "away_team": "News 13 ",
-    "away_score": 7.4,
-    "margin": 7.4
+    "away_score": 28.3,
+    "margin": 20.6
   }
 ]
