@@ -181408,7 +181408,7 @@
     "player": "Chris Olave",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 0.0,
     "started": true
   },
   {
@@ -181440,9 +181440,9 @@
     "owner": "Jose",
     "player": "Jaylen Warren",
     "position": "RB",
-    "slot": "RB/WR/TE",
-    "points": 0,
-    "started": true
+    "slot": "BE",
+    "points": 0.1,
+    "started": false
   },
   {
     "year": 2026,
@@ -181452,7 +181452,7 @@
     "player": "Rico Dowdle",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -181495,9 +181495,9 @@
     "owner": "Jose",
     "player": "Jordan Addison",
     "position": "WR",
-    "slot": "BE",
-    "points": 0,
-    "started": false
+    "slot": "RB/WR/TE",
+    "points": 7.2,
+    "started": true
   },
   {
     "year": 2026,
@@ -181529,7 +181529,7 @@
     "player": "Justice Hill",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 8.5,
     "started": false
   },
   {
@@ -181540,7 +181540,7 @@
     "player": "Saints D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 10.0,
     "started": true
   },
   {
@@ -181562,7 +181562,7 @@
     "player": "Vikings D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 7.0,
     "started": true
   },
   {
@@ -181595,7 +181595,7 @@
     "player": "Lamar Jackson",
     "position": "QB",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -181616,9 +181616,9 @@
     "owner": "Sway",
     "player": "Zay Flowers",
     "position": "WR",
-    "slot": "RB/WR/TE",
-    "points": 0,
-    "started": true
+    "slot": "BE",
+    "points": 0.0,
+    "started": false
   },
   {
     "year": 2026,
@@ -181628,7 +181628,7 @@
     "player": "Garrett Wilson",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -181682,8 +181682,8 @@
     "owner": "Sway",
     "player": "Sean Tucker",
     "position": "RB",
-    "slot": "RB",
-    "points": 0,
+    "slot": "RB/WR/TE",
+    "points": 1.0,
     "started": true
   },
   {
@@ -181694,19 +181694,8 @@
     "player": "Justin Herbert",
     "position": "QB",
     "slot": "QB",
-    "points": 0,
+    "points": 2.18,
     "started": true
-  },
-  {
-    "year": 2026,
-    "week": 16,
-    "team": "Kangaroo Bouncers",
-    "owner": "Sway",
-    "player": "Tommy Tremble",
-    "position": "TE",
-    "slot": "BE",
-    "points": 0,
-    "started": false
   },
   {
     "year": 2026,
@@ -181716,7 +181705,7 @@
     "player": "Juwan Johnson",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 0.0,
     "started": true
   },
   {
@@ -181755,6 +181744,17 @@
   {
     "year": 2026,
     "week": 16,
+    "team": "Kangaroo Bouncers",
+    "owner": "Sway",
+    "player": "Samaje Perine",
+    "position": "RB",
+    "slot": "RB",
+    "points": 33.6,
+    "started": true
+  },
+  {
+    "year": 2026,
+    "week": 16,
     "team": "Franklin's Football Turtles",
     "owner": "Frankie",
     "player": "CeeDee Lamb",
@@ -181771,7 +181771,7 @@
     "player": "Omarion Hampton",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 2.0,
     "started": true
   },
   {
@@ -181782,7 +181782,7 @@
     "player": "Tetairoa McMillan",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 0.0,
     "started": true
   },
   {
@@ -181837,7 +181837,7 @@
     "player": "KC Concepcion",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -181870,7 +181870,7 @@
     "player": "Denzel Boston",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -181881,7 +181881,7 @@
     "player": "Harold Fannin Jr.",
     "position": "TE",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 0.0,
     "started": true
   },
   {
@@ -181892,7 +181892,7 @@
     "player": "Steelers D/ST",
     "position": "D/ST",
     "slot": "BE",
-    "points": 0,
+    "points": 13.0,
     "started": false
   },
   {
@@ -181903,7 +181903,7 @@
     "player": "Brian Robinson Jr.",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 1.6,
     "started": false
   },
   {
@@ -181936,7 +181936,7 @@
     "player": "Ja'Marr Chase",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 14.0,
     "started": true
   },
   {
@@ -181958,7 +181958,7 @@
     "player": "Travis Etienne Jr.",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 1.9,
     "started": true
   },
   {
@@ -181980,7 +181980,7 @@
     "player": "Tyler Warren",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 21.3,
     "started": true
   },
   {
@@ -182046,7 +182046,7 @@
     "player": "Bryce Young",
     "position": "QB",
     "slot": "BE",
-    "points": 0,
+    "points": 0.36,
     "started": false
   },
   {
@@ -182057,7 +182057,7 @@
     "player": "Devaughn Vele",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -182068,7 +182068,7 @@
     "player": "Pat Freiermuth",
     "position": "TE",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -182090,7 +182090,7 @@
     "player": "Jason Sanders",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 1.0,
     "started": true
   },
   {
@@ -182112,7 +182112,7 @@
     "player": "Jets D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 11.0,
     "started": true
   },
   {
@@ -182156,7 +182156,7 @@
     "player": "Will Reichard",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 6.0,
     "started": true
   },
   {
@@ -182167,7 +182167,7 @@
     "player": "Mack Hollins",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -182178,7 +182178,7 @@
     "player": "Aaron Jones Sr.",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 12.5,
     "started": true
   },
   {
@@ -182189,7 +182189,7 @@
     "player": "Kirk Cousins",
     "position": "QB",
     "slot": "QB",
-    "points": 0,
+    "points": 13.34,
     "started": true
   },
   {
@@ -182255,7 +182255,7 @@
     "player": "Hunter Henry",
     "position": "TE",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -182266,7 +182266,7 @@
     "player": "Bengals D/ST",
     "position": "D/ST",
     "slot": "BE",
-    "points": 0,
+    "points": 10.0,
     "started": false
   },
   {
@@ -182277,7 +182277,7 @@
     "player": "Quentin Johnston",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 3.2,
     "started": true
   },
   {
@@ -182288,7 +182288,7 @@
     "player": "Bijan Robinson",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -182310,7 +182310,7 @@
     "player": "Trey McBride",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 2.6,
     "started": true
   },
   {
@@ -182343,7 +182343,7 @@
     "player": "Jordan Mason",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 8.5,
     "started": true
   },
   {
@@ -182354,7 +182354,7 @@
     "player": "Jalen Coker",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 1.4,
     "started": false
   },
   {
@@ -182365,7 +182365,7 @@
     "player": "Dylan Sampson",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 0.0,
     "started": true
   },
   {
@@ -182409,7 +182409,7 @@
     "player": "Browns D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 8.0,
     "started": true
   },
   {
@@ -182431,7 +182431,7 @@
     "player": "Harrison Wallace III",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 0.0,
     "started": true
   },
   {
@@ -182442,7 +182442,7 @@
     "player": "Raheim Sanders",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -182464,7 +182464,7 @@
     "player": "David Njoku",
     "position": "TE",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -182508,7 +182508,7 @@
     "player": "Kyle Pitts Sr.",
     "position": "TE",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -182519,7 +182519,7 @@
     "player": "Michael Wilson",
     "position": "WR",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -182541,7 +182541,7 @@
     "player": "Caleb Douglas",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 0.0,
     "started": true
   },
   {
@@ -182585,7 +182585,7 @@
     "player": "Darren Waller",
     "position": "TE",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -182607,7 +182607,7 @@
     "player": "Braelon Allen",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 1.1,
     "started": false
   },
   {
@@ -182629,7 +182629,7 @@
     "player": "Chad Ryland",
     "position": "K",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -182684,7 +182684,7 @@
     "player": "Jeremiyah Love",
     "position": "RB",
     "slot": "IR",
-    "points": 0,
+    "points": 1.4,
     "started": false
   },
   {
@@ -182695,7 +182695,7 @@
     "player": "Drake London",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 0.0,
     "started": true
   },
   {
@@ -182706,7 +182706,7 @@
     "player": "Breece Hall",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 3.1,
     "started": true
   },
   {
@@ -182717,7 +182717,7 @@
     "player": "Drake Maye",
     "position": "QB",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -182728,7 +182728,7 @@
     "player": "Rhamondre Stevenson",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 1.9,
     "started": true
   },
   {
@@ -182761,7 +182761,7 @@
     "player": "Jordyn Tyson",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -182772,7 +182772,7 @@
     "player": "Tyler Allgeier",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 1.2,
     "started": false
   },
   {
@@ -182805,7 +182805,7 @@
     "player": "A.J. Brown",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -182816,7 +182816,7 @@
     "player": "Derrick Henry",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 0.1,
     "started": true
   },
   {
@@ -182871,7 +182871,7 @@
     "player": "Jacory Croskey-Merritt",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 23.2,
     "started": true
   },
   {
@@ -182882,7 +182882,7 @@
     "player": "Joe Burrow",
     "position": "QB",
     "slot": "QB",
-    "points": 0,
+    "points": 21.48,
     "started": true
   },
   {
@@ -182893,7 +182893,7 @@
     "player": "Ollie Gordon II",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 0.7,
     "started": true
   },
   {
@@ -182915,7 +182915,7 @@
     "player": "Chuba Hubbard",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": -1.4,
     "started": true
   },
   {
@@ -182926,7 +182926,7 @@
     "player": "Quinshon Judkins",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 3.6,
     "started": false
   },
   {
@@ -182948,7 +182948,7 @@
     "player": "Jonathan Taylor",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 13.5,
     "started": true
   },
   {
@@ -182981,7 +182981,7 @@
     "player": "Alvin Kamara",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -182992,7 +182992,7 @@
     "player": "Antonio Williams",
     "position": "WR",
     "slot": "IR",
-    "points": 0,
+    "points": 23.3,
     "started": false
   },
   {
@@ -183003,7 +183003,7 @@
     "player": "Drew Stevens",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 0.0,
     "started": true
   },
   {
@@ -183025,7 +183025,7 @@
     "player": "Treylon Burks",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -183036,7 +183036,7 @@
     "player": "Darnell Washington",
     "position": "TE",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -183047,7 +183047,7 @@
     "player": "Josh Williams",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -183080,7 +183080,7 @@
     "player": "T.J. Hockenson",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 9.4,
     "started": true
   },
   {
@@ -183091,7 +183091,7 @@
     "player": "Chase Brown",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 0.0,
     "started": true
   },
   {
@@ -183102,7 +183102,7 @@
     "player": "Stefon Diggs",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 1.7,
     "started": true
   },
   {
@@ -183113,7 +183113,7 @@
     "player": "Tee Higgins",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 7.3,
     "started": true
   },
   {
@@ -183157,7 +183157,7 @@
     "player": "Justin Jefferson",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 11.9,
     "started": true
   },
   {
@@ -183168,7 +183168,7 @@
     "player": "Omar Cooper Jr.",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -183190,7 +183190,7 @@
     "player": "Austin Ekeler",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 3.5,
     "started": false
   },
   {
@@ -183201,7 +183201,7 @@
     "player": "Malik Washington",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -183212,7 +183212,7 @@
     "player": "Andrei Iosivas",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -183223,7 +183223,7 @@
     "player": "Jaylen Wright",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 0.0,
     "started": true
   },
   {
@@ -183245,7 +183245,7 @@
     "player": "Ladd McConkey",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 2.7,
     "started": true
   },
   {
@@ -183256,7 +183256,7 @@
     "player": "DK Metcalf",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 0.0,
     "started": true
   },
   {
@@ -183278,7 +183278,7 @@
     "player": "Alec Pierce",
     "position": "WR",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -183311,7 +183311,7 @@
     "player": "Chris Boswell",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 0.0,
     "started": true
   },
   {
@@ -183322,7 +183322,7 @@
     "player": "Bucky Irving",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -183366,7 +183366,7 @@
     "player": "Adonai Mitchell",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 0.0,
     "started": true
   },
   {
@@ -183377,7 +183377,7 @@
     "player": "Mike Gesicki",
     "position": "TE",
     "slot": "BE",
-    "points": 0,
+    "points": 8.1,
     "started": false
   },
   {
@@ -183388,7 +183388,7 @@
     "player": "Baker Mayfield",
     "position": "QB",
     "slot": "QB",
-    "points": 0,
+    "points": 6.48,
     "started": true
   },
   {
@@ -183399,7 +183399,7 @@
     "player": "Panthers D/ST",
     "position": "D/ST",
     "slot": "BE",
-    "points": 0,
+    "points": 12.0,
     "started": false
   },
   {
@@ -183443,7 +183443,7 @@
     "player": "Buccaneers D/ST",
     "position": "D/ST",
     "slot": "BE",
-    "points": 0,
+    "points": 10.0,
     "started": false
   },
   {
@@ -183476,7 +183476,7 @@
     "player": "Emeka Egbuka",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 10.7,
     "started": true
   },
   {
@@ -183509,7 +183509,7 @@
     "player": "Chase McLaughlin",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 1.0,
     "started": true
   },
   {
@@ -183520,7 +183520,7 @@
     "player": "Greg Dulcich",
     "position": "TE",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -183564,7 +183564,7 @@
     "player": "Falcons D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 8.0,
     "started": true
   },
   {
@@ -183608,7 +183608,7 @@
     "player": "Chris Olave",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 0.0,
     "started": true
   },
   {
@@ -183640,9 +183640,9 @@
     "owner": "Jose",
     "player": "Jaylen Warren",
     "position": "RB",
-    "slot": "RB/WR/TE",
-    "points": 0,
-    "started": true
+    "slot": "BE",
+    "points": 0.1,
+    "started": false
   },
   {
     "year": 2026,
@@ -183652,7 +183652,7 @@
     "player": "Rico Dowdle",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -183695,9 +183695,9 @@
     "owner": "Jose",
     "player": "Jordan Addison",
     "position": "WR",
-    "slot": "BE",
-    "points": 0,
-    "started": false
+    "slot": "RB/WR/TE",
+    "points": 7.2,
+    "started": true
   },
   {
     "year": 2026,
@@ -183729,7 +183729,7 @@
     "player": "Justice Hill",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 8.5,
     "started": false
   },
   {
@@ -183740,7 +183740,7 @@
     "player": "Saints D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 10.0,
     "started": true
   },
   {
@@ -183762,7 +183762,7 @@
     "player": "Vikings D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 7.0,
     "started": true
   },
   {
@@ -183795,7 +183795,7 @@
     "player": "Lamar Jackson",
     "position": "QB",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -183816,9 +183816,9 @@
     "owner": "Sway",
     "player": "Zay Flowers",
     "position": "WR",
-    "slot": "RB/WR/TE",
-    "points": 0,
-    "started": true
+    "slot": "BE",
+    "points": 0.0,
+    "started": false
   },
   {
     "year": 2026,
@@ -183828,7 +183828,7 @@
     "player": "Garrett Wilson",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -183882,8 +183882,8 @@
     "owner": "Sway",
     "player": "Sean Tucker",
     "position": "RB",
-    "slot": "RB",
-    "points": 0,
+    "slot": "RB/WR/TE",
+    "points": 1.0,
     "started": true
   },
   {
@@ -183894,19 +183894,8 @@
     "player": "Justin Herbert",
     "position": "QB",
     "slot": "QB",
-    "points": 0,
+    "points": 2.18,
     "started": true
-  },
-  {
-    "year": 2026,
-    "week": 17,
-    "team": "Kangaroo Bouncers",
-    "owner": "Sway",
-    "player": "Tommy Tremble",
-    "position": "TE",
-    "slot": "BE",
-    "points": 0,
-    "started": false
   },
   {
     "year": 2026,
@@ -183916,7 +183905,7 @@
     "player": "Juwan Johnson",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 0.0,
     "started": true
   },
   {
@@ -183955,6 +183944,17 @@
   {
     "year": 2026,
     "week": 17,
+    "team": "Kangaroo Bouncers",
+    "owner": "Sway",
+    "player": "Samaje Perine",
+    "position": "RB",
+    "slot": "RB",
+    "points": 33.6,
+    "started": true
+  },
+  {
+    "year": 2026,
+    "week": 17,
     "team": "Franklin's Football Turtles",
     "owner": "Frankie",
     "player": "CeeDee Lamb",
@@ -183971,7 +183971,7 @@
     "player": "Omarion Hampton",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 2.0,
     "started": true
   },
   {
@@ -183982,7 +183982,7 @@
     "player": "Tetairoa McMillan",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 0.0,
     "started": true
   },
   {
@@ -184037,7 +184037,7 @@
     "player": "KC Concepcion",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -184070,7 +184070,7 @@
     "player": "Denzel Boston",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -184081,7 +184081,7 @@
     "player": "Harold Fannin Jr.",
     "position": "TE",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 0.0,
     "started": true
   },
   {
@@ -184092,7 +184092,7 @@
     "player": "Steelers D/ST",
     "position": "D/ST",
     "slot": "BE",
-    "points": 0,
+    "points": 13.0,
     "started": false
   },
   {
@@ -184103,7 +184103,7 @@
     "player": "Brian Robinson Jr.",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 1.6,
     "started": false
   },
   {
@@ -184136,7 +184136,7 @@
     "player": "Ja'Marr Chase",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 14.0,
     "started": true
   },
   {
@@ -184158,7 +184158,7 @@
     "player": "Travis Etienne Jr.",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 1.9,
     "started": true
   },
   {
@@ -184180,7 +184180,7 @@
     "player": "Tyler Warren",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 21.3,
     "started": true
   },
   {
@@ -184246,7 +184246,7 @@
     "player": "Bryce Young",
     "position": "QB",
     "slot": "BE",
-    "points": 0,
+    "points": 0.36,
     "started": false
   },
   {
@@ -184257,7 +184257,7 @@
     "player": "Devaughn Vele",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -184268,7 +184268,7 @@
     "player": "Pat Freiermuth",
     "position": "TE",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -184290,7 +184290,7 @@
     "player": "Jason Sanders",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 1.0,
     "started": true
   },
   {
@@ -184312,7 +184312,7 @@
     "player": "Jets D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 11.0,
     "started": true
   },
   {
@@ -184356,7 +184356,7 @@
     "player": "Will Reichard",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 6.0,
     "started": true
   },
   {
@@ -184367,7 +184367,7 @@
     "player": "Mack Hollins",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -184378,7 +184378,7 @@
     "player": "Aaron Jones Sr.",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 12.5,
     "started": true
   },
   {
@@ -184389,7 +184389,7 @@
     "player": "Kirk Cousins",
     "position": "QB",
     "slot": "QB",
-    "points": 0,
+    "points": 13.34,
     "started": true
   },
   {
@@ -184455,7 +184455,7 @@
     "player": "Hunter Henry",
     "position": "TE",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -184466,7 +184466,7 @@
     "player": "Bengals D/ST",
     "position": "D/ST",
     "slot": "BE",
-    "points": 0,
+    "points": 10.0,
     "started": false
   },
   {
@@ -184477,7 +184477,7 @@
     "player": "Quentin Johnston",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 3.2,
     "started": true
   },
   {
@@ -184488,7 +184488,7 @@
     "player": "Bijan Robinson",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -184510,7 +184510,7 @@
     "player": "Trey McBride",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 2.6,
     "started": true
   },
   {
@@ -184543,7 +184543,7 @@
     "player": "Jordan Mason",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 8.5,
     "started": true
   },
   {
@@ -184554,7 +184554,7 @@
     "player": "Jalen Coker",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 1.4,
     "started": false
   },
   {
@@ -184565,7 +184565,7 @@
     "player": "Dylan Sampson",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 0.0,
     "started": true
   },
   {
@@ -184609,7 +184609,7 @@
     "player": "Browns D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 8.0,
     "started": true
   },
   {
@@ -184631,7 +184631,7 @@
     "player": "Harrison Wallace III",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 0.0,
     "started": true
   },
   {
@@ -184642,7 +184642,7 @@
     "player": "Raheim Sanders",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -184664,7 +184664,7 @@
     "player": "David Njoku",
     "position": "TE",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -184708,7 +184708,7 @@
     "player": "Kyle Pitts Sr.",
     "position": "TE",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -184719,7 +184719,7 @@
     "player": "Michael Wilson",
     "position": "WR",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -184741,7 +184741,7 @@
     "player": "Caleb Douglas",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 0.0,
     "started": true
   },
   {
@@ -184785,7 +184785,7 @@
     "player": "Darren Waller",
     "position": "TE",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -184807,7 +184807,7 @@
     "player": "Braelon Allen",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 1.1,
     "started": false
   },
   {
@@ -184829,7 +184829,7 @@
     "player": "Chad Ryland",
     "position": "K",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -184884,7 +184884,7 @@
     "player": "Jeremiyah Love",
     "position": "RB",
     "slot": "IR",
-    "points": 0,
+    "points": 1.4,
     "started": false
   },
   {
@@ -184895,7 +184895,7 @@
     "player": "Drake London",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 0.0,
     "started": true
   },
   {
@@ -184906,7 +184906,7 @@
     "player": "Breece Hall",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 3.1,
     "started": true
   },
   {
@@ -184917,7 +184917,7 @@
     "player": "Drake Maye",
     "position": "QB",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -184928,7 +184928,7 @@
     "player": "Rhamondre Stevenson",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 1.9,
     "started": true
   },
   {
@@ -184961,7 +184961,7 @@
     "player": "Jordyn Tyson",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -184972,7 +184972,7 @@
     "player": "Tyler Allgeier",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 1.2,
     "started": false
   },
   {
@@ -185005,7 +185005,7 @@
     "player": "A.J. Brown",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -185016,7 +185016,7 @@
     "player": "Derrick Henry",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 0.1,
     "started": true
   },
   {
@@ -185071,7 +185071,7 @@
     "player": "Jacory Croskey-Merritt",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 23.2,
     "started": true
   },
   {
@@ -185082,7 +185082,7 @@
     "player": "Joe Burrow",
     "position": "QB",
     "slot": "QB",
-    "points": 0,
+    "points": 21.48,
     "started": true
   },
   {
@@ -185093,7 +185093,7 @@
     "player": "Ollie Gordon II",
     "position": "RB",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 0.7,
     "started": true
   },
   {
@@ -185115,7 +185115,7 @@
     "player": "Chuba Hubbard",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": -1.4,
     "started": true
   },
   {
@@ -185126,7 +185126,7 @@
     "player": "Quinshon Judkins",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 3.6,
     "started": false
   },
   {
@@ -185148,7 +185148,7 @@
     "player": "Jonathan Taylor",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 13.5,
     "started": true
   },
   {
@@ -185181,7 +185181,7 @@
     "player": "Alvin Kamara",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -185192,7 +185192,7 @@
     "player": "Antonio Williams",
     "position": "WR",
     "slot": "IR",
-    "points": 0,
+    "points": 23.3,
     "started": false
   },
   {
@@ -185203,7 +185203,7 @@
     "player": "Drew Stevens",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 0.0,
     "started": true
   },
   {
@@ -185225,7 +185225,7 @@
     "player": "Treylon Burks",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -185236,7 +185236,7 @@
     "player": "Darnell Washington",
     "position": "TE",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -185247,7 +185247,7 @@
     "player": "Josh Williams",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -185280,7 +185280,7 @@
     "player": "T.J. Hockenson",
     "position": "TE",
     "slot": "TE",
-    "points": 0,
+    "points": 9.4,
     "started": true
   },
   {
@@ -185291,7 +185291,7 @@
     "player": "Chase Brown",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 0.0,
     "started": true
   },
   {
@@ -185302,7 +185302,7 @@
     "player": "Stefon Diggs",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 1.7,
     "started": true
   },
   {
@@ -185313,7 +185313,7 @@
     "player": "Tee Higgins",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 7.3,
     "started": true
   },
   {
@@ -185357,7 +185357,7 @@
     "player": "Justin Jefferson",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 11.9,
     "started": true
   },
   {
@@ -185368,7 +185368,7 @@
     "player": "Omar Cooper Jr.",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -185390,7 +185390,7 @@
     "player": "Austin Ekeler",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 3.5,
     "started": false
   },
   {
@@ -185401,7 +185401,7 @@
     "player": "Malik Washington",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -185412,7 +185412,7 @@
     "player": "Andrei Iosivas",
     "position": "WR",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -185423,7 +185423,7 @@
     "player": "Jaylen Wright",
     "position": "RB",
     "slot": "RB",
-    "points": 0,
+    "points": 0.0,
     "started": true
   },
   {
@@ -185445,7 +185445,7 @@
     "player": "Ladd McConkey",
     "position": "WR",
     "slot": "WR",
-    "points": 0,
+    "points": 2.7,
     "started": true
   },
   {
@@ -185456,7 +185456,7 @@
     "player": "DK Metcalf",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 0.0,
     "started": true
   },
   {
@@ -185478,7 +185478,7 @@
     "player": "Alec Pierce",
     "position": "WR",
     "slot": "IR",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -185511,7 +185511,7 @@
     "player": "Chris Boswell",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 0.0,
     "started": true
   },
   {
@@ -185522,7 +185522,7 @@
     "player": "Bucky Irving",
     "position": "RB",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -185566,7 +185566,7 @@
     "player": "Adonai Mitchell",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 0.0,
     "started": true
   },
   {
@@ -185577,7 +185577,7 @@
     "player": "Mike Gesicki",
     "position": "TE",
     "slot": "BE",
-    "points": 0,
+    "points": 8.1,
     "started": false
   },
   {
@@ -185588,7 +185588,7 @@
     "player": "Baker Mayfield",
     "position": "QB",
     "slot": "QB",
-    "points": 0,
+    "points": 6.48,
     "started": true
   },
   {
@@ -185599,7 +185599,7 @@
     "player": "Panthers D/ST",
     "position": "D/ST",
     "slot": "BE",
-    "points": 0,
+    "points": 12.0,
     "started": false
   },
   {
@@ -185643,7 +185643,7 @@
     "player": "Buccaneers D/ST",
     "position": "D/ST",
     "slot": "BE",
-    "points": 0,
+    "points": 10.0,
     "started": false
   },
   {
@@ -185676,7 +185676,7 @@
     "player": "Emeka Egbuka",
     "position": "WR",
     "slot": "RB/WR/TE",
-    "points": 0,
+    "points": 10.7,
     "started": true
   },
   {
@@ -185709,7 +185709,7 @@
     "player": "Chase McLaughlin",
     "position": "K",
     "slot": "K",
-    "points": 0,
+    "points": 1.0,
     "started": true
   },
   {
@@ -185720,7 +185720,7 @@
     "player": "Greg Dulcich",
     "position": "TE",
     "slot": "BE",
-    "points": 0,
+    "points": 0.0,
     "started": false
   },
   {
@@ -185764,7 +185764,7 @@
     "player": "Falcons D/ST",
     "position": "D/ST",
     "slot": "D/ST",
-    "points": 0,
+    "points": 8.0,
     "started": true
   },
   {
