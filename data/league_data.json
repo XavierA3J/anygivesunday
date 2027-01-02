@@ -195611,9 +195611,9 @@
         "owner": "Sway",
         "player": "Garrett Wilson",
         "position": "WR",
-        "slot": "BE",
+        "slot": "RB/WR/TE",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -195633,9 +195633,9 @@
         "owner": "Sway",
         "player": "RJ Harvey",
         "position": "RB",
-        "slot": "RB/WR/TE",
+        "slot": "BE",
         "points": 0,
-        "started": true
+        "started": false
       },
       {
         "year": 2026,
@@ -195666,9 +195666,9 @@
         "owner": "Sway",
         "player": "Juwan Johnson",
         "position": "TE",
-        "slot": "BE",
+        "slot": "TE",
         "points": 0,
-        "started": false
+        "started": true
       },
       {
         "year": 2026,
@@ -195732,9 +195732,9 @@
         "owner": "Sway",
         "player": "Brevyn Spann-Ford",
         "position": "TE",
-        "slot": "TE",
+        "slot": "BE",
         "points": 0,
-        "started": true
+        "started": false
       },
       {
         "year": 2026,
